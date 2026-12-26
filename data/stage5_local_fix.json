@@ -1,0 +1,74 @@
+{
+ "thickness_in": {
+  "rear spar 4": 0.08,
+  "inner spar J": 0.39,
+  "inner spar 0": 0.18
+ },
+ "added_lb_per_side": 4.692491612722847,
+ "quads": 9036,
+ "wing": {
+  "yield": {
+   "ratio": 0.964,
+   "zone": "rear spar 4",
+   "quads_over": 0
+  },
+  "tension": {
+   "ratio": 1.025,
+   "zone": "lower skin 2 2",
+   "quads_over": 1
+  },
+  "compression": {
+   "ratio": 1.019,
+   "zone": "rear spar 2",
+   "quads_over": 1
+  },
+  "shear": {
+   "ratio": 1.105,
+   "zone": "rear spar 2",
+   "quads_over": 9
+  },
+  "durability": {
+   "ratio": 1.312,
+   "zone": "lower skin 2 2",
+   "quads_over": 22
+  },
+  "buckling": {
+   "ratio": 1.68,
+   "zone": "upper skin 4 2",
+   "quads_over": 18
+  }
+ },
+ "joint row": {
+  "yield": {
+   "ratio": 0.908,
+   "zone": "inner spar J",
+   "quads_over": 0
+  },
+  "tension": {
+   "ratio": 1.103,
+   "zone": "lower skin J 2",
+   "quads_over": 2
+  },
+  "compression": {
+   "ratio": 1.081,
+   "zone": "inner spar J",
+   "quads_over": 3
+  },
+  "shear": {
+   "ratio": 1.084,
+   "zone": "inner spar J",
+   "quads_over": 3
+  },
+  "durability": {
+   "ratio": 1.431,
+   "zone": "upper skin J 2",
+   "quads_over": 19
+  },
+  "buckling": {
+   "ratio": 0.536,
+   "zone": "front spar J",
+   "quads_over": 0
+  }
+ },
+ "rear spar 4 yield": 0.9638024500502548
+}

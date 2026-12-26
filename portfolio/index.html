@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>F-16-class larger wing</title>
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10151c);--ink:light-dark(#14181f,#eceff3);--soft:light-dark(#515a66,#aeb8c4);--line:light-dark(#d5dae0,#303a46);--blue:light-dark(#2a5588,#7fb0e6);--red:light-dark(#a02c2c,#f08a80);--deep:#23486f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,'Segoe UI',sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1240px;margin-inline:auto}
+h1,h2,b.n{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,52px);margin:0 0 16px}h2{font-size:clamp(30px,3.6vw,40px);margin:0 auto 12px}h3{font-size:18px;margin:0 0 4px}
+p{max-width:66ch;margin:0 0 14px}section>p{margin-inline:auto}section>p,section>h2{max-width:1240px}section>p{padding-right:max(0px,calc(100% - 66ch))}
+img{display:block;width:100%;height:auto}figure{margin:0}figcaption,.note{color:var(--soft);font-size:15px;margin-top:8px}
+header{background:#e9ebee;color:#14181f;padding-block:clamp(20px,3vw,40px)}
+header>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:24px;align-items:center}
+header img{mix-blend-mode:multiply;mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(transparent,#000 5%,#000 95%,transparent);mask-composite:intersect}
+header small{font-size:15px;color:#4a535f}
+.deep{background:var(--deep);color:#fff}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+b.n{display:block;font-size:clamp(40px,5vw,60px)}
+.bar{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr) 15rem;gap:4px 16px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.track{position:relative;height:22px}.track i{position:absolute;top:0;bottom:0;background:var(--blue)}.track i.bad{background:var(--red)}
+.track::after{content:"";position:absolute;left:38%;top:-9px;bottom:-9px;width:1px;background:var(--ink)}
+.val{text-align:right;font-variant-numeric:tabular-nums;color:var(--soft)}.val b{color:var(--ink)}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin-block:16px}
+button{font:600 16px Barlow,sans-serif;min-height:44px;padding:0 18px;border:1px solid #fff;background:none;color:#fff;cursor:pointer}
+button[aria-pressed=true]{background:#fff;color:var(--deep)}button:focus-visible{outline:3px solid #ffb4aa;outline-offset:2px}
+svg{display:block;width:100%;height:340px;font:14px Barlow,sans-serif}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.two p{margin-bottom:0}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin:20px auto 0}dt{font-weight:600}dd{margin:0;color:var(--soft)}dl div{border-top:2px solid var(--ink);padding-top:10px}
+.gaps div{border-color:var(--red)}
+a{color:inherit}footer{border-top:1px solid var(--line);font-size:16px}
+@media(max-width:760px){header>div,.two{grid-template-columns:minmax(0,1fr)}header img{order:-1}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{grid-template-columns:minmax(0,1fr) auto}.track{grid-column:1/-1;order:3}dl{grid-template-columns:minmax(0,1fr)}svg{height:280px}}
+</style>
+</head>
+<body>
+<header><div>
+<div><h1>An F-16-class jet with a bigger wing and an autopilot that softens gusts</h1>
+<p>I took an F-16-class jet, gave it a 25% larger wing and wrote its autopilot. Then I measured what that bought and what it cost.</p>
+<p><small>Design study from public data: flight simulation, airflow, structure, control and SolidWorks CAD. Unarmed research aircraft, not cleared to build or fly.</small></p>
+<p>By <a href="https://github.com/hemavardhanjuvvi"><b>Hemavardhan Juvvi</b></a></p></div>
+<img src="img/flight.jpg" width="1500" height="912" alt="CAD render of the jet: grey body, blue wing panels, red moving surfaces">
+</div></header>
+
+<section class="deep"><div class="nums">
+<div><b class="n">+4%</b>sustained turn rate</div>
+<div><b class="n">+6%</b>range on internal fuel</div>
+<div><b class="n">+7%</b>empty weight, the price</div>
+<div><b class="n">−15 to 19%</b>peak wing bending in a standard gust, below Mach 1, with the autopilot</div>
+</div></section>
+
+<section><h2>The larger wing wins on turning, lift and range. It loses on weight, climb and gusts</h2>
+<p>Change from the original F-16. Blue is better, red is worse.</p>
+<div id="bars"></div>
+<p class="note">The gains are small differences between large numbers. If every weight assumption goes the wrong way, the sustained turn gain falls to about 2%.</p></section>
+
+<section class="deep"><h2>The autopilot feels a gust before the wing does</h2>
+<p>A vane at the nose senses rising air. Both flaperons then move up and spill lift. Choose how far the gust takes to reach its peak and compare the bending at the wing root.</p>
+<div class="keys" id="keys" role="group" aria-label="Gust length"></div>
+<p id="say" aria-live="polite"></p>
+<svg id="plot" role="img" aria-label="Wing-root bending over time, with and without gust relief"></svg>
+<p class="note" style="color:#d5e0ec">Recorded simulation: larger wing, Mach 0.8 at 1,000 ft, thousand ft-lb at the wing root. At Mach 1.4 the cut is only 6%. Even with relief, the peak stays 17% to 29% above the smaller F-16 wing without it.</p></section>
+
+<section><h2>Everything inside has a place, and nothing overlaps</h2>
+<p>63 components in SolidWorks, built by script from one data file: wing structure, body frames, engine, landing gear, fuel, cockpit and 11 moving surfaces.</p>
+<figure><img src="img/inside.jpg" loading="lazy" width="1500" height="912" alt="Cutaway render showing green frames and spars, orange wing joints and the dark engine"><figcaption>Skins removed. Green: frames, spars and ribs. Orange: the four bolted joints that hold each wing.</figcaption></figure></section>
+
+<section style="padding-top:0"><div class="two">
+<figure><img src="img/pressure.jpg" loading="lazy" alt="Calculated pressure on the top of both aircraft"><figcaption>Calculated air pressure on both aircraft. 30 flow cases with the open-source solver SU2.</figcaption></figure>
+<figure><img src="img/drawing.jpg" loading="lazy" alt="General arrangement drawing with three views and main dimensions"><figcaption>One of six drawing sheets.</figcaption></figure>
+</div></section>
+
+<section style="padding-top:0"><h2>Checked against NASA and real aircraft data</h2>
+<dl>
+<div><dt>Flight simulation</dt><dd>Matches NASA's reference trim within 0.02% and its recorded flights within 1 ft.</dd></div>
+<div><dt>Airflow</dt><dd>Lift slope is 5% below NASA's tunnel data at low speed and at Mach 1.6.</dd></div>
+<div><dt>Structure</dt><dd>All 61 load cases pass on the design mesh. The whole wing buckles at 1.75 times the highest expected load; 1.5 is required.</dd></div>
+<div><dt>Control</dt><dd>200 flights with random errors in the aircraft data. Control was lost in one.</dd></div>
+<div><dt>CAD</dt><dd>No overlapping parts in four positions. A second program reads the same volume within 0.02%.</dd></div>
+<div><dt>Weight</dt><dd>15,931 lb weighed from the model, against a 16,641 lb estimate.</dd></div>
+</dl></section>
+
+<section style="padding-top:0"><h2>What is not solved</h2>
+<dl class="gaps">
+<div><dt>Flutter and fatigue</dt><dd>Not analysed. For a thin, larger wing, flutter is the biggest gap.</dd></div>
+<div><dt>Body frames</dt><dd>Laid out, not sized. Only 1 to 2 in of frame fits above the engine, right where the wing loads must cross.</dd></div>
+<div><dt>Low-speed balance point</dt><dd>My airflow result is 8% of the wing chord behind NASA's. I did not find the cause, so the autopilot uses NASA's data.</dd></div>
+<div><dt>Stability targets</dt><dd>58 of 62 level-flight points meet both margins on the larger wing. In hard turns, 1 of 6 does.</dd></div>
+<div><dt>Load relief above Mach 1</dt><dd>Misses the 15% target.</dd></div>
+<div><dt>Weight match</dt><dd>Partly luck: the drawn body is heavier than its estimate, and the fin and wing are lighter.</dd></div>
+</dl></section>
+
+<footer><p>© 2026 <a href="https://github.com/hemavardhanjuvvi">Hemavardhan Juvvi</a>. <a href="https://github.com/hemavardhanjuvvi/f16-class-larger-wing">Code, CAD and report on GitHub</a>.</p><p>Built with Python, SolidWorks, SU2, CalculiX, Gmsh and JSBSim. Main sources: <a href="https://ntrs.nasa.gov/citations/19800005879">NASA TP-1538</a>, <a href="https://ntrs.nasa.gov/api/citations/19930022544/downloads/19930022544.pdf">NASA TP-3355</a>, <a href="https://archive.org/stream/DTIC_ADA200289/DTIC_ADA200289_djvu.txt">General Dynamics F-16 wing study</a>. No endorsement by NASA or any manufacturer is implied.</p></footer>
+
+<script src="data.js"></script>
+<script>{
+const $=i=>document.getElementById(i),sign=v=>(v<0?'−':'+')+Math.abs(100*v).toFixed(1)+'%',scale=3.4;
+const num=(v,r)=>v.toLocaleString('en-US',{minimumFractionDigits:r.digits,maximumFractionDigits:r.digits})+(r.unit[0]==='°'?'':' ')+r.unit;
+$('bars').innerHTML=DATA.rows.map(r=>{const w=Math.abs(100*r.change)*scale;return `<div class="bar"><span>${r.name}</span><div class="track"><i class="${r.better?'':'bad'}" style="width:${w}%;left:${r.change<0?38-w:38}%"></i></div><span class="val"><b>${sign(r.change)}</b> ${num(r.before,r)} → ${num(r.after,r)}</span></div>`}).join('');
+let H=100;
+$('keys').innerHTML=Object.keys(DATA.gusts).map(h=>`<button type="button" id="g${h}" data-h="${h}">${h} ft</button>`).join('');
+const draw=()=>{
+ const g=DATA.gusts[H],s=$('plot'),W=s.clientWidth,T=s.clientHeight,L=40,B=30,R=8,top=22,tm=3,hi=220,lo=-60;
+ const x=t=>L+(W-L-R)*t/tm,y=v=>T-B-(T-B-top)*(v-lo)/(hi-lo),line=a=>a.map((v,i)=>(i?'L':'M')+x(g.t[i]).toFixed(1)+' '+y(v).toFixed(1)).join('');
+ const grid=[-50,0,50,100,150,200].map(v=>`<path d="M${L} ${y(v)}H${W-R}" stroke="#ffffff33"/><text x="${L-8}" y="${y(v)+5}" fill="#d5e0ec" text-anchor="end">${v<0?"−"+-v:v}</text>`).join('')+[0,1,2,3].map(t=>`<text x="${x(t)}" y="${T-8}" fill="#d5e0ec" text-anchor="${t==3?'end':t?'middle':'start'}">${t} s</text>`).join('');
+ s.innerHTML=grid+`<path d="${line(g.off)}" fill="none" stroke="#ffb4aa" stroke-width="2.5"/><path d="${line(g.on)}" fill="none" stroke="#fff" stroke-width="3"/><g font-weight="600" font-size="16"><text x="${W-R}" y="${top-4}" text-anchor="end" fill="#ffb4aa">Relief off, peak ${g.peak[0]}</text><text x="${W-R}" y="${top+18}" text-anchor="end" fill="#fff">Relief on, peak ${g.peak[1]}</text></g>`;
+ $('say').textContent=`A ${H} ft gust: the peak falls by ${g.cut}%.`+(H==30?' It is over before the flaperons can move far.':'');
+ for(const b of $('keys').children)b.setAttribute('aria-pressed',b.dataset.h==H);
+};
+$('keys').addEventListener('click',e=>{if(e.target.dataset.h){H=+e.target.dataset.h;draw()}});
+const ro=new ResizeObserver(draw);ro.observe($('plot'));draw();
+}</script>
+</body>
+</html>

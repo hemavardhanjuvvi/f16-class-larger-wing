@@ -1,0 +1,28 @@
+{
+ "bodies": 1,
+ "volume_ft3": 758.492,
+ "area_ft2": 1726.09,
+ "length_in": 592.05,
+ "span_in": 402.49,
+ "height_in": 178.05,
+ "problems": [],
+ "seconds": 67.7,
+ "mismatches": [],
+ "face_area_ft2": {
+  "Ventral fin tip": 3.273,
+  "Strakes and shelf": 201.4,
+  "Main body": 436.718,
+  "Probe": 0.567,
+  "Vertical tail": 79.299,
+  "Fin fairing": 44.956,
+  "Canopy": 38.682,
+  "Left side": 337.031,
+  "Ventral fin": 11.846,
+  "Inlet body": 68.012,
+  "Wing": 255.008,
+  "Horizontal tail": 66.861,
+  "Tail corner": 0.056,
+  "Inlet duct": 141.4,
+  "Nozzle": 40.997
+ }
+}

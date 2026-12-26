@@ -1,0 +1,13 @@
+[tool.ruff]
+line-length = 120
+extend-exclude = ["refs", "runs", "solvers"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E731", "E741"]  # short lambdas and one-letter names follow the equations
+
+[tool.ruff.lint.per-file-ignores]
+"tools/*" = ["E402"]  # scripts that set a path or a plot backend first
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

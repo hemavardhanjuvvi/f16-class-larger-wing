@@ -1,0 +1,198 @@
+{
+ "performance": [
+  {
+   "key": "max_lift_g_m06_20k",
+   "name": "Most lift, Mach 0.6 at 20,000 ft",
+   "unit": "g",
+   "digits": 1,
+   "before": 5.599913827496642,
+   "after": 6.399320377033079,
+   "change": 0.14275336624131585,
+   "change_range": [
+    0.11759186085884998,
+    0.16256540983574186
+   ],
+   "better": true
+  },
+  {
+   "key": "instant_turn_m09_30k",
+   "name": "Instant turn, Mach 0.9 at 30,000 ft",
+   "unit": "\u00b0/s",
+   "digits": 1,
+   "before": 16.656155846183463,
+   "after": 18.41504380223766,
+   "change": 0.1055998738422721,
+   "change_range": [
+    0.1055998738422721,
+    0.1055998738422721
+   ],
+   "better": true
+  },
+  {
+   "key": "approach_kt",
+   "name": "Approach speed",
+   "unit": "kt",
+   "digits": 0,
+   "before": 134.2731381961776,
+   "after": 125.57849500362491,
+   "change": -0.06475340719191003,
+   "change_range": [
+    -0.0740028614179783,
+    -0.05267320887146887
+   ],
+   "better": true
+  },
+  {
+   "key": "range_index",
+   "name": "Range on internal fuel, relative",
+   "unit": "",
+   "digits": 2,
+   "before": 1.0,
+   "after": 1.0584248929274038,
+   "change": 0.058424892927403826,
+   "change_range": [
+    0.03654517103374122,
+    0.07528010652936135
+   ],
+   "better": true
+  },
+  {
+   "key": "sustained_turn_m0.6_10000",
+   "name": "Sustained turn, Mach 0.6 at 10,000 ft",
+   "unit": "\u00b0/s",
+   "digits": 1,
+   "before": 15.74810804651042,
+   "after": 16.4548513880217,
+   "change": 0.04487798403617682,
+   "change_range": [
+    0.021173826831187625,
+    0.06353149314011408
+   ],
+   "better": true
+  },
+  {
+   "key": "sustained_turn_m0.9_30000",
+   "name": "Sustained turn, Mach 0.9 at 30,000 ft",
+   "unit": "\u00b0/s",
+   "digits": 2,
+   "before": 8.957872133979642,
+   "after": 9.314497877762989,
+   "change": 0.03981143495346062,
+   "change_range": [
+    0.01578682720928004,
+    0.05871011506624191
+   ],
+   "better": true
+  },
+  {
+   "key": "dash_drag_lb",
+   "name": "Drag, Mach 1.4 at 40,000 ft",
+   "unit": "lb",
+   "digits": 0,
+   "before": 7910.356620243743,
+   "after": 8340.936417065248,
+   "change": 0.054432412783968376,
+   "change_range": [
+    0.052282788956339754,
+    0.057328669441577995
+   ],
+   "better": false
+  },
+  {
+   "key": "empty_lb",
+   "name": "Empty weight",
+   "unit": "lb",
+   "digits": 0,
+   "before": 15586.0,
+   "after": 16641.193024792206,
+   "change": 0.06770133612166096,
+   "change_range": [
+    0.044007685108153005,
+    0.09900128297780153
+   ],
+   "better": false
+  },
+  {
+   "key": "climb_m09_30k",
+   "name": "Climb rate, Mach 0.9 at 30,000 ft",
+   "unit": "ft/s",
+   "digits": 0,
+   "before": 428.8225944307087,
+   "after": 397.25935404861985,
+   "change": -0.07360442474816709,
+   "change_range": [
+    -0.09587021011755403,
+    -0.05610112563100411
+   ],
+   "better": false
+  },
+  {
+   "key": "gust_g",
+   "name": "Jolt from a sharp gust, no relief",
+   "unit": "g",
+   "digits": 2,
+   "before": 1.9206380282793267,
+   "after": 2.2171839531250996,
+   "change": 0.15439969451789115,
+   "change_range": [
+    0.1289817565925213,
+    0.17441365181508717
+   ],
+   "better": false
+  }
+ ],
+ "gusts": [
+  {
+   "mach": 0.6,
+   "altitude_ft": 1000,
+   "f16": 83579.0,
+   "larger": 118310.0,
+   "larger_relief": 98317.0,
+   "f16_relief": 70443.0,
+   "cut": 0.1689882512044628,
+   "against_f16": 0.1763361609973797
+  },
+  {
+   "mach": 0.8,
+   "altitude_ft": 1000,
+   "f16": 138610.0,
+   "larger": 202450.0,
+   "larger_relief": 163150.0,
+   "f16_relief": 114450.0,
+   "cut": 0.19412200543344038,
+   "against_f16": 0.1770435033547364
+  },
+  {
+   "mach": 0.85,
+   "altitude_ft": 35000,
+   "f16": 64781.0,
+   "larger": 89623.0,
+   "larger_relief": 76079.0,
+   "f16_relief": 55723.0,
+   "cut": 0.15112192182810213,
+   "against_f16": 0.17440298853058778
+  },
+  {
+   "mach": 0.9,
+   "altitude_ft": 10000,
+   "f16": 135180.0,
+   "larger": 196980.0,
+   "larger_relief": 160310.0,
+   "f16_relief": 112320.0,
+   "cut": 0.18616103157680985,
+   "against_f16": 0.18590028110667256
+  },
+  {
+   "mach": 1.4,
+   "altitude_ft": 40000,
+   "f16": 64728.0,
+   "larger": 88180.0,
+   "larger_relief": 83182.0,
+   "f16_relief": 61107.0,
+   "cut": 0.05667951916534364,
+   "against_f16": 0.28510072920528984
+  }
+ ],
+ "empty_estimate_lb": 16641.0,
+ "cad_weight_lb": 15931.371980270036
+}

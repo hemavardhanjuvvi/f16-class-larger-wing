@@ -1,0 +1,285 @@
+# Single source of truth for all aircraft dimensions. CAD, aero, structures and simulation read this.
+# Units are in the key names (ft, ft2, lb, slug_ft2, deg), as printed in the NASA sources.
+# status: verified = read from the cited source; derived = calculated here; not_found = still open.
+
+sources:
+  TP1538: "NASA TP-1538 (1979), Nguyen et al. Table I, p.43; three-view Fig. 2, p.95"
+  TP3355: "NASA TP-3355 (1993), Fox & Forrest. Table II, p.11 (F-16C, 1/15-scale model)"
+  AIAA_XL: "NTRS 20070003727, CAWAPI F-16XL overview. Table 1, p.2; three-view Fig. 2, p.4"
+  TM85776: "NASA TM-85776 (1984), Grafton. Table I, p.9 (0.15-scale cranked-arrow model)"
+  TM209703: "NASA/TM-1999-209703, Hahne: 0.18-scale F-16XL, low speed. Table I, p.7; Fig. 1, p.160"
+  ELEGANCE: "Piccirillo, Elegance in Flight, NASA (2014), F-16XL history. Printed page numbers"
+  NESC: "NASA/TM-2015-218675 companion F16_package, README Table 11 and F16_inertia.dml"
+
+baseline:
+  status: verified
+  wing:                       # full scale; TP3355 model values x 15 (length), x 225 (area)
+    area_ft2: 300.0           # TP1538, TP3355
+    span_ft: 30.0             # TP1538, TP3355 (theoretical, no tip launchers)
+    aspect_ratio: 3.0         # TP3355
+    taper: 0.2275             # TP3355
+    mac_ft: 11.32             # TP1538, TP3355
+    le_sweep_deg: 40.0        # TP3355
+    te_sweep_deg: 0.0         # TP3355
+    airfoil: "NACA 64A204"    # TP3355
+    thickness_ratio: 0.04     # TP3355
+  htail_model_scale:          # exposed; 1/15 scale, as printed in TP3355
+    area_both_ft2: 0.283
+    semispan_in: 4.642
+    aspect_ratio_each: 1.058
+    mac_in: 4.725
+    le_sweep_deg: 40.0
+    dihedral_deg: -10.0
+    airfoil: biconvex
+    thickness_root_tip: [0.060, 0.035]
+  vtail_model_scale:
+    area_ft2: 0.243
+    exposed_span_in: 6.733
+    aspect_ratio: 1.294
+    mac_in: 5.470
+    le_sweep_deg: 47.5
+    airfoil: biconvex
+    thickness_root_tip: [0.053, 0.030]
+  ventral_model_scale:
+    area_both_ft2: 0.071
+    exposed_span_in: 1.833
+    mac_in: 3.321
+    le_sweep_deg: 30.0
+    cant_deg: 15.0
+  wetted_area_model_scale_ft2: {fuselage: 3.448, wing: 1.516, htail: 0.568, vtail: 0.572, ventral: 0.136}
+  model_scale: 15.0
+  overall_m: {length: 15.09, height: 5.01, span_over_tip_stores: 9.45}   # TP1538 Fig. 2
+  mass:
+    weight_lb: 20500.0        # TP1538, NESC
+    ixx_slug_ft2: 9496.0
+    iyy_slug_ft2: 55814.0
+    izz_slug_ft2: 63100.0
+    ixz_slug_ft2: 982.0
+    aero_reference_cg_mac: 0.35
+  control_limits_deg: {htail: 25.0, htail_differential: 5.375, flaperon: 21.5, rudder: 30.0, le_flap: 25.0, speed_brake: 60.0}
+
+trim_reference:               # NESC: the Stage 1 acceptance case
+  status: verified
+  altitude_ft: 10013.0
+  true_airspeed_ft_s: 565.6854
+  cg_mac: 0.25
+  pitch_deg: 2.6538
+  htail_deg: -3.2410
+  throttle_pct: 13.9019
+
+larger_wing:
+  status: derived             # baseline wing scaled to 1.25 x area at constant aspect ratio, taper, sweep
+  area_factor: 1.25
+
+cranked_arrow:
+  status: verified
+  span_ft: 32.4               # AIAA_XL
+  wing_area_ft2: 646.37       # AIAA_XL (total)
+  reference_area_ft2: 600.0   # AIAA_XL (use for coefficients)
+  reference_aspect_ratio: 1.75
+  reference_chord_ft: 24.7
+  theoretical_root_chord_ft: 41.75
+  tip_chord_ft: 5.40          # AIAA_XL Fig. 2
+  crank_buttline_in: 137.096  # AIAA_XL Fig. 2
+  le_sweep_inboard_deg: 70.0
+  le_sweep_outboard_deg: 50.0
+  length_ft: 54.155
+  height_ft: 17.606
+  typical_takeoff_weight_lb: 35000.0
+  fuselage_stretch_in: 56.0   # ELEGANCE p.69: two plugs, needed for the longer wing and extra fuel
+  planform:                   # x in ft aft of the nose tip, full scale. TM209703 Fig. 1(a), 0.18 scale, unless noted
+    tip_te_x_ft: 47.67        # printed: (7.61 + 0.97) / 0.18
+    moment_ref_x_ft: 30.12    # printed: (3.38 + 0.46 x 4.44) / 0.18; 46% of the reference chord
+    inboard_te_x_ft: 46.6     # traced, +/-0.3 ft
+    crank_te_x_ft: 46.2       # traced, +/-0.3 ft
+    te_crank_bl_ft: 10.17     # printed: 1.83 / 0.18
+    body_end_x_ft: 51.2       # traced
+    shelf_bl_ft: 3.44         # traced
+    blend_x_bl_ft: [[15.4, 2.73]]   # traced: S-shaped blend between fuselage and wing
+    strake_bl_ft: 2.2         # traced
+    root_bl_ft: 5.0           # traced: where the 70 deg edge starts
+    thickness_root_crank_tip: [0.0297, 0.045, 0.045]   # TM209703 Table I
+  low_speed_model:            # TM85776: an early research shape, not the production F-16XL
+    scale: 0.15
+    area_ft2: 13.5
+    span_ft: 4.86
+    aspect_ratio: 1.75
+    taper: 0.10
+    airfoil: "NACA 64A003.2"
+
+falcon21_model_scale:         # TP3355 Table I and Fig. 1: F-16 body with a 630 ft2 (full scale) tailless wing. Used only to test the method
+  area_ft2: 2.800
+  span_in: 27.753
+  taper: 0.1168
+  mac_in: 17.555
+  root_chord_in: 26.02        # derived from area, span and taper
+  tip_chord_in: 3.04
+  le_sweep_deg: 50.0
+  moment_reference_fs_in: 21.683
+  thickness_root_tip: [0.025, 0.045]
+
+# Outer shape for CAD, traced from NASA TP-3355 Fig. 2 (tools/trace_threeview.py). MODEL-SCALE INCHES: multiply by
+# baseline.model_scale for the aircraft. FS = fuselage station, z = height above WL 6.607, half_width from centreline.
+# Fig. 2 is squashed vertically by 3.8% in the scan (its 24.00 in span and 40/47.5 deg edges show it); heights are corrected.
+# traced = read from the drawing, about +/-0.05 in (0.75 in full scale). estimated = chosen here; the drawing does not show it.
+outer_shape:
+  status: traced
+  wl_reference_in: 6.607      # printed on Fig. 2
+  fs_probe_tip_in: -1.783     # printed on Fig. 2
+  overall_length_in: 39.47    # printed on Fig. 2: probe tip to fin trailing edge
+  moment_reference_fs_in: 21.377   # printed: 0.35 mean chord. Fixes the wing position
+  # Each body is a row of smooth cross-sections: [FS, half_width, z_top, z_bottom, z_widest]. z_widest is estimated.
+  main_body:                  # nose, spine and rear fuselage. exponents 2 = ellipse
+    exponents: [2.0, 2.1]     # upper, lower; estimated
+    sections:
+      - [0.00, 0.17, -0.31, -0.64, -0.48]
+      - [0.50, 0.40, -0.04, -0.70, -0.37]
+      - [1.50, 0.74,  0.29, -0.80, -0.28]
+      - [3.00, 1.07,  0.79, -0.88, -0.10]
+      - [5.00, 1.29,  1.25, -0.91,  0.05]
+      - [7.00, 1.36,  1.53, -0.83,  0.10]
+      - [9.00, 1.42,  1.69, -0.73,  0.10]
+      - [10.43, 1.48,  1.82, -0.65,  0.10]
+      - [12.00, 1.58,  1.94, -0.69,  0.02]
+      - [13.25, 1.72,  2.05, -1.35, -0.26]
+      - [14.50, 1.92,  2.08, -2.10, -0.64]
+      - [15.75, 2.02,  1.97, -2.41, -0.86]
+      - [17.00, 2.05,  1.88, -2.48, -0.91]
+      - [20.00, 2.04,  1.72, -2.47, -0.85]
+      - [23.00, 2.01,  1.64, -2.38, -0.71]
+      - [26.00, 1.96,  1.63, -2.27, -0.50]
+      - [29.00, 1.86,  1.65, -2.06, -0.28]
+      - [32.00, 1.68,  1.64, -1.81, -0.07]
+      - [34.10, 1.52,  1.52, -1.47,  0.03]
+      - [36.47, 1.47,  1.48, -1.42,  0.03]
+  canopy:                     # lower half is buried in the body
+    exponents: [2.2, 2.0]
+    sections:
+      - [6.10, 0.20,  1.32,  0.83,  1.09]
+      - [7.00, 0.69,  2.21,  0.88,  1.40]
+      - [8.00, 0.90,  2.66,  0.93,  1.61]
+      - [9.25, 0.97,  2.91,  0.99,  1.71]
+      - [10.50, 0.94,  2.96,  1.04,  1.77]
+      - [12.00, 0.79,  2.73,  1.14,  1.77]
+      - [13.25, 0.62,  2.42,  1.25,  1.77]
+      - [14.70, 0.28,  1.95,  1.35,  1.66]
+  inlet_body:                 # chin intake; blends into the main body near FS 16
+    exponents: [2.6, 2.1]
+    sections:
+      - [10.43, 2.04, -1.01, -2.42, -1.35]
+      - [11.75, 2.07, -0.83, -2.43, -1.30]
+      - [13.25, 2.07, -0.57, -2.42, -1.19]
+      - [15.00, 2.04, -0.21, -2.43, -1.07]
+      - [17.00, 1.98,  0.00, -2.41, -0.97]
+  strake_shelf:               # flat lens each side: forward strakes, wing junction, rear shelf that carries the tails
+    edge_z: 0.08
+    # [FS, half_width, z_top_centre, z_bottom_centre, edge_half_thickness]
+    sections:
+      - [5.60, 1.05, 0.25, -0.10, 0.02]
+      - [6.50, 1.545, 0.55, -0.30, 0.02]
+      - [8.00, 1.75, 0.80, -0.35, 0.02]
+      - [10.00, 1.985, 0.98, -0.38, 0.03]
+      - [12.00, 2.34, 1.06, -0.42, 0.03]
+      - [14.50, 3.01, 1.12, -0.55, 0.04]
+      - [17.00, 3.54, 1.14, -0.62, 0.05]
+      - [19.50, 3.52, 1.10, -0.62, 0.06]
+      - [23.50, 2.78, 1.05, -0.65, 0.10]
+      - [27.00, 2.78, 0.95, -0.65, 0.12]
+      - [31.00, 2.78, 0.75, -0.55, 0.12]
+      - [34.90, 2.78, 0.22, -0.10, 0.04]
+  inlet_duct:                 # blind duct to the engine face; opening area is set by the table value
+    inlet_area_in2: 3.674     # TP3355 Table II
+    engine_face: {fs: 22.0, radius: 1.10, z: -0.15}        # estimated
+    mid: {fs: 15.0, half_width: 1.50, z_top: -0.57, z_bottom: -2.02, z_widest: -1.25}   # estimated
+  nozzle: {fs_exit: 36.47, exit_radius: 1.30, fs_end: 33.5, end_radius: 1.10, z: 0.03}   # estimated radii
+  probe: {tip_radius: 0.02, base_radius: 0.05, fs_base: 0.4, z: -0.52}                   # estimated radii
+  wing_placement: {z: 0.08, inboard_bl: 2.0, te_half_thickness_chord: 0.0008}            # no twist or dihedral in the sources
+  htail_placement: {root_bl: 2.78, bury: 0.10, root_z: 0.03, te_fs: 36.45, corner_clip: [0.60, 0.70]}   # clip: [along chord, along span]
+  vtail_placement: {tip_z: 8.33}
+  fin_fairing: {z_low: 1.35, z_high: 3.03, le_fs: [21.92, 28.50], te_fs: [35.00, 35.24], half_thickness: [0.54, 0.18]}
+  ventral_placement: {z_root: -1.63, bl_root: 1.13, z_mid: -2.91, z_tip: -3.54, le_fs: [25.73, 26.44, 26.79], te_fs: [29.46, 29.46, 26.95], thickness_ratio: 0.0389}
+
+# Stage 3: wing comparison inputs. Anything marked "assumed" is also varied in the uncertainty run.
+wing_study:
+  empty_weight_lb: {baseline: 15586, cranked: 19690}   # ELEGANCE p.60-61: F-16A and F-16XL-1
+  internal_fuel_lb: {baseline: 6950, cranked: 11273}   # ELEGANCE p.69 (about 5,800 fuselage + 1,150 wing) and p.84
+  wing_fuel_baseline_lb: 1150                          # ELEGANCE p.69
+  operating_items_lb: 1400        # assumed: pilot, oil, unusable fuel, two tip launchers and gun; gives NASA's 20,500 lb at half fuel
+  design_weight_lb: {baseline: 22500, cranked: 35000}  # 9 g design weight. F-16A assumed; F-16XL from ELEGANCE p.61
+  weight_realism_factor: 1.6      # assumed: real growth over the handbook estimate; the F-16XL's own factor is computed in wings/weight.py
+  alpha_limit_deg: 25.0           # F-16 limiter (TP1538); ELEGANCE says the F-16XL limiter was similar
+  approach_alpha_deg: 13.0        # ELEGANCE p.121
+  warp_gain: 0.15                 # assumed, 0 to 0.30: supersonic drag due to lift saved by the 70 deg edge lying behind the Mach cone (theory limit 0.41 at Mach 1.4)
+  published_checks:               # ELEGANCE p.116-117, flight test, both aircraft with missiles
+    sustained_turn_m09_30k: 0.70  # F-16XL turn rate / F-16
+    instantaneous_turn_30k: 1.14
+    lift_drag_m14: 1.25
+    range_internal_fuel: 1.53     # against the F-16C
+
+# Stage 5: wing structure. Our own representative design, checked against the F-16 wing model in AFWAL-TR-88-3041.
+structure:
+  status: assumed                # design choices and handbook-style allowances, not F-16 data
+  alloy: "7050-T7451"            # strengths and sources: data/materials.yaml
+  ultimate_factor: 1.5           # limit to ultimate
+  durability_ksi: 30.0           # highest skin stress allowed at limit load; what the F-16's published skins see in the same model (structures/f16_check.py)
+  hole_factor: 0.80              # skin left between fastener holes: 0.25 in holes, 1.25 in apart
+  min_gauge_in: {skin: 0.080, web: 0.060}
+  non_optimum_factor: 1.25       # structure weight used for inertia relief in the sizing loads only; on the safe side of the calibrated 1.4 in structures/weight.py
+  secondary_psf: {leading_edge: 5.4, trailing_edge: 5.4}   # flaps per ft2 of their plan area: AFWAL-TR-88-3041, 1,038 lb with flaps less 840 lb without, F-16
+  root_fitting_fraction: 0.10    # wing-to-body fittings as a share of box weight; compared with the hand check in structures/verify.py
+  f16_check:                     # AFWAL-TR-88-3041 (DTIC ADA200289), sections 2.1 to 2.4: General Dynamics finite element model of one F-16 wing
+    joint_bl_in: 41.5
+    torque_box_lb: 840           # flaps removed (model D-3)
+    with_flaps_lb: 1038          # model D-2
+    skin_in: [0.5, 0.2]          # inboard, outboard
+    first_bending_hz: 10.52      # model D-3, held at the joint
+    test_load: {pounds: 30000, bl_in: 120.0, model_deflection_in: 2.7, measured_deflection_in: 5.0}
+
+# Stage 7: inner layout of the larger-wing aircraft. Inches, CAD axes: x right, y up (waterline), z aft (fuselage station + 30).
+full_cad:
+  status: assumed        # layout choices by this project unless a source is named
+  skin_in: 0.08          # body skin; the body is laid out, not sized
+  rim_in: 3.0            # depth of the body frames below the outer shape
+  engine:                # F100-PW-220, https://engineering.purdue.edu/AAE/research/propulsion/Info/jets/tfans/f100
+    length: 191.0
+    inlet_dia: 34.8
+    max_dia: 46.5
+    weight_lb: 3234.0
+    max_dia_z: [455.0, 505.0]    # assumed: where along the body the largest diameter sits
+  gear:                  # tyres, track and wheel base: https://aerospaceweb.org/aircraft/fighter/f16/
+    main_tyre: [27.75, 8.75, 14.5]
+    nose_tyre: [18.0, 5.7, 8.0]
+    track: 93.5
+    wheel_base: 158.0
+    ground_y: 26.9       # from the published height, 5.01 m, with the fin tip at 224.1
+    main_z: 366.0        # about 12 deg behind the centre of gravity
+    main_stowed: [16.96, 75.69, 341.46, 38.7, 11.57]   # wheel centre; tilt and yaw, deg. Found by search for the most clearance
+    main_pivot: [18.62, 75.37]   # leg hinge x, y; its z follows from equal leg length down and stowed
+    leg_offset: 6.3      # leg end to wheel centre, along the axle
+    leg_radius: 1.6
+    nose_pivot: [65.4, 232.0]
+    squash: 0.10         # tyre deflection on the ground, fraction of the radius
+  wing:
+    lef_hinge: 0.141
+    lef_bl: [54.6, 199.0]
+    flap_hinge: 0.79
+    flap_nose: 0.0082    # radius of the flaperon nose, fraction of chord
+    flap_bl_in: 43.2
+    flap_span: 0.72
+    gap: 0.15
+    control_skin: 0.063
+  htail:
+    pivot_z: 524.0        # quarter chord
+    gap: 0.6
+  rudder:
+    hinge: 0.72
+    y: [146.0, 216.0]
+  speedbrake:
+    z: 527.6
+    bl: [28.5, 39.3]     # stops short of the tail root, which swings inboard as it turns
+    travel_deg: 60.0     # total opening, NASA TP-1538
+  frames:                # z, thickness; joints are added from the wing spars
+    plain: [[82.3, 0.2], [110, 0.2], [138, 0.3], [186.9, 0.6], [210, 0.25], [232, 0.3], [262, 0.25], [288, 0.45], [410, 0.45], [440, 0.3], [470, 0.3], [500, 0.3], [524, 0.8], [560, 0.25]]
+    joint_thickness: 0.9
+    joint_rim_in: 8.0    # deeper rings where they carry the wing
+    longerons_y: [73.0, 91.5, 117.5]

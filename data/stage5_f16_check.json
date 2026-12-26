@@ -1,0 +1,84 @@
+{
+ "model": {
+  "ideal_lb": 774.8209419962964,
+  "factor": 1.0841214459637245,
+  "deflection_in": 2.046015245241436,
+  "frequency_hz": [
+   14.95809,
+   48.09414,
+   63.186
+  ]
+ },
+ "thin_webs": {
+  "ideal_lb": 724.8163317869178,
+  "factor": 1.1589142837456703,
+  "deflection_in": 2.1852807101924916,
+  "frequency_hz": [
+   14.57914,
+   45.79323,
+   59.29204
+  ]
+ },
+ "thick_webs": {
+  "ideal_lb": 874.8301624150535,
+  "factor": 0.9601863722680738,
+  "deflection_in": 1.9085407659328613,
+  "frequency_hz": [
+   15.17007,
+   49.12378,
+   64.81347
+  ]
+ },
+ "whole_root_held": {
+  "ideal_lb": 774.8209419962964,
+  "factor": 1.0841214459637245,
+  "deflection_in": 1.6640220056982482,
+  "frequency_hz": [
+   16.03729,
+   52.01203,
+   67.9404
+  ]
+ },
+ "limit_stress": {
+  "lower 0-0.1": {
+   "peak_ksi": 30.24277753840757,
+   "p95_ksi": 29.005864362195915,
+   "case": "Pull-up M1.4 800 kt, wing tanks empty"
+  },
+  "lower 0.1-0.25": {
+   "peak_ksi": 25.224272423639608,
+   "p95_ksi": 24.873922924046216,
+   "case": "Roll, flaperon down M0.9, wing tanks empty"
+  },
+  "lower 0.25-0.5": {
+   "peak_ksi": 22.23004693699623,
+   "p95_ksi": 21.27445258293392,
+   "case": "Pull-up M1.4 800 kt, full fuel"
+  },
+  "lower 0.5-0.8": {
+   "peak_ksi": 18.33695509435786,
+   "p95_ksi": 17.616877634932443,
+   "case": "Pull-up M1.4 800 kt, full fuel"
+  },
+  "upper 0-0.1": {
+   "peak_ksi": 32.11972353563511,
+   "p95_ksi": 30.663341722785432,
+   "case": "Roll, flaperon down M0.9, wing tanks empty"
+  },
+  "upper 0.1-0.25": {
+   "peak_ksi": 27.649651495686218,
+   "p95_ksi": 26.926712939852465,
+   "case": "Pull-up M1.4 800 kt, full fuel"
+  },
+  "upper 0.25-0.5": {
+   "peak_ksi": 24.507339848073407,
+   "p95_ksi": 23.499189015811766,
+   "case": "Pull-up M1.4 800 kt, full fuel"
+  },
+  "upper 0.5-0.8": {
+   "peak_ksi": 20.164206933588353,
+   "p95_ksi": 18.10426209994061,
+   "case": "Pull-up M1.4 800 kt, full fuel"
+  }
+ }
+}

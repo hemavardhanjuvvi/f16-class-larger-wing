@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.step -text

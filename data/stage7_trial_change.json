@@ -1,0 +1,16 @@
+{
+ "rudder": {
+  "moved_in": -3.946663142651005,
+  "hinge_moved_in": -3.7936711760384014,
+  "weight_before": 47.57374129332749,
+  "weight_after": 54.461529459770205,
+  "problems": []
+ },
+ "flaperon_right": {
+  "moved_in": -7.293919586181687,
+  "hinge_moved_in": -7.293919586149855,
+  "weight_before": 106.32682201260725,
+  "weight_after": 121.91181309506797,
+  "problems": []
+ }
+}

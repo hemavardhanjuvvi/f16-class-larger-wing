@@ -1,0 +1,79 @@
+{
+ "baseline": {
+  "bodies": 1,
+  "volume_ft3": 734.613,
+  "area_ft2": 1607.04,
+  "length_in": 592.05,
+  "span_in": 360.0,
+  "height_in": 178.05,
+  "problems": [],
+  "seconds": 55.0,
+  "mismatches": []
+ },
+ "wing area +25%": {
+  "bodies": 1,
+  "volume_ft3": 758.492,
+  "area_ft2": 1726.09,
+  "length_in": 592.05,
+  "span_in": 402.49,
+  "height_in": 178.05,
+  "problems": [],
+  "seconds": 70.0,
+  "mismatches": []
+ },
+ "wing sweep 45 deg": {
+  "bodies": 1,
+  "volume_ft3": 734.295,
+  "area_ft2": 1606.15,
+  "length_in": 592.05,
+  "span_in": 360.0,
+  "height_in": 178.05,
+  "problems": [],
+  "seconds": 66.6,
+  "mismatches": []
+ },
+ "tail span +10%": {
+  "bodies": 1,
+  "volume_ft3": 736.345,
+  "area_ft2": 1619.73,
+  "length_in": 592.05,
+  "span_in": 360.0,
+  "height_in": 178.05,
+  "problems": [],
+  "seconds": 65.3,
+  "mismatches": []
+ },
+ "spine raised 2.25 in": {
+  "bodies": 1,
+  "volume_ft3": 739.477,
+  "area_ft2": 1608.43,
+  "length_in": 592.05,
+  "span_in": 360.0,
+  "height_in": 178.05,
+  "problems": [],
+  "seconds": 60.8,
+  "mismatches": []
+ },
+ "inlet area +10%": {
+  "bodies": 1,
+  "volume_ft3": 733.654,
+  "area_ft2": 1606.93,
+  "length_in": 592.05,
+  "span_in": 360.0,
+  "height_in": 178.05,
+  "problems": [],
+  "seconds": 61.0,
+  "mismatches": []
+ },
+ "back to baseline": {
+  "bodies": 1,
+  "volume_ft3": 734.613,
+  "area_ft2": 1607.04,
+  "length_in": 592.05,
+  "span_in": 360.0,
+  "height_in": 178.05,
+  "problems": [],
+  "seconds": 67.0,
+  "mismatches": []
+ }
+}

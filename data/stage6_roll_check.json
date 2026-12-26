@@ -1,0 +1,3845 @@
+{
+ "about": "Use of each limit, 1.00 = at the limit: yield and durability at limit load, the rest at 1.5 times. Loads: limit, net of weight, buttline 41.5 in, ft-lb.",
+ "mach": 0.9,
+ "alt_ft": 1000.0,
+ "larger": {
+  "design": "l_dur",
+  "twist_check": {
+   "twist_ft_lb": 48126.81269540782,
+   "time_s": 2.375000000000017,
+   "roll_rate_dps": 180.7590511932819,
+   "nz": 6.672668276698756,
+   "stage5_nose_up": 30808.76077084345,
+   "stage5_nose_down": -132436.6045835504,
+   "ratio": 1.5621145249358321,
+   "parts": {
+    "roll_rate": 21886.646992511596,
+    "flaperon": 19535.049345831194,
+    "sideslip_and_yaw": 1413.1529376085164,
+    "pitch_rate": 4349.8170491688215,
+    "wing_weight": 7517.363006907805,
+    "steady lift and the rest": -6575.216636620113
+   },
+   "largest_gap_plant_to_stage5_ft_lb": 0.0007332445675274357,
+   "buttline_in": 41.5,
+   "axis": "40% chord, both"
+  },
+  "flown": {
+   "rolling pull-up": {
+    "roll_rate_max": 231.5817737676948,
+    "nz_max": 7.718758321044294,
+    "flaperon_max": 10.6180232249894,
+    "plant largest nose-up twist": 48126.81269540782,
+    "plant largest nose-down twist": -60355.09773580065,
+    "plant largest bending": 374294.2916641812
+   },
+   "roll reversal": {
+    "roll_rate_max": 231.5817737676948,
+    "nz_max": 7.1069209225128445,
+    "flaperon_max": 10.6180232249894,
+    "plant largest nose-up twist": 50994.88069494587,
+    "plant largest nose-down twist": -56711.08302988643,
+    "plant largest bending": 357581.846327748
+   },
+   "7.2 g turn, 100 ft gust": {
+    "roll_rate_max": 0.5026694988985344,
+    "nz_max": 10.18445197001046,
+    "flaperon_max": 5.568194720870027,
+    "plant largest nose-up twist": 32536.84806401284,
+    "plant largest nose-down twist": -322.27016839010594,
+    "plant largest bending": 464130.78776012297
+   },
+   "7.2 g turn, 200 ft gust": {
+    "roll_rate_max": 0.5886472885459054,
+    "nz_max": 9.750473442149415,
+    "flaperon_max": 7.927902640378719,
+    "plant largest nose-up twist": 38399.24623494108,
+    "plant largest nose-down twist": -17653.71375221871,
+    "plant largest bending": 422374.03463230905
+   },
+   "7.2 g turn, 350 ft gust": {
+    "roll_rate_max": 0.4605596702556266,
+    "nz_max": 9.486559547935572,
+    "flaperon_max": 8.063492142234807,
+    "plant largest nose-up twist": 37775.702303844984,
+    "plant largest nose-down twist": -29783.621322244122,
+    "plant largest bending": 408159.70000105066
+   }
+  },
+  "stage5": {
+   "yield": {
+    "use": 0.8342301478684574,
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "tension": {
+    "use": 0.783240302647574,
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "compression": {
+    "use": 0.8172428720189928,
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "shear": {
+    "use": 0.9764892128781676,
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "durability": {
+    "use": 0.9855633524392304,
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "buckling": {
+    "use": 0.9485414305272696,
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   }
+  },
+  "new": {
+   "yield": {
+    "use": 1.0402871481124927,
+    "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+   },
+   "tension": {
+    "use": 0.962557475944832,
+    "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+   },
+   "compression": {
+    "use": 0.974450386060109,
+    "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+   },
+   "shear": {
+    "use": 1.2737512096619714,
+    "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+   },
+   "durability": {
+    "use": 1.127876978377313,
+    "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+   },
+   "buckling": {
+    "use": 1.3668972623568592,
+    "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+   }
+  },
+  "by_group": {
+   "7.2 g rolls": {
+    "yield": {
+     "use": 1.0402871481124927,
+     "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+    },
+    "tension": {
+     "use": 0.962557475944832,
+     "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+    },
+    "compression": {
+     "use": 0.974450386060109,
+     "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+    },
+    "shear": {
+     "use": 1.2737512096619714,
+     "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+    },
+    "durability": {
+     "use": 1.127876978377313,
+     "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+    },
+    "buckling": {
+     "use": 1.3668972623568592,
+     "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread"
+    }
+   },
+   "9 g with relief": {
+    "yield": {
+     "use": 0.7788759684255364,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "tension": {
+     "use": 0.7920269975236945,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "compression": {
+     "use": 0.7197556043153975,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "shear": {
+     "use": 0.9530971393274794,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "durability": {
+     "use": 1.013794556830329,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "buckling": {
+     "use": 1.1403711278475015,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    }
+   },
+   "flown rolling pull-up": {
+    "yield": {
+     "use": 0.934013308122142,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "tension": {
+     "use": 0.8644488571869856,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "compression": {
+     "use": 0.8729584424640761,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "shear": {
+     "use": 1.1438490560629393,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "durability": {
+     "use": 1.0151707295492993,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "buckling": {
+     "use": 1.2274174739307877,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    }
+   },
+   "flown roll reversal": {
+    "yield": {
+     "use": 1.004286027762705,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "tension": {
+     "use": 0.9277314824811345,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "compression": {
+     "use": 0.9402292279102036,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "shear": {
+     "use": 1.2298712193823922,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "durability": {
+     "use": 1.0834676637853244,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "buckling": {
+     "use": 1.3205610241492298,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    }
+   },
+   "flown turn with gust": {
+    "yield": {
+     "use": 0.7261879553734472,
+     "case": "Flown 7.2 g turn, 200 ft gust: largest nose-up twist"
+    },
+    "tension": {
+     "use": 0.7867496324306683,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "compression": {
+     "use": 0.696916169283777,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "shear": {
+     "use": 0.8883245445905604,
+     "case": "Flown 7.2 g turn, 200 ft gust: largest nose-up twist"
+    },
+    "durability": {
+     "use": 1.0070395295112553,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "buckling": {
+     "use": 1.0369441451845502,
+     "case": "Flown 7.2 g turn, 200 ft gust: largest nose-up twist"
+    }
+   }
+  },
+  "passes": false,
+  "passes_reversal": false,
+  "root_range": {
+   "stage5": {
+    "net_bending_ft_lb": [
+     -104034.4006395275,
+     522749.6006174013
+    ],
+    "net_twist_ft_lb": [
+     -128042.8759398365,
+     36443.26997355389
+    ]
+   },
+   "new": {
+    "net_bending_ft_lb": [
+     136845.53260441424,
+     514081.4588560841
+    ],
+    "net_twist_ft_lb": [
+     -63302.75032142925,
+     60868.02978727344
+    ]
+   },
+   "reversal": {
+    "net_bending_ft_lb": [
+     144367.75664444803,
+     383620.5566963755
+    ],
+    "net_twist_ft_lb": [
+     -57282.888310539,
+     53173.23945057446
+    ]
+   }
+  },
+  "cases": {
+   "7.2 g, 0 deg/s, wing going down, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 24617.80134393286,
+    "net_bending_ft_lb": 224676.68924817062,
+    "net_twist_ft_lb": 32428.21103180613,
+    "use": {
+     "yield": 0.5741979427447038,
+     "tension": 0.5347009762505739,
+     "compression": 0.5323068112214144,
+     "shear": 0.7036244796756059,
+     "durability": 0.6390663903089658,
+     "buckling": 0.7536519448150013
+    },
+    "worst": 0.7536519448150013,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 0.7402228235830537,
+    "tip_in": 7.74068020801155,
+    "tip_twist_deg": -1.0497659250041733,
+    "note": ""
+   },
+   "7.2 g, 0 deg/s, wing going up, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": -0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.6180232249894,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 90796.35446970869,
+    "net_bending_ft_lb": 514081.4588560841,
+    "net_twist_ft_lb": 4534.942569591774,
+    "use": {
+     "yield": 0.7035487308159489,
+     "tension": 0.7546632151799039,
+     "compression": 0.7216461478449213,
+     "shear": 0.8522114955195189,
+     "durability": 0.965968915430277,
+     "buckling": 0.9350336719629826
+    },
+    "worst": 0.965968915430277,
+    "check": "durability",
+    "place": {
+     "zone": "lower skin 2 0",
+     "x_in": 343.2,
+     "y_in": 107.5,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.417
+    },
+    "upper_skin_panel": 0.9236083609189303,
+    "tip_in": 12.659210239137924,
+    "tip_twist_deg": -2.0031550398417233,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going down, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.8514436969790934,
+    "spread": "local",
+    "net_shear_lb": 37527.02826121554,
+    "net_bending_ft_lb": 316492.31349335465,
+    "net_twist_ft_lb": 36600.64342317305,
+    "use": {
+     "yield": 0.6892351811716002,
+     "tension": 0.6487741392171613,
+     "compression": 0.6372163153322846,
+     "shear": 0.8438841519716915,
+     "durability": 0.8146226311365435,
+     "buckling": 0.9630085676385044
+    },
+    "worst": 0.9630085676385044,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 0.9630085676385044,
+    "tip_in": 10.510562955898965,
+    "tip_twist_deg": -1.643581570143406,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going up, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": -120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.6180232249894,
+    "damping_factor": 0.8514436969790934,
+    "spread": "local",
+    "net_shear_lb": 78671.9387987107,
+    "net_bending_ft_lb": 426459.7022653399,
+    "net_twist_ft_lb": -5134.834933651029,
+    "use": {
+     "yield": 0.562141478998071,
+     "tension": 0.6216614776978546,
+     "compression": 0.6005041786221831,
+     "shear": 0.6827526162451744,
+     "durability": 0.8006722381629108,
+     "buckling": 0.803144309731863
+    },
+    "worst": 0.803144309731863,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 0",
+     "x_in": 315.5,
+     "y_in": 70.5,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.183
+    },
+    "upper_skin_panel": 0.7584813584021569,
+    "tip_in": 10.11023606086264,
+    "tip_twist_deg": -1.743931698868881,
+    "note": ""
+   },
+   "7.2 g, 240 deg/s, wing going down, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": 240.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.8598443542808436,
+    "spread": "local",
+    "net_shear_lb": 50831.31009462735,
+    "net_bending_ft_lb": 410085.28967769566,
+    "net_twist_ft_lb": 40482.262341252295,
+    "use": {
+     "yield": 0.8071464918298578,
+     "tension": 0.8016471456819013,
+     "compression": 0.7447336012338138,
+     "shear": 0.9876089806995839,
+     "durability": 1.0261083464728338,
+     "buckling": 1.1880199152357527
+    },
+    "worst": 1.1880199152357527,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.1880199152357527,
+    "tip_in": 13.355172794692372,
+    "tip_twist_deg": -2.2523844048850425,
+    "note": ""
+   },
+   "7.2 g, 240 deg/s, wing going up, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": -240.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.6180232249894,
+    "damping_factor": 0.8598443542808436,
+    "spread": "local",
+    "net_shear_lb": 67046.67743524384,
+    "net_bending_ft_lb": 340237.46524077945,
+    "net_twist_ft_lb": -19554.558632099564,
+    "use": {
+     "yield": 0.47504644718664857,
+     "tension": 0.5021419605130999,
+     "compression": 0.5024753722501673,
+     "shear": 0.5798692449392487,
+     "durability": 0.6475934200883947,
+     "buckling": 0.7587471485299782
+    },
+    "worst": 0.7587471485299782,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar J",
+     "x_in": 296.9,
+     "y_in": 44.1,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.017
+    },
+    "upper_skin_panel": 0.5938047533176827,
+    "tip_in": 7.659958863744928,
+    "tip_twist_deg": -1.6359274339308694,
+    "note": ""
+   },
+   "9 g, flaperons -11 deg, full fuel": {
+    "group": "9 g with relief",
+    "nz": 9.0,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 7.321904471042216,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -11.0,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 59775.85025170265,
+    "net_bending_ft_lb": 433357.71975295583,
+    "net_twist_ft_lb": 50147.46968861442,
+    "use": {
+     "yield": 0.7788759684255364,
+     "tension": 0.7920269975236945,
+     "compression": 0.7197556043153975,
+     "shear": 0.9530971393274794,
+     "durability": 1.013794556830329,
+     "buckling": 1.1403711278475015
+    },
+    "worst": 1.1403711278475015,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.1403711278475015,
+    "tip_in": 13.163304304590033,
+    "tip_twist_deg": -2.074255538328313,
+    "note": ""
+   },
+   "7.2 g, 0 deg/s, wing going down, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 26112.80913999069,
+    "net_bending_ft_lb": 224696.73122788972,
+    "net_twist_ft_lb": 28213.078143654668,
+    "use": {
+     "yield": 0.5575101851572584,
+     "tension": 0.5186982750812811,
+     "compression": 0.5160118913920533,
+     "shear": 0.6834306527392155,
+     "durability": 0.6193199154682266,
+     "buckling": 0.7323241971169766
+    },
+    "worst": 0.7323241971169766,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 0.7265243190715462,
+    "tip_in": 7.649328574842335,
+    "tip_twist_deg": -1.031538310042901,
+    "note": ""
+   },
+   "7.2 g, 0 deg/s, wing going up, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": -0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.6180232249894,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 92194.42992026705,
+    "net_bending_ft_lb": 513677.6069639721,
+    "net_twist_ft_lb": 360.6652125384717,
+    "use": {
+     "yield": 0.6840106561311825,
+     "tension": 0.7499580693824444,
+     "compression": 0.72130565645242,
+     "shear": 0.8285636099325483,
+     "durability": 0.9617408752698934,
+     "buckling": 0.9153288961917752
+    },
+    "worst": 0.9617408752698934,
+    "check": "durability",
+    "place": {
+     "zone": "upper skin J 2",
+     "x_in": 374.3,
+     "y_in": 44.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.017
+    },
+    "upper_skin_panel": 0.9153288961917752,
+    "tip_in": 12.560654389046363,
+    "tip_twist_deg": -1.9835477001664765,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going down, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.8662982405737311,
+    "spread": "local",
+    "net_shear_lb": 39220.14269634015,
+    "net_bending_ft_lb": 318118.92507329443,
+    "net_twist_ft_lb": 32521.40975201028,
+    "use": {
+     "yield": 0.6744719503461617,
+     "tension": 0.6346724899690428,
+     "compression": 0.622704042146249,
+     "shear": 0.8260321961415906,
+     "durability": 0.7962021176925409,
+     "buckling": 0.9508037398576404
+    },
+    "worst": 0.9508037398576404,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 0.9508037398576404,
+    "tip_in": 10.46365183440623,
+    "tip_twist_deg": -1.6351689909088198,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going up, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": -120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.6180232249894,
+    "damping_factor": 0.8662982405737311,
+    "spread": "local",
+    "net_shear_lb": 80213.92172674314,
+    "net_bending_ft_lb": 426547.3625054647,
+    "net_twist_ft_lb": -12090.604978989373,
+    "use": {
+     "yield": 0.570486680329853,
+     "tension": 0.6222700786907963,
+     "compression": 0.6050951033914993,
+     "shear": 0.6936963875069172,
+     "durability": 0.8053130958571383,
+     "buckling": 0.7785772701140674
+    },
+    "worst": 0.8053130958571383,
+    "check": "durability",
+    "place": {
+     "zone": "upper skin J 2",
+     "x_in": 374.3,
+     "y_in": 44.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.017
+    },
+    "upper_skin_panel": 0.7470528105842856,
+    "tip_in": 10.045467944492001,
+    "tip_twist_deg": -1.8165573663067716,
+    "note": ""
+   },
+   "7.2 g, 240 deg/s, wing going down, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": 240.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.8696652702297903,
+    "spread": "local",
+    "net_shear_lb": 52518.98276527775,
+    "net_bending_ft_lb": 412241.5071037496,
+    "net_twist_ft_lb": 36607.00262030534,
+    "use": {
+     "yield": 0.7928204246640037,
+     "tension": 0.7879051000236753,
+     "compression": 0.7306866385171381,
+     "shear": 0.9702822590568164,
+     "durability": 1.0085185280303044,
+     "buckling": 1.1783316071096488
+    },
+    "worst": 1.1783316071096488,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.1783316071096488,
+    "tip_in": 13.312657857427794,
+    "tip_twist_deg": -2.2457470307489027,
+    "note": ""
+   },
+   "7.2 g, 240 deg/s, wing going up, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": -240.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.6180232249894,
+    "damping_factor": 0.8696652702297903,
+    "spread": "local",
+    "net_shear_lb": 68456.52539401829,
+    "net_bending_ft_lb": 339891.2150119989,
+    "net_twist_ft_lb": -26476.713542875194,
+    "use": {
+     "yield": 0.4823220606814093,
+     "tension": 0.50217229634927,
+     "compression": 0.5116339131054343,
+     "shear": 0.58957710859501,
+     "durability": 0.6515311407659806,
+     "buckling": 0.6969729051696937
+    },
+    "worst": 0.6969729051696937,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar J",
+     "x_in": 296.9,
+     "y_in": 44.1,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.017
+    },
+    "upper_skin_panel": 0.5844128704139898,
+    "tip_in": 7.571490458500184,
+    "tip_twist_deg": -1.7076782834543227,
+    "note": ""
+   },
+   "9 g, flaperons -11 deg, wing tanks empty": {
+    "group": "9 g with relief",
+    "nz": 9.0,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 6.937798996153996,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -11.0,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 61481.831172080085,
+    "net_bending_ft_lb": 432952.40528762224,
+    "net_twist_ft_lb": 45108.927738485014,
+    "use": {
+     "yield": 0.7590628645403661,
+     "tension": 0.7708611519715859,
+     "compression": 0.7003224330997586,
+     "shear": 0.9291474413399559,
+     "durability": 0.98670227452363,
+     "buckling": 1.1216625752926115
+    },
+    "worst": 1.1216625752926115,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.1216625752926115,
+    "tip_in": 13.052091174047453,
+    "tip_twist_deg": -2.0520080626960646,
+    "note": ""
+   },
+   "Flown rolling pull-up: largest nose-up twist": {
+    "group": "flown rolling pull-up",
+    "nz": 6.672668276698756,
+    "q_psf": 1213.8484825261944,
+    "alpha_deg": 3.9185418817772804,
+    "p_dps": 180.7590511932819,
+    "pdot_dps2": 291.05550234413204,
+    "flaperon_deg": -10.440302757165378,
+    "damping_factor": 0.8785497083084289,
+    "spread": "local",
+    "net_shear_lb": 43816.27842198491,
+    "net_bending_ft_lb": 363084.7959618381,
+    "net_twist_ft_lb": 33775.18289799578,
+    "use": {
+     "yield": 0.7553913743302119,
+     "tension": 0.7187123091376598,
+     "compression": 0.6969056067672709,
+     "shear": 0.9246221377450866,
+     "durability": 0.9199517556962046,
+     "buckling": 1.0877463767102373
+    },
+    "worst": 1.0877463767102373,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.0877463767102373,
+    "tip_in": 12.05111496302546,
+    "tip_twist_deg": -1.9919906712976343,
+    "note": "t = 2.38 s, right wing"
+   },
+   "Flown rolling pull-up: largest nose-down twist": {
+    "group": "flown rolling pull-up",
+    "nz": 1.7562297887345035,
+    "q_psf": 1372.202394327968,
+    "alpha_deg": 0.327994336306693,
+    "p_dps": -20.68197118061895,
+    "pdot_dps2": 6.936292546691728,
+    "flaperon_deg": 0.8941197436175061,
+    "damping_factor": 0.9663191243111798,
+    "spread": "local",
+    "net_shear_lb": 22636.67761734573,
+    "net_bending_ft_lb": 136845.53260441424,
+    "net_twist_ft_lb": -63302.75032142925,
+    "use": {
+     "yield": 0.2639854915647474,
+     "tension": 0.26185217933096105,
+     "compression": 0.2884750081231826,
+     "shear": 0.32635663813551075,
+     "durability": 0.33517078954363017,
+     "buckling": 0.4144072753805963
+    },
+    "worst": 0.4144072753805963,
+    "check": "buckling",
+    "place": {
+     "zone": "rib 0",
+     "x_in": 325.9,
+     "y_in": 41.5,
+     "chord_fraction": 0.328,
+     "span_fraction": 0.0
+    },
+    "upper_skin_panel": 0.31024871306655405,
+    "tip_in": 4.413355822465844,
+    "tip_twist_deg": -1.7647912198636595,
+    "note": "t = 5.99 s, right wing"
+   },
+   "Flown rolling pull-up: largest bending": {
+    "group": "flown rolling pull-up",
+    "nz": 7.706401813897468,
+    "q_psf": 1247.7038853457732,
+    "alpha_deg": 4.467900309209774,
+    "p_dps": 29.48995115843604,
+    "pdot_dps2": 22.494772125141253,
+    "flaperon_deg": -1.5699796933686525,
+    "damping_factor": 0.8311954048029004,
+    "spread": "local",
+    "net_shear_lb": 60069.86190516412,
+    "net_bending_ft_lb": 397575.74765415,
+    "net_twist_ft_lb": 22825.18845345915,
+    "use": {
+     "yield": 0.6493034643774238,
+     "tension": 0.6748450035280538,
+     "compression": 0.6041526009462242,
+     "shear": 0.7936052734033234,
+     "durability": 0.8638016045159088,
+     "buckling": 0.872842411474632
+    },
+    "worst": 0.872842411474632,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 0.872842411474632,
+    "tip_in": 11.285671338215378,
+    "tip_twist_deg": -1.7188757008634994,
+    "note": "t = 4.04 s, left wing"
+   },
+   "Flown roll reversal: largest nose-up twist": {
+    "group": "flown roll reversal",
+    "nz": 6.441448013195639,
+    "q_psf": 1241.7288880016004,
+    "alpha_deg": 3.65492081363186,
+    "p_dps": 225.79064216141808,
+    "pdot_dps2": -31.440221580438447,
+    "flaperon_deg": -10.401304224814538,
+    "damping_factor": 0.8868006832176283,
+    "spread": "local",
+    "net_shear_lb": 44747.486004686834,
+    "net_bending_ft_lb": 376852.5255478063,
+    "net_twist_ft_lb": 35689.10060167711,
+    "use": {
+     "yield": 0.7915545362842819,
+     "tension": 0.7558604815885728,
+     "compression": 0.7306307550402429,
+     "shear": 0.9688000449774578,
+     "durability": 0.9675014164333732,
+     "buckling": 1.1393326948280555
+    },
+    "worst": 1.1393326948280555,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.1393326948280555,
+    "tip_in": 12.598122568953455,
+    "tip_twist_deg": -2.1019094836747825,
+    "note": "t = 4.01 s, left wing"
+   },
+   "Flown roll reversal: largest nose-down twist": {
+    "group": "flown roll reversal",
+    "nz": 2.0186270523759675,
+    "q_psf": 1311.9740686831278,
+    "alpha_deg": 0.5482977484270788,
+    "p_dps": -25.963957011580295,
+    "pdot_dps2": 8.696309037576878,
+    "flaperon_deg": 1.120300372438235,
+    "damping_factor": 0.9633394920475931,
+    "spread": "local",
+    "net_shear_lb": 24101.007832220774,
+    "net_bending_ft_lb": 144367.75664444803,
+    "net_twist_ft_lb": -57282.888310539,
+    "use": {
+     "yield": 0.26458705697766877,
+     "tension": 0.26505782757995744,
+     "compression": 0.28883562199451335,
+     "shear": 0.32759840629891346,
+     "durability": 0.3392740193023456,
+     "buckling": 0.35349939860915564
+    },
+    "worst": 0.35349939860915564,
+    "check": "buckling",
+    "place": {
+     "zone": "rib 0",
+     "x_in": 325.9,
+     "y_in": 41.5,
+     "chord_fraction": 0.328,
+     "span_fraction": 0.0
+    },
+    "upper_skin_panel": 0.31028216957796506,
+    "tip_in": 4.507639157627251,
+    "tip_twist_deg": -1.6862885808077772,
+    "note": "t = 5.99 s, left wing"
+   },
+   "Flown roll reversal: largest bending": {
+    "group": "flown roll reversal",
+    "nz": 6.516415711980269,
+    "q_psf": 1243.6282723049435,
+    "alpha_deg": 3.6994986529112444,
+    "p_dps": 214.8933493565013,
+    "pdot_dps2": -384.67815301194605,
+    "flaperon_deg": -8.28963050514988,
+    "damping_factor": 0.8856386154694038,
+    "spread": "local",
+    "net_shear_lb": 47794.56153105405,
+    "net_bending_ft_lb": 383620.5566963755,
+    "net_twist_ft_lb": 34947.38673628977,
+    "use": {
+     "yield": 0.7743994576093189,
+     "tension": 0.7513381521868792,
+     "compression": 0.7165783953990317,
+     "shear": 0.9475048484353296,
+     "durability": 0.9617128347992053,
+     "buckling": 1.0935977122945213
+    },
+    "worst": 1.0935977122945213,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.0935977122945213,
+    "tip_in": 12.42150929509377,
+    "tip_twist_deg": -2.0307088884622413,
+    "note": "t = 4.08 s, left wing"
+   },
+   "Flown 7.2 g turn, 100 ft gust: largest nose-up twist": {
+    "group": "flown turn with gust",
+    "nz": 9.86371880507339,
+    "q_psf": 1156.0986994183763,
+    "alpha_deg": 6.423886084474108,
+    "p_dps": 0.1547771389723856,
+    "pdot_dps2": -6.417051468349676,
+    "flaperon_deg": -4.124222069030585,
+    "damping_factor": 0.7891454546563987,
+    "spread": "local",
+    "net_shear_lb": 65472.164090122256,
+    "net_bending_ft_lb": 441229.54795163113,
+    "net_twist_ft_lb": 38490.61372626107,
+    "use": {
+     "yield": 0.7094180290816191,
+     "tension": 0.7598711620909336,
+     "compression": 0.6721294346781986,
+     "shear": 0.8672016731679794,
+     "durability": 0.9726350874763952,
+     "buckling": 1.0067933180920536
+    },
+    "worst": 1.0067933180920536,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.0067933180920536,
+    "tip_in": 12.609537760784828,
+    "tip_twist_deg": -1.9636061766153274,
+    "note": "t = 4.11 s, right wing"
+   },
+   "Flown 7.2 g turn, 100 ft gust: largest nose-down twist": {
+    "group": "flown turn with gust",
+    "nz": 5.672487132317948,
+    "q_psf": 1157.9538349399193,
+    "alpha_deg": 3.326958957826738,
+    "p_dps": 0.17825504896634028,
+    "pdot_dps2": -2.337140448747305,
+    "flaperon_deg": -0.15723481896013558,
+    "damping_factor": 0.9257577382771237,
+    "spread": "local",
+    "net_shear_lb": 45529.22150314585,
+    "net_bending_ft_lb": 293686.0570198804,
+    "net_twist_ft_lb": 3244.9335521986213,
+    "use": {
+     "yield": 0.45036958348631295,
+     "tension": 0.48125362421747736,
+     "compression": 0.4397737204403361,
+     "shear": 0.5502323161147896,
+     "durability": 0.616004638998371,
+     "buckling": 0.6232103053803847
+    },
+    "worst": 0.6232103053803847,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 0",
+     "x_in": 383.5,
+     "y_in": 139.1,
+     "chord_fraction": 0.354,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 0.6232103053803847,
+    "tip_in": 8.293093912772799,
+    "tip_twist_deg": -1.3717941084811471,
+    "note": "t = 4.34 s, left wing"
+   },
+   "Flown 7.2 g turn, 100 ft gust: largest bending": {
+    "group": "flown turn with gust",
+    "nz": 10.18445197001046,
+    "q_psf": 1156.8157963913086,
+    "alpha_deg": 6.502072795690966,
+    "p_dps": -0.23132699463042383,
+    "pdot_dps2": -0.36059417066005395,
+    "flaperon_deg": -2.4922120145588775,
+    "damping_factor": 0.7871499514439716,
+    "spread": "local",
+    "net_shear_lb": 70819.77413076212,
+    "net_bending_ft_lb": 466318.579015497,
+    "net_twist_ft_lb": 37347.961046649376,
+    "use": {
+     "yield": 0.7148900327266481,
+     "tension": 0.7867496324306683,
+     "compression": 0.696916169283777,
+     "shear": 0.8735586789720334,
+     "durability": 1.0070395295112553,
+     "buckling": 1.0183980299284452
+    },
+    "worst": 1.0183980299284452,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.0183980299284452,
+    "tip_in": 13.07591556048328,
+    "tip_twist_deg": -2.051080309329077,
+    "note": "t = 4.09 s, left wing"
+   },
+   "Flown 7.2 g turn, 200 ft gust: largest nose-up twist": {
+    "group": "flown turn with gust",
+    "nz": 9.669511569623342,
+    "q_psf": 1153.7312800585883,
+    "alpha_deg": 6.672918766042546,
+    "p_dps": 0.02885588252560789,
+    "pdot_dps2": -4.064090919973207,
+    "flaperon_deg": -7.829689187563579,
+    "damping_factor": 0.7827895725846893,
+    "spread": "local",
+    "net_shear_lb": 58156.57689852119,
+    "net_bending_ft_lb": 413605.93997551,
+    "net_twist_ft_lb": 44026.98706837441,
+    "use": {
+     "yield": 0.7261879553734472,
+     "tension": 0.7442131511807777,
+     "compression": 0.6726906538831416,
+     "shear": 0.8883245445905604,
+     "durability": 0.9525928335113955,
+     "buckling": 1.0369441451845502
+    },
+    "worst": 1.0369441451845502,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.0369441451845502,
+    "tip_in": 12.31410408978355,
+    "tip_twist_deg": -1.9078602662759532,
+    "note": "t = 4.20 s, right wing"
+   },
+   "Flown 7.2 g turn, 200 ft gust: largest nose-down twist": {
+    "group": "flown turn with gust",
+    "nz": 4.72780264238749,
+    "q_psf": 1158.474018937771,
+    "alpha_deg": 2.402406697536653,
+    "p_dps": -0.29052150614844185,
+    "pdot_dps2": 4.210085323571429,
+    "flaperon_deg": 1.6643784424840775,
+    "damping_factor": 0.9382624276853194,
+    "spread": "local",
+    "net_shear_lb": 41976.640092714464,
+    "net_bending_ft_lb": 260988.0341464827,
+    "net_twist_ft_lb": -14843.227346509011,
+    "use": {
+     "yield": 0.35574312490684606,
+     "tension": 0.4090106032484747,
+     "compression": 0.3908176522388649,
+     "shear": 0.43200539810978705,
+     "durability": 0.5235335721580476,
+     "buckling": 0.5196533524422724
+    },
+    "worst": 0.5235335721580476,
+    "check": "durability",
+    "place": {
+     "zone": "lower skin 1 1",
+     "x_in": 361.2,
+     "y_in": 75.8,
+     "chord_fraction": 0.431,
+     "span_fraction": 0.217
+    },
+    "upper_skin_panel": 0.5196533524422724,
+    "tip_in": 7.302708788263644,
+    "tip_twist_deg": -1.4661724016725952,
+    "note": "t = 4.44 s, right wing"
+   },
+   "Flown 7.2 g turn, 200 ft gust: largest bending": {
+    "group": "flown turn with gust",
+    "nz": 9.670131932841672,
+    "q_psf": 1155.0405883461935,
+    "alpha_deg": 6.591205349458896,
+    "p_dps": -0.12792408235120697,
+    "pdot_dps2": 1.1542206940823974,
+    "flaperon_deg": -6.544269770939962,
+    "damping_factor": 0.7848750853624108,
+    "spread": "local",
+    "net_shear_lb": 60956.785234906354,
+    "net_bending_ft_lb": 424479.32825018524,
+    "net_twist_ft_lb": 41992.20565894473,
+    "use": {
+     "yield": 0.7212894979694815,
+     "tension": 0.7511829604227367,
+     "compression": 0.6685398170134603,
+     "shear": 0.8821189071019092,
+     "durability": 0.9615141893411029,
+     "buckling": 1.0287520237042427
+    },
+    "worst": 1.0287520237042427,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.0287520237042427,
+    "tip_in": 12.44974060015545,
+    "tip_twist_deg": -1.9343754496542915,
+    "note": "t = 4.16 s, left wing"
+   },
+   "Flown 7.2 g turn, 350 ft gust: largest nose-up twist": {
+    "group": "flown turn with gust",
+    "nz": 9.424369400707466,
+    "q_psf": 1150.339801078758,
+    "alpha_deg": 6.560946289229736,
+    "p_dps": -0.10503736425815016,
+    "pdot_dps2": -2.327549912085041,
+    "flaperon_deg": -7.973401382496354,
+    "damping_factor": 0.7856473655997146,
+    "spread": "local",
+    "net_shear_lb": 56454.581850249604,
+    "net_bending_ft_lb": 403443.2623916016,
+    "net_twist_ft_lb": 43127.72302969851,
+    "use": {
+     "yield": 0.7163777689709174,
+     "tension": 0.728778699264083,
+     "compression": 0.6635994750106562,
+     "shear": 0.8763875552631271,
+     "durability": 0.9328367350580263,
+     "buckling": 1.019508304977954
+    },
+    "worst": 1.019508304977954,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.019508304977954,
+    "tip_in": 12.0598086411417,
+    "tip_twist_deg": -1.8623158857786264,
+    "note": "t = 4.31 s, right wing"
+   },
+   "Flown 7.2 g turn, 350 ft gust: largest nose-down twist": {
+    "group": "flown turn with gust",
+    "nz": 3.8524601878154496,
+    "q_psf": 1161.7112732871515,
+    "alpha_deg": 1.6925847714407718,
+    "p_dps": 0.0636604332083438,
+    "pdot_dps2": -2.702511069649632,
+    "flaperon_deg": 1.9354328181664717,
+    "damping_factor": 0.9478628614327603,
+    "spread": "local",
+    "net_shear_lb": 36138.041944551755,
+    "net_bending_ft_lb": 222435.55157409544,
+    "net_twist_ft_lb": -27438.535924764583,
+    "use": {
+     "yield": 0.3237643622611777,
+     "tension": 0.35353483293520677,
+     "compression": 0.34545196279225204,
+     "shear": 0.39513629699268155,
+     "durability": 0.45252458615706465,
+     "buckling": 0.4371897838228457
+    },
+    "worst": 0.45252458615706465,
+    "check": "durability",
+    "place": {
+     "zone": "lower skin 1 1",
+     "x_in": 361.2,
+     "y_in": 75.8,
+     "chord_fraction": 0.431,
+     "span_fraction": 0.217
+    },
+    "upper_skin_panel": 0.4371897838228457,
+    "tip_in": 6.328537542953547,
+    "tip_twist_deg": -1.4959827629578053,
+    "note": "t = 4.69 s, left wing"
+   },
+   "Flown 7.2 g turn, 350 ft gust: largest bending": {
+    "group": "flown turn with gust",
+    "nz": 9.433085687691921,
+    "q_psf": 1152.4053251112016,
+    "alpha_deg": 6.480392820846321,
+    "p_dps": 0.010694963051734578,
+    "pdot_dps2": 1.3739051767935226,
+    "flaperon_deg": -7.030694188579654,
+    "damping_factor": 0.7877032738536441,
+    "spread": "local",
+    "net_shear_lb": 58294.445864329326,
+    "net_bending_ft_lb": 410300.70577316004,
+    "net_twist_ft_lb": 41580.44619738139,
+    "use": {
+     "yield": 0.7121349551955912,
+     "tension": 0.732426831167039,
+     "compression": 0.6599727749836051,
+     "shear": 0.8710483012436286,
+     "durability": 0.9375063438938098,
+     "buckling": 1.0117958326365426
+    },
+    "worst": 1.0117958326365426,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 407.2,
+     "y_in": 139.1,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.617
+    },
+    "upper_skin_panel": 1.0117958326365426,
+    "tip_in": 12.132995735841138,
+    "tip_twist_deg": -1.8763953782822567,
+    "note": "t = 4.26 s, left wing"
+   },
+   "7.2 g, 120 deg/s, wing going down, full fuel, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.9098315894050476,
+    "spread": "plant",
+    "net_shear_lb": 37081.37048762969,
+    "net_bending_ft_lb": 314922.8424047189,
+    "net_twist_ft_lb": 46836.55304769779,
+    "use": {
+     "yield": 0.8070099347616165,
+     "tension": 0.7484362102916249,
+     "compression": 0.7531030218704889,
+     "shear": 0.9884018638364584,
+     "durability": 0.8831347363741249,
+     "buckling": 1.059972209367803
+    },
+    "worst": 1.059972209367803,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 0.9953094479668032,
+    "tip_in": 10.34897674223296,
+    "tip_twist_deg": -1.1690274702402845,
+    "note": ""
+   },
+   "7.2 g, 240 deg/s, wing going down, full fuel, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.504481762010622,
+    "p_dps": 240.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.9098315894050476,
+    "spread": "plant",
+    "net_shear_lb": 49686.658416667844,
+    "net_bending_ft_lb": 405134.2309274698,
+    "net_twist_ft_lb": 60868.02978727344,
+    "use": {
+     "yield": 1.0402871481124927,
+     "tension": 0.962557475944832,
+     "compression": 0.974450386060109,
+     "shear": 1.2737512096619714,
+     "durability": 1.127876978377313,
+     "buckling": 1.3668972623568592
+    },
+    "worst": 1.3668972623568592,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 1.2834690883594444,
+    "tip_in": 12.977542987820435,
+    "tip_twist_deg": -1.291952818216583,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going down, wing tanks empty, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.9141461802256722,
+    "spread": "plant",
+    "net_shear_lb": 38609.27142727714,
+    "net_bending_ft_lb": 315375.3541422638,
+    "net_twist_ft_lb": 42750.459033218416,
+    "use": {
+     "yield": 0.7913609208290524,
+     "tension": 0.7333731711353757,
+     "compression": 0.7378079492309643,
+     "shear": 0.9694783289507096,
+     "durability": 0.8644155573728827,
+     "buckling": 1.0400125793948645
+    },
+    "worst": 1.0400125793948645,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 0.973310009812189,
+    "tip_in": 10.26623919296735,
+    "tip_twist_deg": -1.150838873324003,
+    "note": ""
+   },
+   "7.2 g, 240 deg/s, wing going down, wing tanks empty, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 4.185476262136323,
+    "p_dps": 240.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.6180232249894,
+    "damping_factor": 0.9141461802256722,
+    "spread": "plant",
+    "net_shear_lb": 51195.70171240489,
+    "net_bending_ft_lb": 406028.0589513314,
+    "net_twist_ft_lb": 57030.61114672161,
+    "use": {
+     "yield": 1.0255393394542447,
+     "tension": 0.9482798053529722,
+     "compression": 0.9600772663691232,
+     "shear": 1.2559264248913742,
+     "durability": 1.1099049766804057,
+     "buckling": 1.3481395981071043
+    },
+    "worst": 1.3481395981071043,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 1.262739922083788,
+    "tip_in": 12.896005757276567,
+    "tip_twist_deg": -1.2727649930931513,
+    "note": ""
+   },
+   "Flown rolling pull-up: largest nose-up twist, plant spread": {
+    "group": "flown rolling pull-up",
+    "nz": 6.672668276698756,
+    "q_psf": 1213.8484825261944,
+    "alpha_deg": 3.9185418817772804,
+    "p_dps": 180.7590511932819,
+    "pdot_dps2": 291.05550234413204,
+    "flaperon_deg": -10.440302757165378,
+    "damping_factor": 0.9177565023914663,
+    "spread": "plant",
+    "net_shear_lb": 42741.655228724754,
+    "net_bending_ft_lb": 357772.2860011552,
+    "net_twist_ft_lb": 49203.38756642399,
+    "use": {
+     "yield": 0.934013308122142,
+     "tension": 0.8644488571869856,
+     "compression": 0.8729584424640761,
+     "shear": 1.1438490560629393,
+     "durability": 1.0151707295492993,
+     "buckling": 1.2274174739307877
+    },
+    "worst": 1.2274174739307877,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 1.1502173534489306,
+    "tip_in": 11.714844162418968,
+    "tip_twist_deg": -1.24014934631414,
+    "note": "t = 2.38 s, right wing"
+   },
+   "Flown rolling pull-up: largest bending, plant spread": {
+    "group": "flown rolling pull-up",
+    "nz": 7.706401813897468,
+    "q_psf": 1247.7038853457732,
+    "alpha_deg": 4.467900309209774,
+    "p_dps": 29.48995115843604,
+    "pdot_dps2": 22.494772125141253,
+    "flaperon_deg": -1.5699796933686525,
+    "damping_factor": 0.9103263583056522,
+    "spread": "plant",
+    "net_shear_lb": 60034.4053419934,
+    "net_bending_ft_lb": 397751.82789686846,
+    "net_twist_ft_lb": 25571.202750985045,
+    "use": {
+     "yield": 0.6812060055908528,
+     "tension": 0.6806211237310423,
+     "compression": 0.6356022058616346,
+     "shear": 0.8327702095992149,
+     "durability": 0.8711950383757342,
+     "buckling": 0.8864888344566556
+    },
+    "worst": 0.8864888344566556,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 0.8823657660521512,
+    "tip_in": 11.260581587200688,
+    "tip_twist_deg": -1.5967201996146774,
+    "note": "t = 4.04 s, left wing"
+   },
+   "Flown roll reversal: largest nose-up twist, plant spread": {
+    "group": "flown roll reversal",
+    "nz": 6.441448013195639,
+    "q_psf": 1241.7288880016004,
+    "alpha_deg": 3.65492081363186,
+    "p_dps": 225.79064216141808,
+    "pdot_dps2": -31.440221580438447,
+    "flaperon_deg": -10.401304224814538,
+    "damping_factor": 0.9213220115792131,
+    "spread": "plant",
+    "net_shear_lb": 43546.14241963893,
+    "net_bending_ft_lb": 370669.4724476044,
+    "net_twist_ft_lb": 53173.23945057446,
+    "use": {
+     "yield": 1.004286027762705,
+     "tension": 0.9277314824811345,
+     "compression": 0.9402292279102036,
+     "shear": 1.2298712193823922,
+     "durability": 1.0834676637853244,
+     "buckling": 1.3205610241492298
+    },
+    "worst": 1.3205610241492298,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 1.2340155862321924,
+    "tip_in": 12.203625318955405,
+    "tip_twist_deg": -1.2115321451146772,
+    "note": "t = 4.01 s, left wing"
+   },
+   "Flown roll reversal: largest bending, plant spread": {
+    "group": "flown roll reversal",
+    "nz": 6.516415711980269,
+    "q_psf": 1243.6282723049435,
+    "alpha_deg": 3.6994986529112444,
+    "p_dps": 214.8933493565013,
+    "pdot_dps2": -384.67815301194605,
+    "flaperon_deg": -8.28963050514988,
+    "damping_factor": 0.9207190905128554,
+    "spread": "plant",
+    "net_shear_lb": 46629.46601835824,
+    "net_bending_ft_lb": 377656.1845920604,
+    "net_twist_ft_lb": 51870.761412492706,
+    "use": {
+     "yield": 0.9789306855630199,
+     "tension": 0.9050793898001557,
+     "compression": 0.9181420400941337,
+     "shear": 1.1985077874495815,
+     "durability": 1.058246643045522,
+     "buckling": 1.2864542250959403
+    },
+    "worst": 1.2864542250959403,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 4",
+     "x_in": 386.1,
+     "y_in": 170.8,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.817
+    },
+    "upper_skin_panel": 1.2085634239635241,
+    "tip_in": 12.041392102452512,
+    "tip_twist_deg": -1.1738543726628605,
+    "note": "t = 4.08 s, left wing"
+   }
+  },
+  "stage5_cases": {
+   "Pull-up M0.9 sea level, full fuel": {
+    "net_bending_ft_lb": 452654.5618865829,
+    "net_twist_ft_lb": 27440.223385534366,
+    "use": {
+     "yield": 0.6748607088209018,
+     "tension": 0.7432468968980354,
+     "compression": 0.6654869225863682,
+     "shear": 0.8213933329632696,
+     "durability": 0.9513560280294854,
+     "buckling": 0.9300043599309883
+    },
+    "upper_skin_panel": 0.9300043599309883
+   },
+   "Pull-up M0.9 8 deg, full fuel": {
+    "net_bending_ft_lb": 439801.3084117248,
+    "net_twist_ft_lb": 33588.52329094845,
+    "use": {
+     "yield": 0.6452286546472294,
+     "tension": 0.7169297119680427,
+     "compression": 0.6425825839971057,
+     "shear": 0.7817722149083073,
+     "durability": 0.9176700313190946,
+     "buckling": 0.8989457451769054
+    },
+    "upper_skin_panel": 0.8989457451769054
+   },
+   "Corner M0.9 10 deg, full fuel": {
+    "net_bending_ft_lb": 433833.35250804573,
+    "net_twist_ft_lb": 36443.26997355389,
+    "use": {
+     "yield": 0.6314787009610735,
+     "tension": 0.7047213838174542,
+     "compression": 0.6319565917049129,
+     "shear": 0.7649170759040267,
+     "durability": 0.9020433712863413,
+     "buckling": 0.8868816572303589
+    },
+    "upper_skin_panel": 0.8846317708198851
+   },
+   "Pull-up M1.4 800 kt, full fuel": {
+    "net_bending_ft_lb": 462867.69632472796,
+    "net_twist_ft_lb": -69482.57507858975,
+    "use": {
+     "yield": 0.7594136678995645,
+     "tension": 0.766145073521941,
+     "compression": 0.7624845601515217,
+     "shear": 0.8747738843852296,
+     "durability": 0.9820916040624562,
+     "buckling": 0.9485414305272696
+    },
+    "upper_skin_panel": 0.9485414305272696
+   },
+   "Pull-up M1.4 8 deg, full fuel": {
+    "net_bending_ft_lb": 442779.7145632544,
+    "net_twist_ft_lb": -55484.461032974534,
+    "use": {
+     "yield": 0.6565383949782059,
+     "tension": 0.7156241205122958,
+     "compression": 0.7085627793633039,
+     "shear": 0.8049145935224801,
+     "durability": 0.9203200809082465,
+     "buckling": 0.8922226288229614
+    },
+    "upper_skin_panel": 0.8922226288229614
+   },
+   "Pull-up M1.6 800 kt, full fuel": {
+    "net_bending_ft_lb": 436404.24693710613,
+    "net_twist_ft_lb": -74198.46556850767,
+    "use": {
+     "yield": 0.7221091822189303,
+     "tension": 0.7168627649868043,
+     "compression": 0.7303849009805221,
+     "shear": 0.8426127610053531,
+     "durability": 0.9267821288179594,
+     "buckling": 0.8607690417870952
+    },
+    "upper_skin_panel": 0.8607690417870952
+   },
+   "Push-over M0.9 sea level, full fuel": {
+    "net_bending_ft_lb": -72746.53576635476,
+    "net_twist_ft_lb": -109577.67092429509,
+    "use": {
+     "yield": 0.4133197573355866,
+     "tension": 0.33778226479340107,
+     "compression": 0.42811944763272697,
+     "shear": 0.5058868620974999,
+     "durability": 0.3416102759462048,
+     "buckling": 0.9198290261131263
+    },
+    "upper_skin_panel": 0.18048458969980305
+   },
+   "Push-over M1.4 800 kt, full fuel": {
+    "net_bending_ft_lb": -104034.4006395275,
+    "net_twist_ft_lb": -61337.278450409554,
+    "use": {
+     "yield": 0.37495707047110505,
+     "tension": 0.30352414267751215,
+     "compression": 0.3857423994737476,
+     "shear": 0.4610581630397069,
+     "durability": 0.3023099328414993,
+     "buckling": 0.8190684558592576
+    },
+    "upper_skin_panel": 0.20968295629463898
+   },
+   "Roll, flaperon down M0.9, full fuel": {
+    "net_bending_ft_lb": 522749.6006174013,
+    "net_twist_ft_lb": 3099.1588386252406,
+    "use": {
+     "yield": 0.7143876105015209,
+     "tension": 0.7656764270829578,
+     "compression": 0.7339540691009385,
+     "shear": 0.8653528107768306,
+     "durability": 0.9800658266661859,
+     "buckling": 0.9466086967451285
+    },
+    "upper_skin_panel": 0.9376926911235799
+   },
+   "Roll, flaperon up M0.9, full fuel": {
+    "net_bending_ft_lb": 219151.95722241752,
+    "net_twist_ft_lb": 32360.357896218746,
+    "use": {
+     "yield": 0.5825529804399886,
+     "tension": 0.541586922495097,
+     "compression": 0.5400935297283312,
+     "shear": 0.7139603529827692,
+     "durability": 0.6447543520023137,
+     "buckling": 0.7651800419456471
+    },
+    "upper_skin_panel": 0.7430268398035293
+   },
+   "Roll, flaperon down M1.4, full fuel": {
+    "net_bending_ft_lb": 433225.7714770574,
+    "net_twist_ft_lb": -126546.5774144475,
+    "use": {
+     "yield": 0.8342301478684574,
+     "tension": 0.783240302647574,
+     "compression": 0.8172428720189928,
+     "shear": 0.9764892128781676,
+     "durability": 0.9855633524392304,
+     "buckling": 0.9144222598128882
+    },
+    "upper_skin_panel": 0.8819275167994725
+   },
+   "Gust 30 ft/s M0.8, full fuel": {
+    "net_bending_ft_lb": 163713.0619537076,
+    "net_twist_ft_lb": -10197.485422403377,
+    "use": {
+     "yield": 0.22411594683116964,
+     "tension": 0.26077417233470623,
+     "compression": 0.2493977789474303,
+     "shear": 0.2721617748194794,
+     "durability": 0.33379094058842396,
+     "buckling": 0.34426100313093816
+    },
+    "upper_skin_panel": 0.34426100313093816
+   },
+   "Pull-up M0.9 sea level, wing tanks empty": {
+    "net_bending_ft_lb": 452414.68069133506,
+    "net_twist_ft_lb": 22196.841982292797,
+    "use": {
+     "yield": 0.6515305683952642,
+     "tension": 0.721595938915687,
+     "compression": 0.6602808104884218,
+     "shear": 0.7961088542321108,
+     "durability": 0.9236428018120794,
+     "buckling": 0.9124415000883949
+    },
+    "upper_skin_panel": 0.9124415000883949
+   },
+   "Pull-up M0.9 8 deg, wing tanks empty": {
+    "net_bending_ft_lb": 437560.7484930436,
+    "net_twist_ft_lb": 29302.15816611302,
+    "use": {
+     "yield": 0.6165117608637578,
+     "tension": 0.6911859672093735,
+     "compression": 0.6337979564124747,
+     "shear": 0.7469167751356219,
+     "durability": 0.8847180380279982,
+     "buckling": 0.8734363235683605
+    },
+    "upper_skin_panel": 0.8734363235683605
+   },
+   "Corner M0.9 10 deg, wing tanks empty": {
+    "net_bending_ft_lb": 431974.47573547345,
+    "net_twist_ft_lb": 31974.328316199244,
+    "use": {
+     "yield": 0.603648912724784,
+     "tension": 0.6797611899022632,
+     "compression": 0.623847016329856,
+     "shear": 0.7311468547117451,
+     "durability": 0.8700943230748969,
+     "buckling": 0.8625895494447919
+    },
+    "upper_skin_panel": 0.8600646336453214
+   },
+   "Pull-up M1.4 800 kt, wing tanks empty": {
+    "net_bending_ft_lb": 462426.6520180638,
+    "net_twist_ft_lb": -69458.95244855472,
+    "use": {
+     "yield": 0.7251395085621732,
+     "tension": 0.7532888180677431,
+     "compression": 0.7591058809207042,
+     "shear": 0.8624415496930676,
+     "durability": 0.9704736486882866,
+     "buckling": 0.92997077181945
+    },
+    "upper_skin_panel": 0.92997077181945
+   },
+   "Pull-up M1.4 8 deg, wing tanks empty": {
+    "net_bending_ft_lb": 440348.66941836406,
+    "net_twist_ft_lb": -54074.12573993014,
+    "use": {
+     "yield": 0.6492490116665233,
+     "tension": 0.7036512931486941,
+     "compression": 0.6998423869202957,
+     "shear": 0.7955271875689391,
+     "durability": 0.9061842014243474,
+     "buckling": 0.8681195296403535
+    },
+    "upper_skin_panel": 0.8681195296403535
+   },
+   "Pull-up M1.6 800 kt, wing tanks empty": {
+    "net_bending_ft_lb": 436725.0092417038,
+    "net_twist_ft_lb": -75056.48118913546,
+    "use": {
+     "yield": 0.691432374054981,
+     "tension": 0.7136476203586423,
+     "compression": 0.7299022046780187,
+     "shear": 0.8283739966015361,
+     "durability": 0.9180021954573133,
+     "buckling": 0.8422395357743003
+    },
+    "upper_skin_panel": 0.8422395357743003
+   },
+   "Push-over M0.9 sea level, wing tanks empty": {
+    "net_bending_ft_lb": -73047.72472270956,
+    "net_twist_ft_lb": -106401.732713979,
+    "use": {
+     "yield": 0.39637823792972615,
+     "tension": 0.3239084429476596,
+     "compression": 0.4100475113045404,
+     "shear": 0.4852352465275276,
+     "durability": 0.33664916004730366,
+     "buckling": 0.8774809876812469
+    },
+    "upper_skin_panel": 0.17608869667577054
+   },
+   "Push-over M1.4 800 kt, wing tanks empty": {
+    "net_bending_ft_lb": -103561.36307689757,
+    "net_twist_ft_lb": -60676.97966701764,
+    "use": {
+     "yield": 0.36517346366825076,
+     "tension": 0.2954651352922831,
+     "compression": 0.37452421241353717,
+     "shear": 0.4492410371826329,
+     "durability": 0.3015606013215244,
+     "buckling": 0.7880300587875209
+    },
+    "upper_skin_panel": 0.2179865935489815
+   },
+   "Roll, flaperon down M0.9, wing tanks empty": {
+    "net_bending_ft_lb": 522348.1950661324,
+    "net_twist_ft_lb": -1075.354300439707,
+    "use": {
+     "yield": 0.6948505711720692,
+     "tension": 0.7626112724677001,
+     "compression": 0.7340992065007628,
+     "shear": 0.8417068076580968,
+     "durability": 0.978798942001017,
+     "buckling": 0.9294199938791042
+    },
+    "upper_skin_panel": 0.9294199938791042
+   },
+   "Roll, flaperon up M0.9, wing tanks empty": {
+    "net_bending_ft_lb": 219169.55286128965,
+    "net_twist_ft_lb": 28145.460790093086,
+    "use": {
+     "yield": 0.5658673755136674,
+     "tension": 0.5255857364440045,
+     "compression": 0.5237991294120644,
+     "shear": 0.6937693946239017,
+     "durability": 0.6250179189895018,
+     "buckling": 0.7438522764622364
+    },
+    "upper_skin_panel": 0.7369099810552531
+   },
+   "Roll, flaperon down M1.4, wing tanks empty": {
+    "net_bending_ft_lb": 432014.8769077904,
+    "net_twist_ft_lb": -128042.8759398365,
+    "use": {
+     "yield": 0.8166729258767448,
+     "tension": 0.7729904283821978,
+     "compression": 0.8162034171140607,
+     "shear": 0.9619378246963953,
+     "durability": 0.980751961817928,
+     "buckling": 0.89463227419825
+    },
+    "upper_skin_panel": 0.8596799265165684
+   },
+   "Gust 30 ft/s M0.8, wing tanks empty": {
+    "net_bending_ft_lb": 169834.01515366603,
+    "net_twist_ft_lb": -11752.919186215062,
+    "use": {
+     "yield": 0.23359153522469941,
+     "tension": 0.2685014970987456,
+     "compression": 0.25676529295353107,
+     "shear": 0.28377390126518875,
+     "durability": 0.3436819162863944,
+     "buckling": 0.3502439062349869
+    },
+    "upper_skin_panel": 0.3502439062349869
+   }
+  },
+  "solver": {
+   "seconds": 87.24,
+   "cpu_seconds": 85.62,
+   "memory_mb": 588,
+   "cases_solved": 12,
+   "energy_gap": 1.3437724639092781e-06
+  },
+  "whole_wing_buckling": {
+   "needed": 1.5,
+   "note": "design mesh, which reads high; for the larger wing stage 5 estimated 1.59 on an endlessly fine mesh where this mesh gave 2.12",
+   "stage5": {
+    "case": "Pull-up M1.4 800 kt, full fuel",
+    "factor": 2.714441691628582,
+    "modes_missed": 0
+   },
+   "new": {
+    "case": "7.2 g, 240 deg/s, wing going down, full fuel, plant spread",
+    "factor": 2.911629994572156,
+    "modes_missed": 0
+   },
+   "reversal": {
+    "case": "Flown roll reversal: largest nose-up twist, plant spread",
+    "factor": 2.931783293334306,
+    "modes_missed": 0
+   }
+  }
+ },
+ "baseline": {
+  "design": "b_dur",
+  "twist_check": {
+   "twist_ft_lb": 38135.41552031746,
+   "time_s": 2.4875000000000185,
+   "roll_rate_dps": 202.6770045221858,
+   "nz": 6.0730345366861975,
+   "stage5_nose_up": 23392.705477513628,
+   "stage5_nose_down": -88343.81703376051,
+   "ratio": 1.6302268054020235,
+   "parts": {
+    "roll_rate": 15685.904847823957,
+    "flaperon": 13053.495401914843,
+    "sideslip_and_yaw": 1955.5672700751893,
+    "pitch_rate": 3797.6738775120903,
+    "wing_weight": 4897.902353837419,
+    "steady lift and the rest": -1255.1282308460359
+   },
+   "largest_gap_plant_to_stage5_ft_lb": 5.610319203697145e-05,
+   "buttline_in": 41.5,
+   "axis": "40% chord, both"
+  },
+  "flown": {
+   "rolling pull-up": {
+    "roll_rate_max": 246.0884777248443,
+    "nz_max": 8.214679654891851,
+    "flaperon_max": 10.636658215214835,
+    "plant largest nose-up twist": 38135.41552031746,
+    "plant largest nose-down twist": -40773.63711114684,
+    "plant largest bending": 304787.9805649189
+   },
+   "roll reversal": {
+    "roll_rate_max": 246.0884777248443,
+    "nz_max": 7.061723131362147,
+    "flaperon_max": 10.636658215214835,
+    "plant largest nose-up twist": 42386.98597607068,
+    "plant largest nose-down twist": -39150.598799899846,
+    "plant largest bending": 273481.81346174225
+   },
+   "7.2 g turn, 100 ft gust": {
+    "roll_rate_max": 0.5379058982042361,
+    "nz_max": 9.886968496868597,
+    "flaperon_max": 5.332301465920654,
+    "plant largest nose-up twist": 24994.833400996547,
+    "plant largest nose-down twist": 8713.261665990773,
+    "plant largest bending": 350838.80109455204
+   },
+   "7.2 g turn, 200 ft gust": {
+    "roll_rate_max": 0.6149100534038147,
+    "nz_max": 9.443473831586902,
+    "flaperon_max": 7.724743354193807,
+    "plant largest nose-up twist": 28356.7673249491,
+    "plant largest nose-down twist": -3158.793205949019,
+    "plant largest bending": 320557.4474580008
+   },
+   "7.2 g turn, 350 ft gust": {
+    "roll_rate_max": 0.47014188743588303,
+    "nz_max": 9.140250619478518,
+    "flaperon_max": 7.748239897080676,
+    "plant largest nose-up twist": 27614.953113995012,
+    "plant largest nose-down twist": -9452.658638133593,
+    "plant largest bending": 309707.1068576479
+   }
+  },
+  "stage5": {
+   "yield": {
+    "use": 0.9212327918120184,
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "tension": {
+    "use": 0.7810417865249168,
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "compression": {
+    "use": 0.8567757461906993,
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "shear": {
+    "use": 1.0017304252995987,
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "durability": {
+    "use": 0.9997334867518934,
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "buckling": {
+    "use": 0.9936391586709145,
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   }
+  },
+  "new": {
+   "yield": {
+    "use": 0.9157231921285652,
+    "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+   },
+   "tension": {
+    "use": 0.8496783515168096,
+    "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+   },
+   "compression": {
+    "use": 0.8573934835185392,
+    "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+   },
+   "shear": {
+    "use": 1.118606080718498,
+    "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+   },
+   "durability": {
+    "use": 1.0561179813091943,
+    "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+   },
+   "buckling": {
+    "use": 1.2615171057403816,
+    "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+   }
+  },
+  "by_group": {
+   "7.2 g rolls": {
+    "yield": {
+     "use": 0.9157231921285652,
+     "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+    },
+    "tension": {
+     "use": 0.8496783515168096,
+     "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+    },
+    "compression": {
+     "use": 0.8573934835185392,
+     "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+    },
+    "shear": {
+     "use": 1.118606080718498,
+     "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+    },
+    "durability": {
+     "use": 1.0561179813091943,
+     "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+    },
+    "buckling": {
+     "use": 1.2615171057403816,
+     "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread"
+    }
+   },
+   "9 g with relief": {
+    "yield": {
+     "use": 0.7346723179885858,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "tension": {
+     "use": 0.8040213951020183,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "compression": {
+     "use": 0.7240518450516252,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "shear": {
+     "use": 0.8969575951036887,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "durability": {
+     "use": 1.0291473857305835,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    },
+    "buckling": {
+     "use": 1.121715976532653,
+     "case": "9 g, flaperons -11 deg, full fuel"
+    }
+   },
+   "flown rolling pull-up": {
+    "yield": {
+     "use": 0.8218684625977324,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "tension": {
+     "use": 0.7591469011868877,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "compression": {
+     "use": 0.7693015708230759,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "shear": {
+     "use": 1.0042831305689128,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "durability": {
+     "use": 0.9341622133209185,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    },
+    "buckling": {
+     "use": 1.1209699835885039,
+     "case": "Flown rolling pull-up: largest nose-up twist, plant spread"
+    }
+   },
+   "flown roll reversal": {
+    "yield": {
+     "use": 0.9049291516102012,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "tension": {
+     "use": 0.8352520974711385,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "compression": {
+     "use": 0.8481426322192577,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "shear": {
+     "use": 1.1056295322620149,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "durability": {
+     "use": 1.0253040363554184,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    },
+    "buckling": {
+     "use": 1.2340188035074073,
+     "case": "Flown roll reversal: largest nose-up twist, plant spread"
+    }
+   },
+   "flown turn with gust": {
+    "yield": {
+     "use": 0.7165272171361958,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "tension": {
+     "use": 0.772493460354029,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "compression": {
+     "use": 0.6986129309406043,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "shear": {
+     "use": 0.8691882349252879,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "durability": {
+     "use": 0.9887916292531571,
+     "case": "Flown 7.2 g turn, 100 ft gust: largest bending"
+    },
+    "buckling": {
+     "use": 0.9938376564874162,
+     "case": "Flown 7.2 g turn, 200 ft gust: largest nose-up twist"
+    }
+   }
+  },
+  "passes": false,
+  "passes_reversal": false,
+  "root_range": {
+   "stage5": {
+    "net_bending_ft_lb": [
+     -91205.61286697848,
+     394550.3927488642
+    ],
+    "net_twist_ft_lb": [
+     -85686.28072828945,
+     26096.028151913313
+    ]
+   },
+   "new": {
+    "net_bending_ft_lb": [
+     84777.70277507041,
+     388678.5478132183
+    ],
+    "net_twist_ft_lb": [
+     -43176.82483330364,
+     43737.60505404322
+    ]
+   },
+   "reversal": {
+    "net_bending_ft_lb": [
+     87088.80762223905,
+     283568.85495551606
+    ],
+    "net_twist_ft_lb": [
+     -40668.05278793914,
+     41470.29024639663
+    ]
+   }
+  },
+  "cases": {
+   "7.2 g, 0 deg/s, wing going down, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 28175.16843746319,
+    "net_bending_ft_lb": 194215.82014335145,
+    "net_twist_ft_lb": 25108.44296098755,
+    "use": {
+     "yield": 0.5440022154945852,
+     "tension": 0.5110038605925022,
+     "compression": 0.5044137769004848,
+     "shear": 0.6649624123161298,
+     "durability": 0.6540849415584029,
+     "buckling": 0.7723979215946992
+    },
+    "worst": 0.7723979215946992,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 1",
+     "x_in": 399.5,
+     "y_in": 153.9,
+     "chord_fraction": 0.405,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.7723979215946992,
+    "tip_in": 7.5169322393378355,
+    "tip_twist_deg": -1.2727449291944761,
+    "note": ""
+   },
+   "7.2 g, 0 deg/s, wing going up, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": -0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.636658215214835,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 78292.31627087836,
+    "net_bending_ft_lb": 386409.0279514793,
+    "net_twist_ft_lb": 6754.477854105062,
+    "use": {
+     "yield": 0.720222783124186,
+     "tension": 0.7652069581345855,
+     "compression": 0.7352106526301528,
+     "shear": 0.8755263143345665,
+     "durability": 0.980280870173537,
+     "buckling": 0.9785111542612861
+    },
+    "worst": 0.980280870173537,
+    "check": "durability",
+    "place": {
+     "zone": "upper skin J 0",
+     "x_in": 337.0,
+     "y_in": 44.9,
+     "chord_fraction": 0.354,
+     "span_fraction": 0.025
+    },
+    "upper_skin_panel": 0.9785111542612861,
+    "tip_in": 11.498487014009452,
+    "tip_twist_deg": -2.164145490495427,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going down, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.797676571607734,
+    "spread": "local",
+    "net_shear_lb": 36788.29324665421,
+    "net_bending_ft_lb": 247627.3165823684,
+    "net_twist_ft_lb": 27490.150209936415,
+    "use": {
+     "yield": 0.6321248306629762,
+     "tension": 0.6308836785562749,
+     "compression": 0.5848981920809475,
+     "shear": 0.7722224954475514,
+     "durability": 0.8075311085520318,
+     "buckling": 0.9264676660528272
+    },
+    "worst": 0.9264676660528272,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 1",
+     "x_in": 399.5,
+     "y_in": 153.9,
+     "chord_fraction": 0.405,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.9264676660528272,
+    "tip_in": 9.475382162434224,
+    "tip_twist_deg": -1.7676677785492523,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going up, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": -120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.636658215214835,
+    "damping_factor": 0.797676571607734,
+    "spread": "local",
+    "net_shear_lb": 69775.02162374111,
+    "net_bending_ft_lb": 332929.56039521407,
+    "net_twist_ft_lb": 3920.462697053794,
+    "use": {
+     "yield": 0.6233293130834268,
+     "tension": 0.6595713973616295,
+     "compression": 0.6375525283065431,
+     "shear": 0.7773635493637114,
+     "durability": 0.8494128001562853,
+     "buckling": 0.8592788497993342
+    },
+    "worst": 0.8592788497993342,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 1",
+     "x_in": 325.2,
+     "y_in": 71.7,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.22
+    },
+    "upper_skin_panel": 0.8477287705512846,
+    "tip_in": 9.556817808929758,
+    "tip_twist_deg": -1.7078143350298494,
+    "note": ""
+   },
+   "7.2 g, 250 deg/s, wing going down, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": 250,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.8182280811966395,
+    "spread": "local",
+    "net_shear_lb": 46684.45042846913,
+    "net_bending_ft_lb": 308339.1923293513,
+    "net_twist_ft_lb": 29954.99539211973,
+    "use": {
+     "yield": 0.7328432441919259,
+     "tension": 0.7745272366783146,
+     "compression": 0.697619970102638,
+     "shear": 0.8947864950302762,
+     "durability": 0.9913948629482426,
+     "buckling": 1.1112730078156365
+    },
+    "worst": 1.1112730078156365,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 1.1112730078156365,
+    "tip_in": 11.718456362886736,
+    "tip_twist_deg": -2.3335905284352974,
+    "note": ""
+   },
+   "7.2 g, 250 deg/s, wing going up, full fuel": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": -250,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.636658215214835,
+    "damping_factor": 0.8182280811966395,
+    "spread": "local",
+    "net_shear_lb": 61045.02187595312,
+    "net_bending_ft_lb": 278291.017917725,
+    "net_twist_ft_lb": -3474.7311463311344,
+    "use": {
+     "yield": 0.5358717744531852,
+     "tension": 0.5491867735069443,
+     "compression": 0.5512868500710609,
+     "shear": 0.6681636919824543,
+     "durability": 0.7059881674101977,
+     "buckling": 0.7270858944774876
+    },
+    "worst": 0.7270858944774876,
+    "check": "buckling",
+    "place": {
+     "zone": "front spar 0",
+     "x_in": 320.9,
+     "y_in": 65.5,
+     "chord_fraction": 0.16,
+     "span_fraction": 0.175
+    },
+    "upper_skin_panel": 0.7074276935245943,
+    "tip_in": 7.72820973153017,
+    "tip_twist_deg": -1.6093771953926372,
+    "note": ""
+   },
+   "9 g, flaperons -11 deg, full fuel": {
+    "group": "9 g with relief",
+    "nz": 9.0,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 8.2851058501595,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -11.0,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 56435.05093818248,
+    "net_bending_ft_lb": 340910.9877146736,
+    "net_twist_ft_lb": 36332.06779261319,
+    "use": {
+     "yield": 0.7346723179885858,
+     "tension": 0.8040213951020183,
+     "compression": 0.7240518450516252,
+     "shear": 0.8969575951036887,
+     "durability": 1.0291473857305835,
+     "buckling": 1.121715976532653
+    },
+    "worst": 1.121715976532653,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 1.121715976532653,
+    "tip_in": 12.173005999351034,
+    "tip_twist_deg": -2.3132366717282715,
+    "note": ""
+   },
+   "7.2 g, 0 deg/s, wing going down, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 29206.197094519815,
+    "net_bending_ft_lb": 194957.1973791366,
+    "net_twist_ft_lb": 22717.01652409351,
+    "use": {
+     "yield": 0.5316879103174907,
+     "tension": 0.49922121771764805,
+     "compression": 0.49235553779686425,
+     "shear": 0.6501936335247884,
+     "durability": 0.6390031586785896,
+     "buckling": 0.769724127137095
+    },
+    "worst": 0.769724127137095,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 1",
+     "x_in": 399.5,
+     "y_in": 153.9,
+     "chord_fraction": 0.405,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.769724127137095,
+    "tip_in": 7.478789215185202,
+    "tip_twist_deg": -1.2624165092511883,
+    "note": ""
+   },
+   "7.2 g, 0 deg/s, wing going up, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": -0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.636658215214835,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 79721.83013336346,
+    "net_bending_ft_lb": 388678.5478132183,
+    "net_twist_ft_lb": 4217.117662563804,
+    "use": {
+     "yield": 0.7134865681443997,
+     "tension": 0.7667920656924277,
+     "compression": 0.7415290086741623,
+     "shear": 0.8722875797412502,
+     "durability": 0.9834609043057911,
+     "buckling": 0.9796648488614915
+    },
+    "worst": 0.9834609043057911,
+    "check": "durability",
+    "place": {
+     "zone": "upper skin J 0",
+     "x_in": 337.0,
+     "y_in": 44.9,
+     "chord_fraction": 0.354,
+     "span_fraction": 0.025
+    },
+    "upper_skin_panel": 0.9796648488614915,
+    "tip_in": 11.492001630822005,
+    "tip_twist_deg": -2.1609107418582245,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going down, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.8102193524346779,
+    "spread": "local",
+    "net_shear_lb": 37936.99159840996,
+    "net_bending_ft_lb": 249209.51138793625,
+    "net_twist_ft_lb": 25172.898238542984,
+    "use": {
+     "yield": 0.6211329316900595,
+     "tension": 0.6203678865753591,
+     "compression": 0.5740623102675659,
+     "shear": 0.7590557473105146,
+     "durability": 0.7940708948164596,
+     "buckling": 0.926396856921175
+    },
+    "worst": 0.926396856921175,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 1",
+     "x_in": 399.5,
+     "y_in": 153.9,
+     "chord_fraction": 0.405,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.926396856921175,
+    "tip_in": 9.465128013938642,
+    "tip_twist_deg": -1.7646282549849848,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going up, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": -120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.636658215214835,
+    "damping_factor": 0.8102193524346779,
+    "spread": "local",
+    "net_shear_lb": 71156.54919245467,
+    "net_bending_ft_lb": 335195.0324501757,
+    "net_twist_ft_lb": 848.8330977678997,
+    "use": {
+     "yield": 0.6243444533173398,
+     "tension": 0.6601354208011753,
+     "compression": 0.6479462693081098,
+     "shear": 0.7725891300653667,
+     "durability": 0.8507400909048939,
+     "buckling": 0.8471970131389518
+    },
+    "worst": 0.8507400909048939,
+    "check": "durability",
+    "place": {
+     "zone": "upper skin J 0",
+     "x_in": 337.0,
+     "y_in": 44.9,
+     "chord_fraction": 0.354,
+     "span_fraction": 0.025
+    },
+    "upper_skin_panel": 0.8471970131389518,
+    "tip_in": 9.573040509710506,
+    "tip_twist_deg": -1.7673169349392677,
+    "note": ""
+   },
+   "7.2 g, 250 deg/s, wing going down, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": 250,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.8306815890702433,
+    "spread": "local",
+    "net_shear_lb": 47920.192256745075,
+    "net_bending_ft_lb": 310821.7200019833,
+    "net_twist_ft_lb": 27796.485527505458,
+    "use": {
+     "yield": 0.7231352597971906,
+     "tension": 0.765904690393767,
+     "compression": 0.6964225974766891,
+     "shear": 0.8831701128563443,
+     "durability": 0.9803580037040217,
+     "buckling": 1.1071010931805896
+    },
+    "worst": 1.1071010931805896,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 1.1071010931805896,
+    "tip_in": 11.731663953946741,
+    "tip_twist_deg": -2.3372612432284097,
+    "note": ""
+   },
+   "7.2 g, 250 deg/s, wing going up, wing tanks empty": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": -250,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": 10.636658215214835,
+    "damping_factor": 0.8306815890702433,
+    "spread": "local",
+    "net_shear_lb": 62374.017381578255,
+    "net_bending_ft_lb": 280400.6080843214,
+    "net_twist_ft_lb": -7208.372633079402,
+    "use": {
+     "yield": 0.5445559489242174,
+     "tension": 0.552783000735817,
+     "compression": 0.563606500443012,
+     "shear": 0.6627743007661981,
+     "durability": 0.7128571359914289,
+     "buckling": 0.7199382365593185
+    },
+    "worst": 0.7199382365593185,
+    "check": "buckling",
+    "place": {
+     "zone": "rib 0",
+     "x_in": 331.0,
+     "y_in": 41.5,
+     "chord_fraction": 0.328,
+     "span_fraction": 0.0
+    },
+    "upper_skin_panel": 0.7022053792773827,
+    "tip_in": 7.728643765254895,
+    "tip_twist_deg": -1.6783890181896177,
+    "note": ""
+   },
+   "9 g, flaperons -11 deg, wing tanks empty": {
+    "group": "9 g with relief",
+    "nz": 9.0,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 7.94807353493941,
+    "p_dps": 0.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -11.0,
+    "damping_factor": 0.0,
+    "spread": "local",
+    "net_shear_lb": 57906.16078669748,
+    "net_bending_ft_lb": 342675.50042537355,
+    "net_twist_ft_lb": 33351.213567322106,
+    "use": {
+     "yield": 0.7199991928962683,
+     "tension": 0.789945644593269,
+     "compression": 0.7195100660717969,
+     "shear": 0.879354307722701,
+     "durability": 1.0111304250793842,
+     "buckling": 1.1090930974208562
+    },
+    "worst": 1.1090930974208562,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 1.1090930974208562,
+    "tip_in": 12.148856128350962,
+    "tip_twist_deg": -2.3056484022456587,
+    "note": ""
+   },
+   "Flown rolling pull-up: largest nose-up twist": {
+    "group": "flown rolling pull-up",
+    "nz": 6.0730345366861975,
+    "q_psf": 1211.218528030605,
+    "alpha_deg": 4.2814546694594755,
+    "p_dps": 202.6770045221858,
+    "pdot_dps2": 204.52391696374252,
+    "flaperon_deg": -10.574237420966197,
+    "damping_factor": 0.8607480758688653,
+    "spread": "local",
+    "net_shear_lb": 37148.04357535005,
+    "net_bending_ft_lb": 257035.13832894113,
+    "net_twist_ft_lb": 24494.1496173794,
+    "use": {
+     "yield": 0.6671806221499036,
+     "tension": 0.6640687466486,
+     "compression": 0.6165797622047257,
+     "shear": 0.8150088638543767,
+     "durability": 0.8500079957102081,
+     "buckling": 0.9987046614578033
+    },
+    "worst": 0.9987046614578033,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 1",
+     "x_in": 399.5,
+     "y_in": 153.9,
+     "chord_fraction": 0.405,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.9987046614578033,
+    "tip_in": 10.065855787097986,
+    "tip_twist_deg": -1.951895512690173,
+    "note": "t = 2.49 s, right wing"
+   },
+   "Flown rolling pull-up: largest nose-down twist": {
+    "group": "flown rolling pull-up",
+    "nz": 1.3378590642346897,
+    "q_psf": 1365.165665535719,
+    "alpha_deg": 0.22081454943692086,
+    "p_dps": -20.904587134764412,
+    "pdot_dps2": 4.283262843542802,
+    "flaperon_deg": 0.8555770134179004,
+    "damping_factor": 0.9856788828577832,
+    "spread": "local",
+    "net_shear_lb": 16273.038760449235,
+    "net_bending_ft_lb": 84777.70277507041,
+    "net_twist_ft_lb": -43176.82483330364,
+    "use": {
+     "yield": 0.2505480039513336,
+     "tension": 0.23069880283383318,
+     "compression": 0.26226458281661724,
+     "shear": 0.30994116891124346,
+     "durability": 0.2952944676273065,
+     "buckling": 0.4151999484837375
+    },
+    "worst": 0.4151999484837375,
+    "check": "buckling",
+    "place": {
+     "zone": "rib 0",
+     "x_in": 331.0,
+     "y_in": 41.5,
+     "chord_fraction": 0.328,
+     "span_fraction": 0.0
+    },
+    "upper_skin_panel": 0.27228653267846475,
+    "tip_in": 3.3221629493090497,
+    "tip_twist_deg": -1.6394199760245978,
+    "note": "t = 5.99 s, right wing"
+   },
+   "Flown rolling pull-up: largest bending": {
+    "group": "flown rolling pull-up",
+    "nz": 8.204620689255286,
+    "q_psf": 1245.8922769914489,
+    "alpha_deg": 5.742802439080968,
+    "p_dps": 15.888767881678657,
+    "pdot_dps2": 31.63005563675847,
+    "flaperon_deg": -0.9549584816693075,
+    "damping_factor": 0.7894520124659139,
+    "spread": "local",
+    "net_shear_lb": 59419.4678949104,
+    "net_bending_ft_lb": 328630.68167098553,
+    "net_twist_ft_lb": 19970.815918833337,
+    "use": {
+     "yield": 0.666554567363613,
+     "tension": 0.7124060656033347,
+     "compression": 0.6490634081096911,
+     "shear": 0.8087107585980198,
+     "durability": 0.9118797639722684,
+     "buckling": 0.9210127114110206
+    },
+    "worst": 0.9210127114110206,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.9210127114110206,
+    "tip_in": 10.895451310030309,
+    "tip_twist_deg": -2.0058148536284106,
+    "note": "t = 4.03 s, left wing"
+   },
+   "Flown roll reversal: largest nose-up twist": {
+    "group": "flown roll reversal",
+    "nz": 6.442819254701449,
+    "q_psf": 1245.894343848828,
+    "alpha_deg": 4.4276992085231965,
+    "p_dps": 236.32812899422697,
+    "pdot_dps2": -17.375433979861555,
+    "flaperon_deg": -10.369020549489157,
+    "damping_factor": 0.8563006739066749,
+    "spread": "local",
+    "net_shear_lb": 41419.52450098124,
+    "net_bending_ft_lb": 283568.85495551606,
+    "net_twist_ft_lb": 27257.90850201383,
+    "use": {
+     "yield": 0.7190650220770748,
+     "tension": 0.7293999111490973,
+     "compression": 0.6646547004478777,
+     "shear": 0.8782088354732063,
+     "durability": 0.9336318862708446,
+     "buckling": 1.0727000193462115
+    },
+    "worst": 1.0727000193462115,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 1",
+     "x_in": 399.5,
+     "y_in": 153.9,
+     "chord_fraction": 0.405,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.0727000193462115,
+    "tip_in": 11.02116316192004,
+    "tip_twist_deg": -2.1586414609244406,
+    "note": "t = 4.01 s, left wing"
+   },
+   "Flown roll reversal: largest nose-down twist": {
+    "group": "flown roll reversal",
+    "nz": 1.4325193290417706,
+    "q_psf": 1327.5965913621296,
+    "alpha_deg": 0.3211186902606497,
+    "p_dps": -20.91310859453248,
+    "pdot_dps2": 2.6491259496846538,
+    "flaperon_deg": 0.8633029951864155,
+    "damping_factor": 0.9842971497397061,
+    "spread": "local",
+    "net_shear_lb": 16686.103403220863,
+    "net_bending_ft_lb": 87088.80762223905,
+    "net_twist_ft_lb": -40668.05278793914,
+    "use": {
+     "yield": 0.24926907858264363,
+     "tension": 0.23065295995771345,
+     "compression": 0.26084368979859884,
+     "shear": 0.30801789146848685,
+     "durability": 0.29523578874587325,
+     "buckling": 0.3864949138889981
+    },
+    "worst": 0.3864949138889981,
+    "check": "buckling",
+    "place": {
+     "zone": "rib 0",
+     "x_in": 331.0,
+     "y_in": 41.5,
+     "chord_fraction": 0.328,
+     "span_fraction": 0.0
+    },
+    "upper_skin_panel": 0.2752295721506339,
+    "tip_in": 3.3653883830875393,
+    "tip_twist_deg": -1.5909124563386154,
+    "note": "t = 5.99 s, left wing"
+   },
+   "Flown roll reversal: largest bending": {
+    "group": "flown roll reversal",
+    "nz": 6.957171219679652,
+    "q_psf": 1231.8904519061878,
+    "alpha_deg": 4.870671085859784,
+    "p_dps": 179.35189032133204,
+    "pdot_dps2": 258.268121398778,
+    "flaperon_deg": -10.395833602399845,
+    "damping_factor": 0.8338915537386095,
+    "spread": "local",
+    "net_shear_lb": 41417.6552784002,
+    "net_bending_ft_lb": 278559.54304057185,
+    "net_twist_ft_lb": 26915.966522255476,
+    "use": {
+     "yield": 0.6956766396445724,
+     "tension": 0.706210460184382,
+     "compression": 0.6428692966511393,
+     "shear": 0.8497116328721022,
+     "durability": 0.903949389036009,
+     "buckling": 1.0417367639403778
+    },
+    "worst": 1.0417367639403778,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 1",
+     "x_in": 399.5,
+     "y_in": 153.9,
+     "chord_fraction": 0.405,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.0417367639403778,
+    "tip_in": 10.709413903100147,
+    "tip_twist_deg": -2.0752512027546337,
+    "note": "t = 3.54 s, left wing"
+   },
+   "Flown 7.2 g turn, 100 ft gust: largest nose-up twist": {
+    "group": "flown turn with gust",
+    "nz": 9.87440610692897,
+    "q_psf": 1156.3262862969214,
+    "alpha_deg": 7.301617105827391,
+    "p_dps": 0.1770128625615009,
+    "pdot_dps2": -2.7067556616333963,
+    "flaperon_deg": -3.299601773009841,
+    "damping_factor": 0.750509845515002,
+    "spread": "local",
+    "net_shear_lb": 61441.711275805945,
+    "net_bending_ft_lb": 347155.7348441924,
+    "net_twist_ft_lb": 27865.46693803245,
+    "use": {
+     "yield": 0.7114224560304817,
+     "tension": 0.7693185808864744,
+     "compression": 0.6950923020269325,
+     "shear": 0.8630498020242301,
+     "durability": 0.9847277835346874,
+     "buckling": 0.9922018414081338
+    },
+    "worst": 0.9922018414081338,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 0.9922018414081338,
+    "tip_in": 11.68149121130451,
+    "tip_twist_deg": -2.1926124461057483,
+    "note": "t = 4.10 s, right wing"
+   },
+   "Flown 7.2 g turn, 100 ft gust: largest nose-down twist": {
+    "group": "flown turn with gust",
+    "nz": 5.863725659391481,
+    "q_psf": 1157.8239451774627,
+    "alpha_deg": 4.168264246975373,
+    "p_dps": 0.20883047656440137,
+    "pdot_dps2": -2.621353155229979,
+    "flaperon_deg": -0.14137015891564259,
+    "damping_factor": 0.8180731477676354,
+    "spread": "local",
+    "net_shear_lb": 42072.73308625388,
+    "net_bending_ft_lb": 231037.70002137497,
+    "net_twist_ft_lb": 10496.46734696081,
+    "use": {
+     "yield": 0.47567355969255887,
+     "tension": 0.4973226247807567,
+     "compression": 0.4558530555043783,
+     "shear": 0.5775517593361483,
+     "durability": 0.6365729597193684,
+     "buckling": 0.6795565709704013
+    },
+    "worst": 0.6795565709704013,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.6795565709704013,
+    "tip_in": 7.612298600282402,
+    "tip_twist_deg": -1.2989371768210138,
+    "note": "t = 4.34 s, left wing"
+   },
+   "Flown 7.2 g turn, 100 ft gust: largest bending": {
+    "group": "flown turn with gust",
+    "nz": 9.886968496868597,
+    "q_psf": 1156.6699678347727,
+    "alpha_deg": 7.253613435957243,
+    "p_dps": -0.18985574505058744,
+    "pdot_dps2": -0.5480769798547547,
+    "flaperon_deg": -2.4878756108676305,
+    "damping_factor": 0.7517090688519502,
+    "spread": "local",
+    "net_shear_lb": 62744.32031623166,
+    "net_bending_ft_lb": 351506.73714241537,
+    "net_twist_ft_lb": 27044.86441950033,
+    "use": {
+     "yield": 0.7165272171361958,
+     "tension": 0.772493460354029,
+     "compression": 0.6986129309406043,
+     "shear": 0.8691882349252879,
+     "durability": 0.9887916292531571,
+     "buckling": 0.9887466714210471
+    },
+    "worst": 0.9887916292531571,
+    "check": "durability",
+    "place": {
+     "zone": "lower skin 3 0",
+     "x_in": 365.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 0.9887466714210471,
+    "tip_in": 11.742693884122088,
+    "tip_twist_deg": -2.205890644235479,
+    "note": "t = 4.09 s, left wing"
+   },
+   "Flown 7.2 g turn, 200 ft gust: largest nose-up twist": {
+    "group": "flown turn with gust",
+    "nz": 9.42267023610506,
+    "q_psf": 1153.8854642465471,
+    "alpha_deg": 7.365142799980727,
+    "p_dps": 0.047512430666574436,
+    "pdot_dps2": -2.9882794538154718,
+    "flaperon_deg": -7.476148518464889,
+    "damping_factor": 0.7489228523719732,
+    "spread": "local",
+    "net_shear_lb": 53324.7221792562,
+    "net_bending_ft_lb": 316549.22577336396,
+    "net_twist_ft_lb": 30962.409560592016,
+    "use": {
+     "yield": 0.6693660231116572,
+     "tension": 0.7343210539951317,
+     "compression": 0.6606256229981943,
+     "shear": 0.8168890182503752,
+     "durability": 0.9399309491137685,
+     "buckling": 0.9938376564874162
+    },
+    "worst": 0.9938376564874162,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 0.9938376564874162,
+    "tip_in": 11.093169386261328,
+    "tip_twist_deg": -2.0653457455297404,
+    "note": "t = 4.19 s, right wing"
+   },
+   "Flown 7.2 g turn, 200 ft gust: largest nose-down twist": {
+    "group": "flown turn with gust",
+    "nz": 4.8836234310725395,
+    "q_psf": 1158.354807928272,
+    "alpha_deg": 3.13649855589816,
+    "p_dps": 0.3663459273437101,
+    "pdot_dps2": -4.604155983702372,
+    "flaperon_deg": 1.8346361901394432,
+    "damping_factor": 0.9455140689180076,
+    "spread": "local",
+    "net_shear_lb": 38624.73710376435,
+    "net_bending_ft_lb": 205464.27823129532,
+    "net_twist_ft_lb": -1679.3011435240187,
+    "use": {
+     "yield": 0.3835548511520645,
+     "tension": 0.4227030039807419,
+     "compression": 0.4041636047763752,
+     "shear": 0.46462786787809723,
+     "durability": 0.5410598450953497,
+     "buckling": 0.5363447195692529
+    },
+    "worst": 0.5410598450953497,
+    "check": "durability",
+    "place": {
+     "zone": "lower skin 1 1",
+     "x_in": 361.9,
+     "y_in": 71.7,
+     "chord_fraction": 0.431,
+     "span_fraction": 0.22
+    },
+    "upper_skin_panel": 0.5363447195692529,
+    "tip_in": 6.691044864355484,
+    "tip_twist_deg": -1.3419250647355185,
+    "note": "t = 4.43 s, left wing"
+   },
+   "Flown 7.2 g turn, 200 ft gust: largest bending": {
+    "group": "flown turn with gust",
+    "nz": 9.31906217399236,
+    "q_psf": 1155.1408592503376,
+    "alpha_deg": 7.1636660323542065,
+    "p_dps": -0.10449082990137508,
+    "pdot_dps2": 0.0758884722193871,
+    "flaperon_deg": -5.776550874088168,
+    "damping_factor": 0.7539561267496145,
+    "spread": "local",
+    "net_shear_lb": 55200.97275342407,
+    "net_bending_ft_lb": 321188.318049171,
+    "net_twist_ft_lb": 28818.750690788293,
+    "use": {
+     "yield": 0.6704271501200889,
+     "tension": 0.7317647668276049,
+     "compression": 0.6595934377180495,
+     "shear": 0.8135441400121776,
+     "durability": 0.9366589015393343,
+     "buckling": 0.9719537341480599
+    },
+    "worst": 0.9719537341480599,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 0.9719537341480599,
+    "tip_in": 11.080949047469064,
+    "tip_twist_deg": -2.062330860249613,
+    "note": "t = 4.15 s, left wing"
+   },
+   "Flown 7.2 g turn, 350 ft gust: largest nose-up twist": {
+    "group": "flown turn with gust",
+    "nz": 9.111905879508237,
+    "q_psf": 1150.5611885561095,
+    "alpha_deg": 7.182182848115957,
+    "p_dps": -0.09967653774379738,
+    "pdot_dps2": -2.0792210477842046,
+    "flaperon_deg": -7.556942845915784,
+    "damping_factor": 0.7534935413338045,
+    "spread": "local",
+    "net_shear_lb": 51453.0506453905,
+    "net_bending_ft_lb": 306587.8528826715,
+    "net_twist_ft_lb": 30045.90815390105,
+    "use": {
+     "yield": 0.6558216109484101,
+     "tension": 0.7135539404151447,
+     "compression": 0.6418850855154419,
+     "shear": 0.8004200442093714,
+     "durability": 0.9133490437313854,
+     "buckling": 0.9682836152122224
+    },
+    "worst": 0.9682836152122224,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 0.9682836152122224,
+    "tip_in": 10.778423530294093,
+    "tip_twist_deg": -1.9975262584979943,
+    "note": "t = 4.30 s, right wing"
+   },
+   "Flown 7.2 g turn, 350 ft gust: largest nose-down twist": {
+    "group": "flown turn with gust",
+    "nz": 4.310228394297733,
+    "q_psf": 1161.8085732267,
+    "alpha_deg": 2.580152932763969,
+    "p_dps": 0.10228719100433066,
+    "pdot_dps2": -2.8377219619890144,
+    "flaperon_deg": 1.9392893340006003,
+    "damping_factor": 0.9531779715871054,
+    "spread": "local",
+    "net_shear_lb": 34771.93011788286,
+    "net_bending_ft_lb": 184258.04116178723,
+    "net_twist_ft_lb": -8169.48331808424,
+    "use": {
+     "yield": 0.35677716114464564,
+     "tension": 0.3819463682624122,
+     "compression": 0.37145441418674713,
+     "shear": 0.4334545521062601,
+     "durability": 0.48889135137588763,
+     "buckling": 0.47639520711465877
+    },
+    "worst": 0.48889135137588763,
+    "check": "durability",
+    "place": {
+     "zone": "lower skin 1 1",
+     "x_in": 361.9,
+     "y_in": 71.7,
+     "chord_fraction": 0.431,
+     "span_fraction": 0.22
+    },
+    "upper_skin_panel": 0.47639520711465877,
+    "tip_in": 6.0662800537989705,
+    "tip_twist_deg": -1.3645567659552729,
+    "note": "t = 4.68 s, left wing"
+   },
+   "Flown 7.2 g turn, 350 ft gust: largest bending": {
+    "group": "flown turn with gust",
+    "nz": 9.095586043742069,
+    "q_psf": 1152.5695499108701,
+    "alpha_deg": 7.060943348866221,
+    "p_dps": 0.020297529345606174,
+    "pdot_dps2": 1.033465041132228,
+    "flaperon_deg": -6.449176269471472,
+    "damping_factor": 0.7565223355333128,
+    "spread": "local",
+    "net_shear_lb": 52795.31966089389,
+    "net_bending_ft_lb": 310365.8102899158,
+    "net_twist_ft_lb": 28758.04843551699,
+    "use": {
+     "yield": 0.6522200276475353,
+     "tension": 0.7136966382044865,
+     "compression": 0.6427927765314038,
+     "shear": 0.7922466313101496,
+     "durability": 0.9135316969017427,
+     "buckling": 0.9563949519859108
+    },
+    "worst": 0.9563949519859108,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 3 2",
+     "x_in": 402.0,
+     "y_in": 126.5,
+     "chord_fraction": 0.586,
+     "span_fraction": 0.62
+    },
+    "upper_skin_panel": 0.9563949519859108,
+    "tip_in": 10.796724230378166,
+    "tip_twist_deg": -2.000902713172984,
+    "note": "t = 4.25 s, left wing"
+   },
+   "7.2 g, 120 deg/s, wing going down, full fuel, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.9083256744978305,
+    "spread": "plant",
+    "net_shear_lb": 36764.77836053661,
+    "net_bending_ft_lb": 247777.31352803297,
+    "net_twist_ft_lb": 34170.009282435116,
+    "use": {
+     "yield": 0.7222079515015628,
+     "tension": 0.673203215191617,
+     "compression": 0.6735920887770359,
+     "shear": 0.8824444009352198,
+     "durability": 0.846714877425625,
+     "buckling": 1.0000665766115802
+    },
+    "worst": 1.0000665766115802,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.0000665766115802,
+    "tip_in": 9.344829608137292,
+    "tip_twist_deg": -1.3526333595911908,
+    "note": ""
+   },
+   "7.2 g, 250 deg/s, wing going down, full fuel, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.404993379808758,
+    "p_dps": 250,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.9083256744978307,
+    "spread": "plant",
+    "net_shear_lb": 46175.65602630892,
+    "net_bending_ft_lb": 305784.3746575321,
+    "net_twist_ft_lb": 43737.60505404322,
+    "use": {
+     "yield": 0.9157231921285652,
+     "tension": 0.8496783515168096,
+     "compression": 0.8573934835185392,
+     "shear": 1.118606080718498,
+     "durability": 1.0561179813091943,
+     "buckling": 1.2615171057403816
+    },
+    "worst": 1.2615171057403816,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.2615171057403816,
+    "tip_in": 11.341748286266716,
+    "tip_twist_deg": -1.4427781576611067,
+    "note": ""
+   },
+   "7.2 g, 120 deg/s, wing going down, wing tanks empty, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": 120.0,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.9162322343530274,
+    "spread": "plant",
+    "net_shear_lb": 37853.139356575404,
+    "net_bending_ft_lb": 248985.83098065446,
+    "net_twist_ft_lb": 31893.409038077065,
+    "use": {
+     "yield": 0.7113878303072628,
+     "tension": 0.6628384833667335,
+     "compression": 0.6629642855850933,
+     "shear": 0.86950060899035,
+     "durability": 0.8332031642275666,
+     "buckling": 0.9831836033765027
+    },
+    "worst": 0.9831836033765027,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.9831836033765027,
+    "tip_in": 9.319743453239907,
+    "tip_twist_deg": -1.3425157542473767,
+    "note": ""
+   },
+   "7.2 g, 250 deg/s, wing going down, wing tanks empty, plant spread": {
+    "group": "7.2 g rolls",
+    "nz": 7.2,
+    "q_psf": 1157.1656331189831,
+    "alpha_deg": 5.126981100724267,
+    "p_dps": 250,
+    "pdot_dps2": 0.0,
+    "flaperon_deg": -10.636658215214835,
+    "damping_factor": 0.9162322343530275,
+    "spread": "plant",
+    "net_shear_lb": 47287.69236059611,
+    "net_bending_ft_lb": 307500.86305393185,
+    "net_twist_ft_lb": 41664.36733739286,
+    "use": {
+     "yield": 0.9063902482575545,
+     "tension": 0.8406267135261366,
+     "compression": 0.8482325683529418,
+     "shear": 1.1074724361851989,
+     "durability": 1.0440175506886626,
+     "buckling": 1.2467673187466475
+    },
+    "worst": 1.2467673187466475,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.2467673187466475,
+    "tip_in": 11.32451076896823,
+    "tip_twist_deg": -1.4318253310147968,
+    "note": ""
+   },
+   "Flown rolling pull-up: largest nose-up twist, plant spread": {
+    "group": "flown rolling pull-up",
+    "nz": 6.0730345366861975,
+    "q_psf": 1211.218528030605,
+    "alpha_deg": 4.2814546694594755,
+    "p_dps": 202.6770045221858,
+    "pdot_dps2": 204.52391696374252,
+    "flaperon_deg": -10.574237420966197,
+    "damping_factor": 0.9297418010150088,
+    "spread": "plant",
+    "net_shear_lb": 36264.54195137931,
+    "net_bending_ft_lb": 252062.80873418218,
+    "net_twist_ft_lb": 36344.90921936542,
+    "use": {
+     "yield": 0.8218684625977324,
+     "tension": 0.7591469011868877,
+     "compression": 0.7693015708230759,
+     "shear": 1.0042831305689128,
+     "durability": 0.9341622133209185,
+     "buckling": 1.1209699835885039
+    },
+    "worst": 1.1209699835885039,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.1209699835885039,
+    "tip_in": 9.637935283232705,
+    "tip_twist_deg": -1.1519594039088743,
+    "note": "t = 2.49 s, right wing"
+   },
+   "Flown rolling pull-up: largest bending, plant spread": {
+    "group": "flown rolling pull-up",
+    "nz": 8.204620689255286,
+    "q_psf": 1245.8922769914489,
+    "alpha_deg": 5.742802439080968,
+    "p_dps": 15.888767881678657,
+    "pdot_dps2": 31.63005563675847,
+    "flaperon_deg": -0.9549584816693075,
+    "damping_factor": 0.8987185177364138,
+    "spread": "plant",
+    "net_shear_lb": 59415.820391527595,
+    "net_bending_ft_lb": 328649.8421387689,
+    "net_twist_ft_lb": 20914.39706288853,
+    "use": {
+     "yield": 0.6741952314469644,
+     "tension": 0.714081603962629,
+     "compression": 0.6485803768583137,
+     "shear": 0.8182546487098699,
+     "durability": 0.9140244530721653,
+     "buckling": 0.9352826015372351
+    },
+    "worst": 0.9352826015372351,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 0.9352826015372351,
+    "tip_in": 10.876933775623813,
+    "tip_twist_deg": -1.9471894999816435,
+    "note": "t = 4.03 s, left wing"
+   },
+   "Flown roll reversal: largest nose-up twist, plant spread": {
+    "group": "flown roll reversal",
+    "nz": 6.442819254701449,
+    "q_psf": 1245.894343848828,
+    "alpha_deg": 4.4276992085231965,
+    "p_dps": 236.32812899422697,
+    "pdot_dps2": -17.375433979861555,
+    "flaperon_deg": -10.369020549489157,
+    "damping_factor": 0.9277272189518683,
+    "spread": "plant",
+    "net_shear_lb": 40420.127089685266,
+    "net_bending_ft_lb": 277980.0690651099,
+    "net_twist_ft_lb": 41470.29024639663,
+    "use": {
+     "yield": 0.9049291516102012,
+     "tension": 0.8352520974711385,
+     "compression": 0.8481426322192577,
+     "shear": 1.1056295322620149,
+     "durability": 1.0253040363554184,
+     "buckling": 1.2340188035074073
+    },
+    "worst": 1.2340188035074073,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.2340188035074073,
+    "tip_in": 10.52199808410957,
+    "tip_twist_deg": -1.2039699631340837,
+    "note": "t = 4.01 s, left wing"
+   },
+   "Flown roll reversal: largest bending, plant spread": {
+    "group": "flown roll reversal",
+    "nz": 6.957171219679652,
+    "q_psf": 1231.8904519061878,
+    "alpha_deg": 4.870671085859784,
+    "p_dps": 179.35189032133204,
+    "pdot_dps2": 258.268121398778,
+    "flaperon_deg": -10.395833602399845,
+    "damping_factor": 0.921625088887585,
+    "spread": "plant",
+    "net_shear_lb": 40959.80343611771,
+    "net_bending_ft_lb": 276183.9733798446,
+    "net_twist_ft_lb": 37593.00614478375,
+    "use": {
+     "yield": 0.8370332926780423,
+     "tension": 0.7769780792053392,
+     "compression": 0.7823255296704112,
+     "shear": 1.0226943903934265,
+     "durability": 0.9675577404761349,
+     "buckling": 1.1519674006894007
+    },
+    "worst": 1.1519674006894007,
+    "check": "buckling",
+    "place": {
+     "zone": "upper skin 4 0",
+     "x_in": 384.0,
+     "y_in": 153.9,
+     "chord_fraction": 0.173,
+     "span_fraction": 0.82
+    },
+    "upper_skin_panel": 1.1519674006894007,
+    "tip_in": 10.402732227811542,
+    "tip_twist_deg": -1.3802198958448673,
+    "note": "t = 3.54 s, left wing"
+   }
+  },
+  "stage5_cases": {
+   "Pull-up M0.9 sea level, full fuel": {
+    "net_bending_ft_lb": 357825.7599982264,
+    "net_twist_ft_lb": 22295.023571195576,
+    "use": {
+     "yield": 0.7162721279979619,
+     "tension": 0.7645092609149277,
+     "compression": 0.7012632907255917,
+     "shear": 0.8687921815334994,
+     "durability": 0.9785718539711074,
+     "buckling": 0.9712328253353901
+    },
+    "upper_skin_panel": 0.9712328253353901
+   },
+   "Pull-up M0.9 8 deg, full fuel": {
+    "net_bending_ft_lb": 353691.24845838686,
+    "net_twist_ft_lb": 24238.45308341438,
+    "use": {
+     "yield": 0.7025566689969893,
+     "tension": 0.7549900474049362,
+     "compression": 0.692719937248432,
+     "shear": 0.8518694988907533,
+     "durability": 0.9663872606783184,
+     "buckling": 0.9616926285245924
+    },
+    "upper_skin_panel": 0.9616926285245924
+   },
+   "Corner M0.9 10 deg, full fuel": {
+    "net_bending_ft_lb": 349739.3862948456,
+    "net_twist_ft_lb": 26096.028151913313,
+    "use": {
+     "yield": 0.6894577260100111,
+     "tension": 0.7459021969278244,
+     "compression": 0.6845550038256526,
+     "shear": 0.8357051376176027,
+     "durability": 0.9547548120676153,
+     "buckling": 0.952573928624315
+    },
+    "upper_skin_panel": 0.952573928624315
+   },
+   "Pull-up M1.4 800 kt, full fuel": {
+    "net_bending_ft_lb": 357517.91943494347,
+    "net_twist_ft_lb": -49028.62872965372,
+    "use": {
+     "yield": 0.9212327918120184,
+     "tension": 0.7792216055800929,
+     "compression": 0.8213057169440606,
+     "shear": 0.9655264414634843,
+     "durability": 0.9978980327856231,
+     "buckling": 0.9898874231499935
+    },
+    "upper_skin_panel": 0.9898874231499935
+   },
+   "Pull-up M1.4 8 deg, full fuel": {
+    "net_bending_ft_lb": 346597.37843577354,
+    "net_twist_ft_lb": -42053.75577473547,
+    "use": {
+     "yield": 0.8291313784071691,
+     "tension": 0.747127375993889,
+     "compression": 0.7799861833374672,
+     "shear": 0.9071381985707211,
+     "durability": 0.9579269747169296,
+     "buckling": 0.9430058690746024
+    },
+    "upper_skin_panel": 0.9430058690746024
+   },
+   "Pull-up M1.6 800 kt, full fuel": {
+    "net_bending_ft_lb": 335214.7216993218,
+    "net_twist_ft_lb": -49696.30664710366,
+    "use": {
+     "yield": 0.8442015861679701,
+     "tension": 0.7308102083890329,
+     "compression": 0.7790086404985725,
+     "shear": 0.9119469175608991,
+     "durability": 0.9357954703643981,
+     "buckling": 0.8959428716684187
+    },
+    "upper_skin_panel": 0.8959428716684187
+   },
+   "Push-over M0.9 sea level, full fuel": {
+    "net_bending_ft_lb": -69367.11377070445,
+    "net_twist_ft_lb": -77417.03417625958,
+    "use": {
+     "yield": 0.42332292095926255,
+     "tension": 0.3430769156580486,
+     "compression": 0.43047801107045025,
+     "shear": 0.5192130977309586,
+     "durability": 0.36018101266755337,
+     "buckling": 0.9279942788020108
+    },
+    "upper_skin_panel": 0.17455274938993726
+   },
+   "Push-over M1.4 800 kt, full fuel": {
+    "net_bending_ft_lb": -90676.75729529657,
+    "net_twist_ft_lb": -38769.76047301463,
+    "use": {
+     "yield": 0.3492958579134566,
+     "tension": 0.2797624995991186,
+     "compression": 0.36638966342750223,
+     "shear": 0.428263546895551,
+     "durability": 0.30935915334905983,
+     "buckling": 0.7585848829303746
+    },
+    "upper_skin_panel": 0.1430458227893429
+   },
+   "Roll, flaperon down M0.9, full fuel": {
+    "net_bending_ft_lb": 392497.1631634127,
+    "net_twist_ft_lb": 5844.322161855118,
+    "use": {
+     "yield": 0.7303994714934258,
+     "tension": 0.7762465994993103,
+     "compression": 0.7467150003822137,
+     "shear": 0.8891914104168697,
+     "durability": 0.9948256590712942,
+     "buckling": 0.9930269541967871
+    },
+    "upper_skin_panel": 0.9930269541967871
+   },
+   "Roll, flaperon up M0.9, full fuel": {
+    "net_bending_ft_lb": 189883.13258846194,
+    "net_twist_ft_lb": 25193.449478812312,
+    "use": {
+     "yield": 0.5503546278823608,
+     "tension": 0.5156294616239565,
+     "compression": 0.5103594846615664,
+     "shear": 0.6728259484607719,
+     "durability": 0.6576462332253689,
+     "buckling": 0.779249350237495
+    },
+    "upper_skin_panel": 0.779249350237495
+   },
+   "Roll, flaperon down M1.4, full fuel": {
+    "net_bending_ft_lb": 328728.49775186443,
+    "net_twist_ft_lb": -85603.6308664883,
+    "use": {
+     "yield": 0.833794747586022,
+     "tension": 0.7805832778924374,
+     "compression": 0.8545502420583151,
+     "shear": 0.9988971443322404,
+     "durability": 0.9991465957023199,
+     "buckling": 0.8917258684208075
+    },
+    "upper_skin_panel": 0.8901076908136475
+   },
+   "Gust 30 ft/s M0.8, full fuel": {
+    "net_bending_ft_lb": 114657.99253630845,
+    "net_twist_ft_lb": -5635.802050008409,
+    "use": {
+     "yield": 0.2225182961360155,
+     "tension": 0.24188283982279937,
+     "compression": 0.2317857020781381,
+     "shear": 0.27028890270878425,
+     "durability": 0.3096100349731832,
+     "buckling": 0.3181231924094828
+    },
+    "upper_skin_panel": 0.3181231924094828
+   },
+   "Pull-up M0.9 sea level, wing tanks empty": {
+    "net_bending_ft_lb": 359707.57068417943,
+    "net_twist_ft_lb": 19214.53192841378,
+    "use": {
+     "yield": 0.6981312442773193,
+     "tension": 0.7501290154776704,
+     "compression": 0.7005882684627179,
+     "shear": 0.8468854090670832,
+     "durability": 0.960165139811418,
+     "buckling": 0.9612807667601487
+    },
+    "upper_skin_panel": 0.9612807667601487
+   },
+   "Pull-up M0.9 8 deg, wing tanks empty": {
+    "net_bending_ft_lb": 354587.50742207875,
+    "net_twist_ft_lb": 21621.220590929006,
+    "use": {
+     "yield": 0.681158271949254,
+     "tension": 0.7383443765097175,
+     "compression": 0.6896180820329282,
+     "shear": 0.825939472878241,
+     "durability": 0.9450808019324383,
+     "buckling": 0.9494678248315264
+    },
+    "upper_skin_panel": 0.9494678248315264
+   },
+   "Corner M0.9 10 deg, wing tanks empty": {
+    "net_bending_ft_lb": 350825.5116308682,
+    "net_twist_ft_lb": 23389.54886260425,
+    "use": {
+     "yield": 0.6686991073671871,
+     "tension": 0.7296972088566648,
+     "compression": 0.6818433906865113,
+     "shear": 0.8105612465313432,
+     "durability": 0.9340124273365309,
+     "buckling": 0.940788264123118
+    },
+    "upper_skin_panel": 0.940788264123118
+   },
+   "Pull-up M1.4 800 kt, wing tanks empty": {
+    "net_bending_ft_lb": 359907.84863290895,
+    "net_twist_ft_lb": -49197.181372981955,
+    "use": {
+     "yield": 0.8866886444152167,
+     "tension": 0.7777419937044181,
+     "compression": 0.8243516177996612,
+     "shear": 0.9590643995467772,
+     "durability": 0.9987410304196462,
+     "buckling": 0.9818130349590025
+    },
+    "upper_skin_panel": 0.9818130349590025
+   },
+   "Pull-up M1.4 8 deg, wing tanks empty": {
+    "net_bending_ft_lb": 347834.46086729737,
+    "net_twist_ft_lb": -41485.99327278565,
+    "use": {
+     "yield": 0.7848801386267331,
+     "tension": 0.7424785826581735,
+     "compression": 0.7786699997446115,
+     "shear": 0.9059163447950943,
+     "durability": 0.9549932414257413,
+     "buckling": 0.9300482184707394
+    },
+    "upper_skin_panel": 0.9300482184707394
+   },
+   "Pull-up M1.6 800 kt, wing tanks empty": {
+    "net_bending_ft_lb": 338342.0794822414,
+    "net_twist_ft_lb": -50068.14416827282,
+    "use": {
+     "yield": 0.8144324007796034,
+     "tension": 0.733240786588835,
+     "compression": 0.7838999083531188,
+     "shear": 0.9122906933977502,
+     "durability": 0.9422160628516852,
+     "buckling": 0.8899718810030397
+    },
+    "upper_skin_panel": 0.8899718810030397
+   },
+   "Push-over M0.9 sea level, wing tanks empty": {
+    "net_bending_ft_lb": -70278.2935956626,
+    "net_twist_ft_lb": -75481.77159435865,
+    "use": {
+     "yield": 0.4122532616968436,
+     "tension": 0.33393707290903735,
+     "compression": 0.41932442655595986,
+     "shear": 0.5057318513546232,
+     "durability": 0.3572577222920117,
+     "buckling": 0.9200291473529186
+    },
+    "upper_skin_panel": 0.1708083276492491
+   },
+   "Push-over M1.4 800 kt, wing tanks empty": {
+    "net_bending_ft_lb": -91205.61286697848,
+    "net_twist_ft_lb": -38337.238901567485,
+    "use": {
+     "yield": 0.3424670581926126,
+     "tension": 0.2741376803258203,
+     "compression": 0.3600876611632919,
+     "shear": 0.4201021588073264,
+     "durability": 0.31056648995268876,
+     "buckling": 0.7389355906416188
+    },
+    "upper_skin_panel": 0.149587404730625
+   },
+   "Roll, flaperon down M0.9, wing tanks empty": {
+    "net_bending_ft_lb": 394550.3927488642,
+    "net_twist_ft_lb": 3327.617144477699,
+    "use": {
+     "yield": 0.7265021898007273,
+     "tension": 0.7783339448506094,
+     "compression": 0.7550555556491779,
+     "shear": 0.8853724112665838,
+     "durability": 0.9974630052707786,
+     "buckling": 0.9936391586709145
+    },
+    "upper_skin_panel": 0.9936391586709145
+   },
+   "Roll, flaperon up M0.9, wing tanks empty": {
+    "net_bending_ft_lb": 190840.80010053515,
+    "net_twist_ft_lb": 22781.367867732522,
+    "use": {
+     "yield": 0.5380466589584351,
+     "tension": 0.5039417296619998,
+     "compression": 0.49831313841116476,
+     "shear": 0.6580611775525368,
+     "durability": 0.6426738081489648,
+     "buckling": 0.7765589946798556
+    },
+    "upper_skin_panel": 0.7765589946798556
+   },
+   "Roll, flaperon down M1.4, wing tanks empty": {
+    "net_bending_ft_lb": 330595.95510371425,
+    "net_twist_ft_lb": -85686.28072828945,
+    "use": {
+     "yield": 0.8174911543830607,
+     "tension": 0.7810417865249168,
+     "compression": 0.8567757461906993,
+     "shear": 1.0017304252995987,
+     "durability": 0.9997334867518934,
+     "buckling": 0.8841091177491778
+    },
+    "upper_skin_panel": 0.8663078957818451
+   },
+   "Gust 30 ft/s M0.8, wing tanks empty": {
+    "net_bending_ft_lb": 118424.63437354144,
+    "net_twist_ft_lb": -6554.465806164626,
+    "use": {
+     "yield": 0.23106560961228537,
+     "tension": 0.24850031377073245,
+     "compression": 0.2406770722424777,
+     "shear": 0.2807675448644077,
+     "durability": 0.31808040162653756,
+     "buckling": 0.32421561109888297
+    },
+    "upper_skin_panel": 0.32421561109888297
+   }
+  },
+  "solver": {
+   "seconds": 71.13,
+   "cpu_seconds": 70.2,
+   "memory_mb": 562,
+   "cases_solved": 15,
+   "energy_gap": 7.142443167023899e-07
+  },
+  "whole_wing_buckling": {
+   "needed": 1.5,
+   "note": "design mesh, which reads high; for the larger wing stage 5 estimated 1.59 on an endlessly fine mesh where this mesh gave 2.12",
+   "stage5": {
+    "case": "Roll, flaperon down M0.9, wing tanks empty",
+    "factor": 2.0608959442750523,
+    "modes_missed": 0
+   },
+   "new": {
+    "case": "7.2 g, 250 deg/s, wing going down, full fuel, plant spread",
+    "factor": 2.9220969892392192,
+    "modes_missed": 0
+   },
+   "reversal": {
+    "case": "Flown roll reversal: largest nose-up twist, plant spread",
+    "factor": 3.2844023828398163,
+    "modes_missed": 0
+   }
+  }
+ }
+}

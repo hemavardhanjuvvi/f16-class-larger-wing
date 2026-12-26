@@ -1,0 +1,18 @@
+{
+ "Flight": {
+  "wrong_angles": [],
+  "clashes": {}
+ },
+ "Ground": {
+  "wrong_angles": [],
+  "clashes": {}
+ },
+ "Travel_A": {
+  "wrong_angles": [],
+  "clashes": {}
+ },
+ "Travel_B": {
+  "wrong_angles": [],
+  "clashes": {}
+ }
+}

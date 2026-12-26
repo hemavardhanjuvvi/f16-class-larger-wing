@@ -1,0 +1,296 @@
+{
+ "cases": {
+  "1 plate cantilever, tip deflection": {
+   "computed": 0.38283296823501567,
+   "exact": 0.3883805048543688,
+   "error_percent": -1.43,
+   "note": "the clamp also stops the sideways Poisson curl near the root"
+  },
+  "1 same, second load case (3 x load)": {
+   "computed": 1.1484989047050473,
+   "exact": 1.1651415145631066,
+   "error_percent": -1.43,
+   "note": ""
+  },
+  "1 same, Poisson ratio 0": {
+   "computed": 0.3883689343929289,
+   "exact": 0.38837281553398045,
+   "error_percent": -0.0,
+   "note": ""
+  },
+  "1 bending stress at the top, 8.5 in from the root": {
+   "computed": -1724.9998019363443,
+   "exact": -1724.9999999999998,
+   "error_percent": -0.0,
+   "note": ""
+  },
+  "5 plate cantilever, first bending frequency": {
+   "computed": 16.18601,
+   "exact": 16.033048286615074,
+   "error_percent": 0.95,
+   "note": ""
+  },
+  "5 second bending frequency": {
+   "computed": 101.4028,
+   "exact": 100.47739372446537,
+   "error_percent": 0.92,
+   "note": ""
+  },
+  "5 first sideways bending frequency": {
+   "computed": 80.14231,
+   "exact": 80.16524143307537,
+   "error_percent": -0.03,
+   "note": ""
+  },
+  "5 same with a tip mass equal to the plate": {
+   "computed": 7.155486,
+   "exact": 7.101286275882066,
+   "error_percent": 0.76,
+   "note": ""
+  },
+  "1 large deflection, P L^2/EI = 1": {
+   "computed": 5.9597247600555425,
+   "exact": 6.0344,
+   "error_percent": -1.24,
+   "note": ""
+  },
+  "1 large deflection, tip shortening": {
+   "computed": 1.1055110692977907,
+   "exact": 1.1286,
+   "error_percent": -2.05,
+   "note": ""
+  },
+  "1 large deflection, root bending stress": {
+   "computed": -47376.941781178095,
+   "exact": -47306.355,
+   "error_percent": 0.15,
+   "note": "element beside the clamp"
+  },
+  "2 box bending, tip deflection": {
+   "computed": 1.9787902235984802,
+   "exact": 1.990583694474309,
+   "error_percent": -0.59,
+   "note": "shear part 2.5%"
+  },
+  "2 box skin stress at mid-span": {
+   "computed": -7499.088093750001,
+   "exact": -7499.100107987041,
+   "error_percent": -0.0,
+   "note": ""
+  },
+  "2 box skin stress in the element at the junction": {
+   "computed": -7499.0855,
+   "exact": -7499.100107987041,
+   "error_percent": -0.0,
+   "note": "mid-span"
+  },
+  "2 box mean shear flow, outer web": {
+   "computed": 99.98589,
+   "exact": 99.98300203975525,
+   "error_percent": 0.0,
+   "note": ""
+  },
+  "2 box stress gap, % of peak": {
+   "away_from_junctions": 0.076,
+   "next_to_junctions": 0.02,
+   "at_the_clamped_root": 0.032
+  },
+  "6 box with inner spar bending, tip deflection": {
+   "computed": 1.8652445167550578,
+   "exact": 1.8752409915254842,
+   "error_percent": -0.53,
+   "note": "shear part 1.4%"
+  },
+  "6 box with inner spar skin stress at mid-span": {
+   "computed": -7141.969671875,
+   "exact": -7142.04090961033,
+   "error_percent": -0.0,
+   "note": ""
+  },
+  "6 box with inner spar skin stress in the element at the junction": {
+   "computed": -7141.1295,
+   "exact": -7142.04090961033,
+   "error_percent": -0.01,
+   "note": "mid-span"
+  },
+  "6 box with inner spar mean shear flow, outer web": {
+   "computed": 61.36210225000001,
+   "exact": 61.08001129719903,
+   "error_percent": 0.46,
+   "note": ""
+  },
+  "6 box with inner spar mean shear flow, inner web": {
+   "computed": 77.245105,
+   "exact": 77.802838792872,
+   "error_percent": -0.72,
+   "note": ""
+  },
+  "6 box with inner spar stress gap, % of peak": {
+   "away_from_junctions": 0.076,
+   "next_to_junctions": 0.106,
+   "at_the_clamped_root": 0.127
+  },
+  "3 box torsion, tip twist (rad)": {
+   "computed": 0.006526531651616099,
+   "exact": 0.006545981661272924,
+   "error_percent": -0.3,
+   "note": ""
+  },
+  "3 box torsion, shear flow in the skin": {
+   "computed": 83.31049406250004,
+   "exact": 83.33333333333333,
+   "error_percent": -0.03,
+   "note": "spread 0.00%"
+  },
+  "3 box torsion, shear flow in the web": {
+   "computed": 83.31540500000004,
+   "exact": 83.33333333333333,
+   "error_percent": -0.02,
+   "note": "spread 0.00%"
+  },
+  "4 plate a/b = 2, compression, k = 4": {
+   "computed": 377.8091547448559,
+   "exact": 380.2675544503812,
+   "error_percent": -0.65,
+   "note": "energy ratio agrees to 0.001%"
+  },
+  "4 same, second factor": {
+   "computed": 443.6087468631781,
+   "exact": 446.286227098017,
+   "error_percent": -0.6,
+   "note": ""
+  },
+  "4 square plate, pure shear, k = 9.325": {
+   "computed": 879.6165367830233,
+   "exact": 886.4987363124509,
+   "error_percent": -0.78,
+   "note": "energy ratio agrees to 0.000%"
+  },
+  "4 square tube, four walls k = 4, joined at corners": {
+   "computed": 0.9844678112940428,
+   "exact": 1.0,
+   "error_percent": -1.55,
+   "note": ""
+  },
+  "7 pressure on a supported plate, near-centre deflection": {
+   "computed": 0.067173533141613,
+   "exact": 0.06684726431648312,
+   "error_percent": 0.49,
+   "note": ""
+  },
+  "7 centre bending stress": {
+   "computed": 1174.503999022617,
+   "exact": 1175.7945412490892,
+   "error_percent": -0.11,
+   "note": ""
+  }
+ },
+ "timing": {
+  "1700": {
+   "quads": 1704,
+   "nodes": 4645,
+   "free_mb_before": 2260,
+   "static_1_case": {
+    "seconds": 5.93,
+    "cpu_seconds": 6.27,
+    "memory_mb": 348,
+    "cases_solved": 1,
+    "energy_gap": 2.770913408013213e-07
+   },
+   "static_6_cases": {
+    "seconds": 30.84,
+    "cpu_seconds": 35.06,
+    "memory_mb": 352,
+    "cases_solved": 6,
+    "energy_gap": 2.262839412014485e-06
+   }
+  },
+  "3000": {
+   "quads": 3136,
+   "nodes": 8413,
+   "free_mb_before": 2967,
+   "static_1_case": {
+    "seconds": 12.66,
+    "cpu_seconds": 13.05,
+    "memory_mb": 607,
+    "cases_solved": 1,
+    "energy_gap": 2.5869011907523336e-07
+   },
+   "static_6_cases": {
+    "seconds": 39.79,
+    "cpu_seconds": 46.89,
+    "memory_mb": 615,
+    "cases_solved": 6,
+    "energy_gap": 3.8969498807071205e-06
+   },
+   "buckling": {
+    "seconds": 10.37,
+    "cpu_seconds": 12.88,
+    "memory_mb": 606
+   },
+   "factors": [
+    0.531082072227234,
+    0.6094582769686403,
+    0.6869697995230121,
+    0.701739450788716,
+    0.7724045926203169
+   ],
+   "all_factors": [
+    0.531082072227234,
+    0.6094582769686403,
+    0.6869697995230121,
+    0.701739450788716,
+    0.7724045926203169,
+    0.8156842115608349,
+    0.8531452506040933
+   ],
+   "energy_ratio": [
+    0.5310831803913647,
+    0.6094531127843487,
+    0.6869693908046646,
+    0.7017380143874429,
+    0.7718437762226481,
+    0.8153137817704712,
+    0.8392001748554442
+   ]
+  },
+  "4000": {
+   "quads": 4120,
+   "nodes": 11525,
+   "free_mb_before": 5968,
+   "static_1_case": {
+    "seconds": 6.6,
+    "cpu_seconds": 7.8,
+    "memory_mb": 646,
+    "cases_solved": 1,
+    "energy_gap": 5.965360508339851e-09
+   },
+   "static_6_cases": {
+    "seconds": 38.13,
+    "cpu_seconds": 46.08,
+    "memory_mb": 657,
+    "cases_solved": 6,
+    "energy_gap": 3.0988410390738704e-06
+   }
+  },
+  "6000": {
+   "quads": 6128,
+   "nodes": 16957,
+   "free_mb_before": 5547,
+   "static_1_case": {
+    "seconds": 10.83,
+    "cpu_seconds": 12.66,
+    "memory_mb": 952,
+    "cases_solved": 1,
+    "energy_gap": 1.896214916800902e-07
+   },
+   "static_6_cases": {
+    "seconds": 69.0,
+    "cpu_seconds": 78.83,
+    "memory_mb": 966,
+    "cases_solved": 6,
+    "energy_gap": 3.7737880931834894e-06
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "side, top": {
+  "stations": 17,
+  "mean_abs_in": 0.019,
+  "largest_in": 0.092
+ },
+ "side, bottom": {
+  "stations": 25,
+  "mean_abs_in": 0.016,
+  "largest_in": 0.074
+ },
+ "top, half width": {
+  "stations": 17,
+  "mean_abs_in": 0.011,
+  "largest_in": 0.044
+ }
+}

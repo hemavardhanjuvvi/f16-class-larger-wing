@@ -1,0 +1,40 @@
+{
+ "drawn": {
+  "wing": 2522.669870707706,
+  "body": 3898.332873467313,
+  "engine": 3234.0,
+  "landing gear": 768.7105778498267,
+  "horizontal tail": 377.82315137848275,
+  "fin and rudder": 249.58773652697636
+ },
+ "statistical": {
+  "wing": 2670.122346419296,
+  "horizontal tail": 215.33764379379778,
+  "fin and rudder": 450.8892021023998,
+  "body": 2902.755270671074,
+  "landing gear": 768.7105778498264
+ },
+ "not_drawn": {
+  "engine mounts, section, firewall": 121.35865925190511,
+  "engine cooling, oil, controls, starter": 394.97948736993936,
+  "fuel system": 514.8034057575758,
+  "flight controls": 948.7921264814989,
+  "instruments": 126.09356173875652,
+  "hydraulics": 171.74853300882924,
+  "electrical": 494.3527572038578,
+  "avionics": 1332.6645891086878,
+  "cockpit furnishings": 217.6,
+  "air conditioning": 230.50945484384553,
+  "handling gear": 6.6736,
+  "wing fasteners and small parts": 320.67159557483416
+ },
+ "wing_skin_lb": {
+  "drawn": 792.6589389399282,
+  "sized": 793.0208838808879
+ },
+ "body_fuel_space_ft3": 163.67797042533252,
+ "total_lb": 15931.371980270036,
+ "estimate_lb": 16641.0,
+ "difference": -0.04264335194579438,
+ "wing_estimate_lb": 2937
+}

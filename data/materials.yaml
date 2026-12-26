@@ -1,0 +1,317 @@
+# Published material strengths and structural criteria for the wing study. Accessed 2026-12-25.
+# status: verified  = read in the full text of the primary document itself
+#         secondary = read in a page that transcribes, quotes or reports the primary document
+#         not_found = no opened source gives it; value is null
+# The MIL-HDBK-5J PDF itself was NOT opened. Its tables were read in the KasperCalc HTML transcription, which
+# says "for reference use only" and to check against MIL-HDBK-5J or MMPDS. Hence 'secondary' throughout.
+# 5J is cancelled (superseded by MMPDS); fine for a study, not for certification.
+# Fbru/Fbry are "dry pin" values (5J section 1.4.7.1, cited in the table footnotes; that section was not read).
+# A and B are the handbook basis columns; basis_A: S marks A-column entries footnoted as specification (S-basis) values.
+# A null strength means the handbook table prints no value in that cell.
+
+al_7050_t7451_plate:
+  alloy: "7050-T7451 plate"
+  specification: "AMS 4050"
+  notes:
+    - "Row sequences re-read as raw text; 16 entries per row match 8 thickness ranges x A/B. The 5J table runs on to 8 in."
+    - "Second source for L direction, AMS 4050-type supplier table: 74/64 (<2 in), 73/63 (2-3 in), 72/62 (3-4 in) ksi Ftu/Fty, agrees, but the page labels them typical: https://aircraftmaterials.com/data/aluminium/7050.html"
+    - "No second source was opened for Fcy, Fsu or bearing."
+    - "The earlier snippet value Fbru 110 ksi matches e/D=1.5 (B basis), not e/D=2.0. Its 76/66/68/43 are B-basis values for plate up to 1.5 in."
+  constants:
+    E_msi: {value: 10.3, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+    Ec_msi: {value: 10.6, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+    G_msi: {value: 3.9, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+    poisson_ratio: {value: 0.33, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+    density_lb_in3: {value: 0.102, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+  by_thickness:
+    - thickness_min_in: 0.25
+      thickness_max_in: 1.5
+      Ftu_L_ksi: {A: 74, B: 76, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_LT_ksi: {A: 74, B: 76, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_ST_ksi: {A: null, B: null, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_L_ksi: {A: 64, B: 67, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_LT_ksi: {A: 64, B: 66, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_ST_ksi: {A: null, B: null, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_L_ksi: {A: 63, B: 64, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_LT_ksi: {A: 66, B: 68, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_ST_ksi: {A: null, B: null, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fsu_ksi: {A: 42, B: 43, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: 107, B: 110, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 140, B: 144, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: 86, B: 89, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: 101, B: 104, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+    - thickness_min_in: 1.501
+      thickness_max_in: 2.0
+      Ftu_L_ksi: {A: 74, B: 76, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_LT_ksi: {A: 74, B: 76, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_ST_ksi: {A: null, B: null, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_L_ksi: {A: 64, B: 66, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_LT_ksi: {A: 64, B: 66, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_ST_ksi: {A: null, B: null, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_L_ksi: {A: 62, B: 64, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_LT_ksi: {A: 67, B: 69, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_ST_ksi: {A: null, B: null, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fsu_ksi: {A: 43, B: 44, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: 109, B: 112, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 142, B: 146, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: 89, B: 92, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: 104, B: 107, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+    - thickness_min_in: 2.001
+      thickness_max_in: 3.0
+      Ftu_L_ksi: {A: 73, B: 75, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_LT_ksi: {A: 73, B: 75, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_ST_ksi: {A: 68, B: 72, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_L_ksi: {A: 63, B: 66, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_LT_ksi: {A: 63, B: 66, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_ST_ksi: {A: 59, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_L_ksi: {A: 61, B: 64, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_LT_ksi: {A: 66, B: 69, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_ST_ksi: {A: 63, B: 66, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fsu_ksi: {A: 43, B: 44, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: 108, B: 111, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 141, B: 144, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: 89, B: 93, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: 104, B: 109, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+    - thickness_min_in: 3.001
+      thickness_max_in: 4.0
+      Ftu_L_ksi: {A: 72, B: 74, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_LT_ksi: {A: 72, B: 75, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Ftu_ST_ksi: {A: 68, B: 71, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_L_ksi: {A: 62, B: 65, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_LT_ksi: {A: 62, B: 65, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fty_ST_ksi: {A: 57, B: 60, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_L_ksi: {A: 60, B: 63, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_LT_ksi: {A: 65, B: 68, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fcy_ST_ksi: {A: 63, B: 66, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fsu_ksi: {A: 43, B: 45, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: 107, B: 111, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 140, B: 144, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: 90, B: 94, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: 104, B: 109, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.7.4.0(b1)", pdf_page: 626, url: "https://kaspercalc.com/Chapter3.7(aluminum).html"}
+
+al_2124_t851_plate:
+  alloy: "2124-T851 plate (lower-skin alternative)"
+  specification: "AMS 4101 and AMS-QQ-A-250/29"
+  notes:
+    - "The 1.000-1.500 in column is S basis only; its ST values apply at 1.500 in only. Shear and bearing are not listed there."
+    - "One of three readings gave shifted columns; the raw 11-entry row sequence (S, then five A/B pairs) settled it. Fbry was read once."
+  constants:
+    E_msi: {value: 10.4, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    Ec_msi: {value: 10.9, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    G_msi: {value: 4.0, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    poisson_ratio: {value: 0.33, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    density_lb_in3: {value: 0.1, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+  by_thickness:
+    - thickness_min_in: 1.0
+      thickness_max_in: 1.5
+      Ftu_L_ksi: {A: 66, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_LT_ksi: {A: 66, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_ST_ksi: {A: 64, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_L_ksi: {A: 57, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_LT_ksi: {A: 57, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_ST_ksi: {A: 55, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_L_ksi: {A: 57, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_LT_ksi: {A: 57, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_ST_ksi: {A: null, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_L_LT_ksi: {A: null, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_ST_ksi: {A: null, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: null, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: null, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: null, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: null, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    - thickness_min_in: 1.501
+      thickness_max_in: 2.0
+      Ftu_L_ksi: {A: 66, B: 68, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_LT_ksi: {A: 66, B: 68, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_ST_ksi: {A: 64, B: 66, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_L_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_LT_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_ST_ksi: {A: 55, B: 59, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_L_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_LT_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_ST_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_L_LT_ksi: {A: 38, B: 39, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_ST_ksi: {A: 36, B: 37, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: 97, B: 100, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 126, B: 130, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: 79, B: 84, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: 91, B: 98, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    - thickness_min_in: 2.001
+      thickness_max_in: 3.0
+      Ftu_L_ksi: {A: 65, B: 68, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_LT_ksi: {A: 65, B: 68, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_ST_ksi: {A: 63, B: 64, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_L_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_LT_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_ST_ksi: {A: 55, B: 59, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_L_ksi: {A: 56, B: 60, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_LT_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_ST_ksi: {A: 58, B: 62, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_L_LT_ksi: {A: 38, B: 39, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_ST_ksi: {A: 36, B: 37, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: 96, B: 100, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 125, B: 130, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: 80, B: 85, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: 92, B: 99, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    - thickness_min_in: 3.001
+      thickness_max_in: 4.0
+      Ftu_L_ksi: {A: 65, B: 67, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_LT_ksi: {A: 65, B: 67, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_ST_ksi: {A: 62, B: 63, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_L_ksi: {A: 56, B: 60, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_LT_ksi: {A: 56, B: 60, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_ST_ksi: {A: 54, B: 57, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_L_ksi: {A: 55, B: 59, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_LT_ksi: {A: 56, B: 60, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_ST_ksi: {A: 57, B: 61, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_L_LT_ksi: {A: 38, B: 39, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_ST_ksi: {A: 36, B: 37, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_1_5_ksi: {A: 96, B: 99, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 125, B: 128, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_1_5_ksi: {A: 80, B: 85, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbry_eD_2_0_ksi: {A: 92, B: 99, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 3.2.7.0(b)", pdf_page: 460, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+
+al_2024_t851_plate:
+  alloy: "2024-T851 bare plate (thin-plate fallback)"
+  specification: "not recorded"
+  notes:
+    - "Stops at 1.499 in, so it does not cover 1.5-4 in plate. Prefer 2124-T851."
+    - "Read once; column assignment was inferred from flattened text. Recheck before use."
+  constants:
+    E_msi: {value: 10.7, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    Ec_msi: {value: 10.9, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    poisson_ratio: {value: 0.33, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    density_lb_in3: {value: 0.1, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+  by_thickness:
+    - thickness_min_in: 0.5
+      thickness_max_in: 1.0
+      Ftu_L_ksi: {A: 66, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_LT_ksi: {A: 66, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_L_ksi: {A: 58, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_LT_ksi: {A: 58, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_L_ksi: {A: 58, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_LT_ksi: {A: 58, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_ksi: {A: 37, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 129, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+    - thickness_min_in: 1.001
+      thickness_max_in: 1.499
+      Ftu_L_ksi: {A: 66, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Ftu_LT_ksi: {A: 66, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_L_ksi: {A: 57, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fty_LT_ksi: {A: 57, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_L_ksi: {A: 56, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fcy_LT_ksi: {A: 57, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fsu_ksi: {A: 37, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+      Fbru_eD_2_0_ksi: {A: 129, B: null, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 3.2.3.0(b3); E, Ec, mu from Table 3.2.3.0(d)", pdf_page: 376, url: "https://kaspercalc.com/Chapter3.2(aluminum).html"}
+
+ti_6al_4v_annealed_plate:
+  alloy: "Ti-6Al-4V annealed plate (root fittings)"
+  specification: "AMS-T-9046 Comp. AB-1"
+  notes:
+    - "Two readings gave the same numbers; one cited PDF page 945, the other 946. S-basis flags follow the footnote letters, which may be misaligned."
+  constants:
+    E_msi: {value: 16.0, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+    Ec_msi: {value: 16.4, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+    G_msi: {value: 6.2, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+    poisson_ratio: {value: 0.31, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+    density_lb_in3: {value: 0.16, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+  by_thickness:
+    - thickness_min_in: 0.1875
+      thickness_max_in: 2.0
+      Ftu_L_ksi: {A: 130, B: 135, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Ftu_LT_ksi: {A: 130, B: 138, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fty_L_ksi: {A: 120, B: 125, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fty_LT_ksi: {A: 120, B: 131, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fcy_L_ksi: {A: 124, B: 129, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fcy_LT_ksi: {A: 130, B: 142, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fsu_ksi: {A: 79, B: 84, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbru_eD_1_5_ksi: {A: 206, B: 214, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbru_eD_2_0_ksi: {A: 260, B: 276, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbry_eD_1_5_ksi: {A: 164, B: 179, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbry_eD_2_0_ksi: {A: 194, B: 212, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+    - thickness_min_in: 2.001
+      thickness_max_in: 4.0
+      Ftu_L_ksi: {A: 130, B: 137, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Ftu_LT_ksi: {A: 130, B: 137, basis_A: S, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fty_L_ksi: {A: 118, B: 123, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fty_LT_ksi: {A: 118, B: 129, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fcy_L_ksi: {A: 122, B: 127, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fcy_LT_ksi: {A: 128, B: 140, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fsu_ksi: {A: 79, B: 84, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbru_eD_1_5_ksi: {A: 206, B: 217, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbru_eD_2_0_ksi: {A: 260, B: 274, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbry_eD_1_5_ksi: {A: 161, B: 176, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+      Fbry_eD_2_0_ksi: {A: 191, B: 209, basis_A: A, status: secondary, table: "MIL-HDBK-5J Table 5.4.1.0(b)", pdf_page: 945, url: "https://kaspercalc.com/Chapter5.4(titanium).html"}
+
+criteria:
+  positive_limit_load_factor_g:
+    value: 9.0
+    condition: "full internal fuel"
+    status: secondary
+    source: "Fact-sheet sentence read as quoted (credited to the US Navy) at the url. The af.mil page returned 403; its wording was seen only in a search extract."
+    url: "https://ig.space/commslink/your-ultimate-guide-to-the-f-16-program-and-why-its/"
+    primary_url_not_opened: "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104505/f-16-fighting-falcon/"
+    second_source: "Wikipedia, citing Richardson 1990 p. 10: designed for 8,000 h and 9 g on full internal fuel"
+    second_url: "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+  factor_of_safety_ultimate:
+    value: 1.5
+    status: verified
+    source: "14 CFR 25.303 (civil transport rule)"
+    url: "https://www.law.cornell.edu/cfr/text/14/25.303"
+    military_source: "AGARD-R-661 (1977), Muller and Schmid, USAF design practice, p. 28: no official action known to increase the 1.5 factor. JSSG-2006 and MIL-A-8860 text not opened."
+    military_url: "https://archive.org/stream/DTIC_ADA049380/DTIC_ADA049380_djvu.txt"
+  negative_limit_load_factor_g:
+    value: -3.0
+    condition: "fighter/attack, basic design weight, at V_H (-1.0 at V_L). Generic class criterion, not an F-16 figure."
+    status: secondary
+    source: "AGARD-R-746 (1988), Hacklinger, p. 1-3, Table 1 (MIL-A-008861A) and Table 2 (MIL-A-8861B). OCR headers garbled."
+    positive_values_same_tables_g: {mil_a_008861a_subsonic: 8.0, mil_a_008861a_supersonic: 6.5, mil_a_8861b: 7.5}
+    url: "https://archive.org/stream/DTIC_ADA194869/DTIC_ADA194869_djvu.txt"
+  f16_specific_negative_limit_load_factor_g: {value: null, status: not_found}
+  max_airspeed_low_altitude_kcas:
+    value: 800
+    status: secondary
+    source: "f-16.net thread quoting J. Dryden, Code One, on the Dash One limit; a second poster cites Structural Design Criteria report 16PS007. Neither original opened."
+    url: "https://www.f-16.net/forum/viewtopic.php?t=27663"
+    second_source: "Wikipedia specifications: Mach 1.2, 800 kn at sea level (not labelled KCAS)"
+    second_url: "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+  max_airspeed_low_altitude_keas: {value: null, status: not_found}
+
+f16_wing_reference:
+  spars_labelled:
+    value: 12
+    detail: "front spar, No. 1 to No. 10 spars, rear spar"
+    status: verified
+    source: "AFFDL-TR-79-3118 Vol. VIII (AD-A141451, Nov 1982), Section V, Fig. 15"
+    url: "https://archive.org/stream/DTIC_ADA141451/DTIC_ADA141451_djvu.txt"
+    conflicting_value: 11
+    conflicting_source: "https://www.f-16.net/forum/viewtopic.php?f=23&t=10572"
+  ribs:
+    value: 5
+    status: secondary
+    source: "forum post by johnwill, f-16.net. AFWAL-TR-88-3041 p. 2 says only that there are very few ribs except at hard points."
+    url: "https://www.f-16.net/forum/viewtopic.php?f=23&t=10572"
+  lower_skin_material:
+    value: "7475-T7351 aluminium"
+    status: verified
+    source: "AFFDL-TR-79-3118 Vol. VIII, Section V, p. 37 (durability test wing)"
+    url: "https://archive.org/stream/DTIC_ADA141451/DTIC_ADA141451_djvu.txt"
+  upper_skin_material: {value: null, status: not_found}
+  spar_and_rib_material: {value: null, status: not_found}
+  skin_thickness_inboard_in: {value: 0.5, status: verified, source: "AFWAL-TR-88-3041 p. 2", url: "https://archive.org/stream/DTIC_ADA200289/DTIC_ADA200289_djvu.txt"}
+  skin_thickness_outboard_in: {value: 0.2, status: verified, source: "AFWAL-TR-88-3041 p. 2", url: "https://archive.org/stream/DTIC_ADA200289/DTIC_ADA200289_djvu.txt"}
+  # Finite element model weights, one wing, model held at butt line 41.5. Not a weight statement.
+  fe_model_weight_with_launcher_and_pylons_lb: {value: 1753, status: verified, source: "AFWAL-TR-88-3041 p. 7, model D-1", url: "https://archive.org/stream/DTIC_ADA200289/DTIC_ADA200289_djvu.txt"}
+  fe_model_weight_less_launcher_pylon_some_nonstructural_lb: {value: 1038, status: verified, source: "AFWAL-TR-88-3041 p. 7, model D-2, 'approximately'", url: "https://archive.org/stream/DTIC_ADA200289/DTIC_ADA200289_djvu.txt"}
+  fe_model_weight_stripped_torque_box_lb: {value: 840, status: verified, source: "AFWAL-TR-88-3041 p. 7, model D-3, flaps removed", url: "https://archive.org/stream/DTIC_ADA200289/DTIC_ADA200289_djvu.txt"}
+  flight_test_wing_weight_each_lb:
+    value: 1490
+    detail: "1977; includes flaps, 550 lb fuel and about 200 lb missile and launcher"
+    status: secondary
+    source: "forum post by johnwill, f-16.net"
+    url: "https://www.f-16.net/forum/viewtopic.php?f=23&t=59371"
+  official_bare_wing_structure_weight_lb: {value: null, status: not_found}
+
+# What the sizing uses: A-basis, lower of L and LT, 3 to 4 in plate (deep spars are cut from thick plate; the skins could use slightly higher values).
+design:
+  7050-T7451: {Ftu_ksi: 72, Fty_ksi: 62, Fcy_ksi: 60, Fsu_ksi: 43, E_msi: 10.3, Ec_msi: 10.6, poisson: 0.33, density_lb_in3: 0.102}

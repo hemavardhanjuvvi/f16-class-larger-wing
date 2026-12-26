@@ -1,0 +1,2852 @@
+{
+ "b_dur": {
+  "zones": {
+   "upper skin J 0": {
+    "t": 0.35000000000000003,
+    "used": 0.9974630092237518,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin J 0": {
+    "t": 0.53,
+    "used": 0.9920612225089666,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin J 1": {
+    "t": 0.9550000000000001,
+    "used": 0.9944788777095179,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin J 1": {
+    "t": 0.845,
+    "used": 0.9962674526498415,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin J 2": {
+    "t": 0.97,
+    "used": 0.9986797068437591,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "lower skin J 2": {
+    "t": 1.02,
+    "used": 0.9997334867518939,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "front spar J": {
+    "t": 0.06,
+    "used": 0.736221382753966,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "inner spar J": {
+    "t": 0.25,
+    "used": 1.0017304252995987,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "rear spar J": {
+    "t": 0.06,
+    "used": 0.8124752667014683,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "upper skin R 0": {
+    "t": 0.225,
+    "used": 0.9978752080136106,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin R 0": {
+    "t": 0.28,
+    "used": 0.9856009795587597,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin R 1": {
+    "t": 0.625,
+    "used": 0.9918006970006212,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin R 1": {
+    "t": 0.51,
+    "used": 0.9951614212610591,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin R 2": {
+    "t": 0.5,
+    "used": 0.9983623683204436,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "lower skin R 2": {
+    "t": 0.53,
+    "used": 0.9955097538087526,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "front spar 0": {
+    "t": 0.09,
+    "used": 0.954755338882443,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 0": {
+    "t": 0.13,
+    "used": 0.969434961488084,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 0": {
+    "t": 0.06,
+    "used": 0.7827509329554303,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 0": {
+    "t": 0.215,
+    "used": 0.9890163857097402,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 0": {
+    "t": 0.21,
+    "used": 0.9935955798937103,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 1": {
+    "t": 0.505,
+    "used": 0.9934800832452267,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin 0 1": {
+    "t": 0.43,
+    "used": 0.9885641487715879,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin 0 2": {
+    "t": 0.45,
+    "used": 0.9987410715387305,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "lower skin 0 2": {
+    "t": 0.41500000000000004,
+    "used": 0.9924412444369324,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 1 0": {
+    "t": 0.215,
+    "used": 0.9859474119360755,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin 1 0": {
+    "t": 0.24,
+    "used": 0.9883041564402739,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin 1 1": {
+    "t": 0.43,
+    "used": 0.9894107681664468,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 1": {
+    "t": 0.365,
+    "used": 0.9933335569090377,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 1 2": {
+    "t": 0.33,
+    "used": 0.9936834863997257,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 2": {
+    "t": 0.28500000000000003,
+    "used": 0.9974036599208069,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 1": {
+    "t": 0.085,
+    "used": 0.9917928905084765,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 1": {
+    "t": 0.095,
+    "used": 0.9519838328739769,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 1": {
+    "t": 0.105,
+    "used": 0.9773796363785845,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 2 0": {
+    "t": 0.19,
+    "used": 0.9855913519952989,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 0": {
+    "t": 0.23500000000000001,
+    "used": 0.99250263622596,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 2 1": {
+    "t": 0.35000000000000003,
+    "used": 0.9906920329043734,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 1": {
+    "t": 0.27,
+    "used": 0.9877691275348297,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 2 2": {
+    "t": 0.17500000000000002,
+    "used": 0.990317474043859,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 2 2": {
+    "t": 0.17500000000000002,
+    "used": 0.9773542864853518,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 2": {
+    "t": 0.085,
+    "used": 0.9438161966077311,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 2": {
+    "t": 0.075,
+    "used": 0.9382866065421496,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 2": {
+    "t": 0.1,
+    "used": 0.9739718963518809,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 3 0": {
+    "t": 0.225,
+    "used": 0.9829376189536403,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 3 0": {
+    "t": 0.195,
+    "used": 0.9785717471933405,
+    "why": "durability",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "upper skin 3 1": {
+    "t": 0.245,
+    "used": 0.9844642389977383,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 1": {
+    "t": 0.17,
+    "used": 0.9790836489779721,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 2": {
+    "t": 0.215,
+    "used": 0.9824685413360662,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 3 2": {
+    "t": 0.155,
+    "used": 0.9618113108333145,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 3": {
+    "t": 0.075,
+    "used": 0.9367341408769727,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 3": {
+    "t": 0.065,
+    "used": 0.9732862195948885,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 3": {
+    "t": 0.09,
+    "used": 0.958257815190211,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 4 0": {
+    "t": 0.145,
+    "used": 0.986625997052045,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 4 0": {
+    "t": 0.12,
+    "used": 0.9594002095380945,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "upper skin 4 1": {
+    "t": 0.13,
+    "used": 0.9966177696396756,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 4 1": {
+    "t": 0.1,
+    "used": 0.9635356494053327,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 4 2": {
+    "t": 0.145,
+    "used": 0.9619390173194624,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin 4 2": {
+    "t": 0.115,
+    "used": 0.9740354263231071,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 4": {
+    "t": 0.06,
+    "used": 0.8644387823467473,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "inner spar 4": {
+    "t": 0.06,
+    "used": 0.7901531762613601,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 4": {
+    "t": 0.06,
+    "used": 0.9212327962329591,
+    "why": "yield",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "rib 0": {
+    "t": 0.105,
+    "used": 0.9753977877366462,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "rib 1": {
+    "t": 0.15,
+    "used": 0.9817346083687545,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 2": {
+    "t": 0.115,
+    "used": 0.9579066333852111,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 3": {
+    "t": 0.115,
+    "used": 0.9650963670770575,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 4": {
+    "t": 0.075,
+    "used": 0.9806952615246118,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 5": {
+    "t": 0.06,
+    "used": 0.5036177566219169,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   }
+  },
+  "weight_history": [
+   624.0987077633349,
+   616.4903626379486,
+   618.9889568304675,
+   620.8794661763072,
+   621.8521022682384,
+   622.3376696407348,
+   622.5946542182596,
+   622.790497164533,
+   622.9253323789984,
+   630.0216463874648
+  ],
+  "weight_lb": {
+   "skin": 557.6920455355721,
+   "spar": 56.250924602609444,
+   "rib": 16.078676249283248
+  },
+  "tip_in": [
+   12.29255503474107,
+   12.000978469848661,
+   13.893039703369148,
+   -1.5801824331283554,
+   -2.4746925830841078,
+   12.227819470779744,
+   12.809791497184971,
+   12.259594917297362,
+   11.939327716827393,
+   13.8387770652771,
+   12.213433742523193,
+   12.764780044555668
+  ],
+  "cases": [
+   "Pull-up M0.9 sea level, full fuel",
+   "Corner M0.9 10 deg, full fuel",
+   "Pull-up M1.4 800 kt, full fuel",
+   "Push-over M0.9 sea level, full fuel",
+   "Push-over M1.4 800 kt, full fuel",
+   "Roll, flaperon down M0.9, full fuel",
+   "Roll, flaperon down M1.4, full fuel",
+   "Pull-up M0.9 sea level, wing tanks empty",
+   "Corner M0.9 10 deg, wing tanks empty",
+   "Pull-up M1.4 800 kt, wing tanks empty",
+   "Roll, flaperon down M0.9, wing tanks empty",
+   "Roll, flaperon down M1.4, wing tanks empty"
+  ],
+  "layout": {
+   "aircraft": "baseline",
+   "bays": 12,
+   "front": 0.16,
+   "rear": 0.78,
+   "root": 3.4583333333333335,
+   "ribs": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "half_from": 3,
+   "per_bay": 2,
+   "size": 5.0,
+   "deep": 2,
+   "chord_zones": 3,
+   "joints": [
+    4,
+    6,
+    8,
+    10
+   ],
+   "joint_width": 6.0,
+   "joint_zone": 7.0,
+   "root_zone": 0.1
+  },
+  "margin": 1
+ },
+ "l_dur": {
+  "zones": {
+   "upper skin J 0": {
+    "t": 0.395,
+    "used": 0.981330519996612,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin J 0": {
+    "t": 0.635,
+    "used": 0.9781354553920683,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin J 1": {
+    "t": 1.12,
+    "used": 0.9795608773977796,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin J 1": {
+    "t": 0.985,
+    "used": 0.9803593480493303,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin J 2": {
+    "t": 1.115,
+    "used": 0.9819250892097213,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin J 2": {
+    "t": 1.24,
+    "used": 0.9814269354749078,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar J": {
+    "t": 0.06,
+    "used": 0.8870041590918626,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar J": {
+    "t": 0.355,
+    "used": 0.9858964560210438,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rear spar J": {
+    "t": 0.06,
+    "used": 0.8850880645320086,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "upper skin R 0": {
+    "t": 0.275,
+    "used": 0.9770384350281042,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 0": {
+    "t": 0.395,
+    "used": 0.9785983681988664,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 1": {
+    "t": 0.77,
+    "used": 0.9819437394648562,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 1": {
+    "t": 0.625,
+    "used": 0.9801213392117084,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 2": {
+    "t": 0.605,
+    "used": 0.9849179036447749,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin R 2": {
+    "t": 0.66,
+    "used": 0.9790720343879123,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 0": {
+    "t": 0.1,
+    "used": 0.970156389847252,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 0": {
+    "t": 0.16,
+    "used": 0.96825185420588,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rear spar 0": {
+    "t": 0.06,
+    "used": 0.9255074072202905,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 0 0": {
+    "t": 0.24,
+    "used": 0.9813559795133875,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 0": {
+    "t": 0.225,
+    "used": 0.9813525119523586,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 1": {
+    "t": 0.535,
+    "used": 0.9791029952607326,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 1": {
+    "t": 0.445,
+    "used": 0.9747006341771149,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 2": {
+    "t": 0.45,
+    "used": 0.9804915634808234,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 0 2": {
+    "t": 0.45,
+    "used": 0.9813906923127884,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 1 0": {
+    "t": 0.23500000000000001,
+    "used": 0.9693547948830985,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 1 0": {
+    "t": 0.25,
+    "used": 0.9749051494193072,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 1": {
+    "t": 0.435,
+    "used": 0.9749239310924579,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 1": {
+    "t": 0.365,
+    "used": 0.979550823342651,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 2": {
+    "t": 0.33,
+    "used": 0.9815893480161763,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 2": {
+    "t": 0.3,
+    "used": 0.980855903910962,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 1": {
+    "t": 0.095,
+    "used": 0.9822027039756485,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 1": {
+    "t": 0.105,
+    "used": 0.9575198511797595,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 1": {
+    "t": 0.12,
+    "used": 0.9764230715086637,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 2 0": {
+    "t": 0.195,
+    "used": 0.9733183103325488,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 0": {
+    "t": 0.255,
+    "used": 0.9795560073082024,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 2 1": {
+    "t": 0.355,
+    "used": 0.9716499484657718,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 1": {
+    "t": 0.26,
+    "used": 0.9804908499584131,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 2 2": {
+    "t": 0.2,
+    "used": 0.9645975428855971,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 2": {
+    "t": 0.195,
+    "used": 0.9633313180015314,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 2": {
+    "t": 0.095,
+    "used": 0.9368485222107503,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 2": {
+    "t": 0.08,
+    "used": 0.961767594059105,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "rear spar 2": {
+    "t": 0.11,
+    "used": 0.9767559159257108,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 3 0": {
+    "t": 0.245,
+    "used": 0.9825507038612565,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 0": {
+    "t": 0.2,
+    "used": 0.9650708335016904,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 3 1": {
+    "t": 0.27,
+    "used": 0.9802940268588389,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 1": {
+    "t": 0.19,
+    "used": 0.9657261462671427,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 2": {
+    "t": 0.23500000000000001,
+    "used": 0.9761427168107467,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 3 2": {
+    "t": 0.18,
+    "used": 0.9698848358318914,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 3": {
+    "t": 0.08,
+    "used": 0.9695671707443965,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 3": {
+    "t": 0.07,
+    "used": 0.9689060402802255,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 3": {
+    "t": 0.1,
+    "used": 0.9623025839806473,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 4 0": {
+    "t": 0.165,
+    "used": 0.961781978582708,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 4 0": {
+    "t": 0.13,
+    "used": 0.9725528341358389,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "upper skin 4 1": {
+    "t": 0.145,
+    "used": 0.9761903031117143,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 4 1": {
+    "t": 0.11,
+    "used": 0.9655550842289976,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 4 2": {
+    "t": 0.17,
+    "used": 0.966390783299106,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin 4 2": {
+    "t": 0.13,
+    "used": 0.9519174646595245,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 4": {
+    "t": 0.06,
+    "used": 0.9550279815308318,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "inner spar 4": {
+    "t": 0.06,
+    "used": 0.8515255445717883,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 4": {
+    "t": 0.065,
+    "used": 0.942461526757466,
+    "why": "yield",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "rib 0": {
+    "t": 0.12,
+    "used": 0.9543368821792152,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "rib 1": {
+    "t": 0.17,
+    "used": 0.967807931056694,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 2": {
+    "t": 0.125,
+    "used": 0.9595805763433153,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 3": {
+    "t": 0.125,
+    "used": 0.9556625089715575,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 4": {
+    "t": 0.085,
+    "used": 0.9276811848604389,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 5": {
+    "t": 0.06,
+    "used": 0.552782439338838,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   }
+  },
+  "weight_history": [
+   881.4652525267488,
+   876.5541505634169,
+   879.0604493520599,
+   881.3859391869432,
+   882.6768883116798,
+   883.2939131226968,
+   883.5925958403884,
+   883.8074057038849,
+   883.9463548993865,
+   892.1638583846241
+  ],
+  "weight_lb": {
+   "skin": 783.9574821882461,
+   "spar": 84.72554059593229,
+   "rib": 23.480835600445655
+  },
+  "tip_in": [
+   13.036788814764119,
+   12.35233068466182,
+   15.233283519744866,
+   -1.2655031681060798,
+   -2.209011197090146,
+   13.479694902124226,
+   14.31049203872682,
+   12.908107280731194,
+   12.164772510528564,
+   15.033464908599854,
+   13.372982978820792,
+   14.149078659238162
+  ],
+  "cases": [
+   "Pull-up M0.9 sea level, full fuel",
+   "Corner M0.9 10 deg, full fuel",
+   "Pull-up M1.4 800 kt, full fuel",
+   "Push-over M0.9 sea level, full fuel",
+   "Push-over M1.4 800 kt, full fuel",
+   "Roll, flaperon down M0.9, full fuel",
+   "Roll, flaperon down M1.4, full fuel",
+   "Pull-up M0.9 sea level, wing tanks empty",
+   "Corner M0.9 10 deg, wing tanks empty",
+   "Pull-up M1.4 800 kt, wing tanks empty",
+   "Roll, flaperon down M0.9, wing tanks empty",
+   "Roll, flaperon down M1.4, wing tanks empty"
+  ],
+  "layout": {
+   "aircraft": "larger",
+   "bays": 12,
+   "front": 0.16,
+   "rear": 0.78,
+   "root": 3.4583333333333335,
+   "ribs": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "half_from": 3,
+   "per_bay": 2,
+   "size": 5.0,
+   "deep": 2,
+   "chord_zones": 3,
+   "joints": [
+    4,
+    6,
+    8,
+    10
+   ],
+   "joint_width": 6.0,
+   "joint_zone": 7.0,
+   "root_zone": 0.1
+  },
+  "margin": 1.015
+ },
+ "b_joint": {
+  "zones": {
+   "upper skin J 0": {
+    "t": 0.295,
+    "used": 1.00105198787938,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin J 0": {
+    "t": 0.39,
+    "used": 0.992197969800296,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin J 1": {
+    "t": 0.66,
+    "used": 0.9935151797644467,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin J 1": {
+    "t": 0.635,
+    "used": 0.9948752165319634,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin J 2": {
+    "t": 0.7000000000000001,
+    "used": 0.997968224880422,
+    "why": "compression",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "lower skin J 2": {
+    "t": 0.77,
+    "used": 0.9978734712876871,
+    "why": "tension",
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "front spar J": {
+    "t": 0.06,
+    "used": 0.7731119633266931,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "inner spar J": {
+    "t": 0.195,
+    "used": 1.0026118312333936,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "rear spar J": {
+    "t": 0.06,
+    "used": 0.8027799149074933,
+    "why": "buckling",
+    "case": "Corner M0.9 10 deg, full fuel"
+   },
+   "upper skin R 0": {
+    "t": 0.245,
+    "used": 0.9870273309662541,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin R 0": {
+    "t": 0.21,
+    "used": 0.9814407219766547,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 1": {
+    "t": 0.43,
+    "used": 0.9908575200031948,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin R 1": {
+    "t": 0.385,
+    "used": 0.9946043224889184,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin R 2": {
+    "t": 0.375,
+    "used": 0.9943151725960919,
+    "why": "compression",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "lower skin R 2": {
+    "t": 0.41000000000000003,
+    "used": 0.9924570891164547,
+    "why": "tension",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "front spar 0": {
+    "t": 0.09,
+    "used": 0.9782252785387625,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 0": {
+    "t": 0.13,
+    "used": 0.9725606231231643,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 0": {
+    "t": 0.06,
+    "used": 0.9077334594794019,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 0 0": {
+    "t": 0.23,
+    "used": 0.9899520274516099,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 0": {
+    "t": 0.165,
+    "used": 0.9764302648775257,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 1": {
+    "t": 0.35000000000000003,
+    "used": 0.9829708311051527,
+    "why": "compression",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "lower skin 0 1": {
+    "t": 0.325,
+    "used": 0.9849660473776631,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin 0 2": {
+    "t": 0.335,
+    "used": 0.988295309213942,
+    "why": "compression",
+    "case": "Pull-up M1.4 800 kt, wing tanks empty"
+   },
+   "lower skin 0 2": {
+    "t": 0.32,
+    "used": 0.9894962883599381,
+    "why": "tension",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 1 0": {
+    "t": 0.22,
+    "used": 0.9904263509392192,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 1 0": {
+    "t": 0.19,
+    "used": 0.9805731649174133,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 1": {
+    "t": 0.29,
+    "used": 0.9874739861159484,
+    "why": "compression",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 1": {
+    "t": 0.28,
+    "used": 0.9884785375831048,
+    "why": "tension",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 1 2": {
+    "t": 0.25,
+    "used": 0.9963814808057275,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 2": {
+    "t": 0.215,
+    "used": 0.9891453030707698,
+    "why": "tension",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 1": {
+    "t": 0.09,
+    "used": 0.953305749492628,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 1": {
+    "t": 0.095,
+    "used": 0.963159029464522,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 1": {
+    "t": 0.115,
+    "used": 0.9623401945036872,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 2 0": {
+    "t": 0.185,
+    "used": 0.9802936914397671,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 0": {
+    "t": 0.185,
+    "used": 0.9896818502528529,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 2 1": {
+    "t": 0.22,
+    "used": 0.987151662963946,
+    "why": "compression",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 1": {
+    "t": 0.20500000000000002,
+    "used": 0.9857912210719749,
+    "why": "tension",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 2 2": {
+    "t": 0.19,
+    "used": 0.9852755014417354,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 2": {
+    "t": 0.13,
+    "used": 0.9839913732069079,
+    "why": "tension",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 2": {
+    "t": 0.085,
+    "used": 0.9647517342810483,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 2": {
+    "t": 0.075,
+    "used": 0.9361209638847555,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 2": {
+    "t": 0.105,
+    "used": 0.9689827159207935,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 3 0": {
+    "t": 0.225,
+    "used": 0.9950190509008853,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 0": {
+    "t": 0.17,
+    "used": 0.9798496787669574,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 1": {
+    "t": 0.24,
+    "used": 0.9884283394183817,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 1": {
+    "t": 0.17,
+    "used": 0.9939839034140453,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 2": {
+    "t": 0.215,
+    "used": 0.9886930422014469,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 3 2": {
+    "t": 0.16,
+    "used": 0.9714599483789222,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 3": {
+    "t": 0.075,
+    "used": 0.9526472102988368,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 3": {
+    "t": 0.065,
+    "used": 0.9721777335478904,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 3": {
+    "t": 0.09,
+    "used": 0.9376440583925524,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 4 0": {
+    "t": 0.145,
+    "used": 0.9834414331987861,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 4 0": {
+    "t": 0.115,
+    "used": 0.993313594071378,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "upper skin 4 1": {
+    "t": 0.13,
+    "used": 0.9910810534146131,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 4 1": {
+    "t": 0.1,
+    "used": 0.9663133303695536,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 4 2": {
+    "t": 0.145,
+    "used": 0.9724096326638481,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin 4 2": {
+    "t": 0.115,
+    "used": 0.9708447406884466,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 4": {
+    "t": 0.06,
+    "used": 0.8662663731047627,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "inner spar 4": {
+    "t": 0.06,
+    "used": 0.7884893273542989,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 4": {
+    "t": 0.06,
+    "used": 0.9117734487095418,
+    "why": "yield",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "rib 0": {
+    "t": 0.105,
+    "used": 0.9807235580396774,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "rib 1": {
+    "t": 0.16,
+    "used": 0.9788208190733406,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 2": {
+    "t": 0.11,
+    "used": 0.9751813870879925,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 3": {
+    "t": 0.115,
+    "used": 0.9542735571703296,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 4": {
+    "t": 0.08,
+    "used": 0.9231241355777221,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 5": {
+    "t": 0.06,
+    "used": 0.5018461147295163,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   }
+  },
+  "weight_history": [
+   521.3278716268427,
+   511.90892648038533,
+   511.43535857664625,
+   511.7927069615138,
+   512.1028212650725,
+   512.2543431567657,
+   512.314296034273,
+   512.3365990940493,
+   512.3352988462743,
+   518.9734908075781
+  ],
+  "weight_lb": {
+   "skin": 446.9506755659213,
+   "spar": 55.271020949836334,
+   "rib": 16.751794291820467
+  },
+  "tip_in": [
+   14.785015622349391,
+   14.430362224578891,
+   16.655896186828617,
+   -1.8752115368843094,
+   -2.9826860427856476,
+   14.763775036511841,
+   15.38010706731733,
+   14.742164611816397,
+   14.352613925933833,
+   16.587032318115224,
+   14.74419927597045,
+   15.323057174682617
+  ],
+  "cases": [
+   "Pull-up M0.9 sea level, full fuel",
+   "Corner M0.9 10 deg, full fuel",
+   "Pull-up M1.4 800 kt, full fuel",
+   "Push-over M0.9 sea level, full fuel",
+   "Push-over M1.4 800 kt, full fuel",
+   "Roll, flaperon down M0.9, full fuel",
+   "Roll, flaperon down M1.4, full fuel",
+   "Pull-up M0.9 sea level, wing tanks empty",
+   "Corner M0.9 10 deg, wing tanks empty",
+   "Pull-up M1.4 800 kt, wing tanks empty",
+   "Roll, flaperon down M0.9, wing tanks empty",
+   "Roll, flaperon down M1.4, wing tanks empty"
+  ],
+  "layout": {
+   "aircraft": "baseline",
+   "bays": 12,
+   "front": 0.16,
+   "rear": 0.78,
+   "root": 3.4583333333333335,
+   "ribs": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "half_from": 3,
+   "per_bay": 2,
+   "size": 5.0,
+   "deep": 2,
+   "chord_zones": 3,
+   "joints": [
+    4,
+    6,
+    8,
+    10
+   ],
+   "joint_width": 6.0,
+   "joint_zone": 7.0,
+   "root_zone": 0.1
+  },
+  "margin": 1
+ },
+ "l_static": {
+  "zones": {
+   "upper skin J 0": {
+    "t": 0.35000000000000003,
+    "used": 0.9766364048541745,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin J 0": {
+    "t": 0.455,
+    "used": 0.979879418541963,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin J 1": {
+    "t": 0.755,
+    "used": 0.9806565551308977,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin J 1": {
+    "t": 0.74,
+    "used": 0.9796970349032825,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin J 2": {
+    "t": 0.81,
+    "used": 0.984446338235461,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin J 2": {
+    "t": 0.9450000000000001,
+    "used": 0.9818952516692927,
+    "why": "tension",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar J": {
+    "t": 0.06,
+    "used": 0.9285968410303603,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar J": {
+    "t": 0.27,
+    "used": 0.9753213099172562,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rear spar J": {
+    "t": 0.06,
+    "used": 0.8735562377059463,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "upper skin R 0": {
+    "t": 0.295,
+    "used": 0.9823625250858348,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 0": {
+    "t": 0.28500000000000003,
+    "used": 0.976110320632824,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 1": {
+    "t": 0.52,
+    "used": 0.9824814468485161,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 1": {
+    "t": 0.47500000000000003,
+    "used": 0.9761700051173371,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 2": {
+    "t": 0.47000000000000003,
+    "used": 0.9839841103518775,
+    "why": "compression",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin R 2": {
+    "t": 0.515,
+    "used": 0.978754767634253,
+    "why": "tension",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 0": {
+    "t": 0.105,
+    "used": 0.9483291508493746,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 0": {
+    "t": 0.16,
+    "used": 0.9825047163469778,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rear spar 0": {
+    "t": 0.065,
+    "used": 0.9796694441122527,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 0 0": {
+    "t": 0.26,
+    "used": 0.9769241493883044,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 0": {
+    "t": 0.17,
+    "used": 0.9673931659509071,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "upper skin 0 1": {
+    "t": 0.36,
+    "used": 0.9726595834822896,
+    "why": "compression",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 1": {
+    "t": 0.335,
+    "used": 0.9756587196102832,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 2": {
+    "t": 0.34,
+    "used": 0.9825557504633549,
+    "why": "compression",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 0 2": {
+    "t": 0.35000000000000003,
+    "used": 0.9815556850818374,
+    "why": "tension",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 1 0": {
+    "t": 0.25,
+    "used": 0.9733896016662017,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 1 0": {
+    "t": 0.19,
+    "used": 0.9809683674642118,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 1": {
+    "t": 0.28500000000000003,
+    "used": 0.9820841221532766,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 1": {
+    "t": 0.28,
+    "used": 0.9779821921908877,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 2": {
+    "t": 0.28500000000000003,
+    "used": 0.9756574900110349,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 2": {
+    "t": 0.24,
+    "used": 0.9715341148112343,
+    "why": "tension",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 1": {
+    "t": 0.1,
+    "used": 0.9478008331812837,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 1": {
+    "t": 0.105,
+    "used": 0.9681566063223203,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 1": {
+    "t": 0.13,
+    "used": 0.9577193864326218,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 2 0": {
+    "t": 0.20500000000000002,
+    "used": 0.979864962527018,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 0": {
+    "t": 0.2,
+    "used": 0.980312161570341,
+    "why": "tension",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 2 1": {
+    "t": 0.22,
+    "used": 0.9818277621443624,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 1": {
+    "t": 0.195,
+    "used": 0.9777074223083916,
+    "why": "tension",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 2 2": {
+    "t": 0.215,
+    "used": 0.973106871413001,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 2": {
+    "t": 0.15,
+    "used": 0.9536791293229324,
+    "why": "tension",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 2": {
+    "t": 0.095,
+    "used": 0.9574116915994625,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 2": {
+    "t": 0.08,
+    "used": 0.954698888185119,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "rear spar 2": {
+    "t": 0.12,
+    "used": 0.9554074932452179,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 3 0": {
+    "t": 0.255,
+    "used": 0.96902957322538,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 0": {
+    "t": 0.19,
+    "used": 0.9723667798173066,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 1": {
+    "t": 0.265,
+    "used": 0.9745437494898171,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 1": {
+    "t": 0.19,
+    "used": 0.9730818320150194,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 2": {
+    "t": 0.23500000000000001,
+    "used": 0.9826022790647947,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 3 2": {
+    "t": 0.19,
+    "used": 0.9585625130701719,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 3": {
+    "t": 0.085,
+    "used": 0.9272121814020013,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 3": {
+    "t": 0.07,
+    "used": 0.9602358398263875,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 3": {
+    "t": 0.1,
+    "used": 0.9395921660553915,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 4 0": {
+    "t": 0.165,
+    "used": 0.9569341901061222,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 4 0": {
+    "t": 0.13,
+    "used": 0.9649117386317686,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "upper skin 4 1": {
+    "t": 0.145,
+    "used": 0.9707919177854732,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 4 1": {
+    "t": 0.11,
+    "used": 0.964014370044752,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 4 2": {
+    "t": 0.17,
+    "used": 0.9705863407137364,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin 4 2": {
+    "t": 0.13,
+    "used": 0.9494540943225807,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 4": {
+    "t": 0.06,
+    "used": 0.955824687052711,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "inner spar 4": {
+    "t": 0.06,
+    "used": 0.8508437387591556,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 4": {
+    "t": 0.065,
+    "used": 0.9334928412497326,
+    "why": "yield",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "rib 0": {
+    "t": 0.12,
+    "used": 0.9592777899203438,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "rib 1": {
+    "t": 0.18,
+    "used": 0.9576401328383799,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 2": {
+    "t": 0.125,
+    "used": 0.9465522076953614,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 3": {
+    "t": 0.12,
+    "used": 0.9639446987911446,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 4": {
+    "t": 0.085,
+    "used": 0.9234046207581752,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 5": {
+    "t": 0.06,
+    "used": 0.5514344967822955,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   }
+  },
+  "weight_history": [
+   745.8065186684746,
+   736.4737417770743,
+   735.9225354038429,
+   736.8687407077791,
+   737.5715141451383,
+   737.9949459662902,
+   738.250779180959,
+   738.4627480358555,
+   738.600234169108,
+   745.7632559768437
+  ],
+  "weight_lb": {
+   "skin": 637.7596381770978,
+   "spar": 83.60258491854096,
+   "rib": 24.40103288120484
+  },
+  "tip_in": [
+   15.60322703344271,
+   14.786862850189191,
+   18.147374153137235,
+   -1.480689048767098,
+   -2.6492761373519906,
+   16.20182912881463,
+   17.074305446617828,
+   15.444962501525888,
+   14.558374881744403,
+   17.905055999755874,
+   16.07061290740968,
+   16.87706565856936
+  ],
+  "cases": [
+   "Pull-up M0.9 sea level, full fuel",
+   "Corner M0.9 10 deg, full fuel",
+   "Pull-up M1.4 800 kt, full fuel",
+   "Push-over M0.9 sea level, full fuel",
+   "Push-over M1.4 800 kt, full fuel",
+   "Roll, flaperon down M0.9, full fuel",
+   "Roll, flaperon down M1.4, full fuel",
+   "Pull-up M0.9 sea level, wing tanks empty",
+   "Corner M0.9 10 deg, wing tanks empty",
+   "Pull-up M1.4 800 kt, wing tanks empty",
+   "Roll, flaperon down M0.9, wing tanks empty",
+   "Roll, flaperon down M1.4, wing tanks empty"
+  ],
+  "layout": {
+   "aircraft": "larger",
+   "bays": 12,
+   "front": 0.16,
+   "rear": 0.78,
+   "root": 3.4583333333333335,
+   "ribs": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "half_from": 3,
+   "per_bay": 2,
+   "size": 5.0,
+   "deep": 2,
+   "chord_zones": 3,
+   "joints": [
+    4,
+    6,
+    8,
+    10
+   ],
+   "joint_width": 6.0,
+   "joint_zone": 7.0,
+   "root_zone": 0.1
+  },
+  "margin": 1.015
+ },
+ "l_14": {
+  "zones": {
+   "upper skin J 0": {
+    "t": 0.515,
+    "used": 0.9861224678279478,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin J 0": {
+    "t": 0.75,
+    "used": 0.981671743682102,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin J 1": {
+    "t": 1.2,
+    "used": 0.9809657318174507,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "lower skin J 1": {
+    "t": 1.025,
+    "used": 0.9821154283919464,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin J 2": {
+    "t": 1.345,
+    "used": 0.9828757781387744,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin J 2": {
+    "t": 1.55,
+    "used": 0.9838976552871574,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar J": {
+    "t": 0.06,
+    "used": 0.8006727455548288,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar J": {
+    "t": 0.42,
+    "used": 0.9806202991917277,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rear spar J": {
+    "t": 0.06,
+    "used": 0.8287449077050429,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "upper skin R 0": {
+    "t": 0.315,
+    "used": 0.9848158226262698,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 0": {
+    "t": 0.43,
+    "used": 0.9803835386794841,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 1": {
+    "t": 0.745,
+    "used": 0.9805181707407292,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 1": {
+    "t": 0.64,
+    "used": 0.978286246986798,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 2": {
+    "t": 0.72,
+    "used": 0.9824265698192582,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin R 2": {
+    "t": 0.755,
+    "used": 0.9809807849370422,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 0": {
+    "t": 0.1,
+    "used": 0.9485017860899585,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 0": {
+    "t": 0.15,
+    "used": 0.9756900361407661,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rear spar 0": {
+    "t": 0.06,
+    "used": 0.8744833391586915,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 0 0": {
+    "t": 0.225,
+    "used": 0.9819627833478728,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 0": {
+    "t": 0.255,
+    "used": 0.9751987031906068,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 1": {
+    "t": 0.545,
+    "used": 0.9807751677703735,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 1": {
+    "t": 0.47500000000000003,
+    "used": 0.9783555325186171,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 2": {
+    "t": 0.52,
+    "used": 0.9802975722067435,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin 0 2": {
+    "t": 0.49,
+    "used": 0.9810645520789743,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 1 0": {
+    "t": 0.255,
+    "used": 0.9809187460207204,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 1 0": {
+    "t": 0.265,
+    "used": 0.9800701411455176,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 1": {
+    "t": 0.44,
+    "used": 0.9764756495947293,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 1 1": {
+    "t": 0.38,
+    "used": 0.9772096509753706,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 2": {
+    "t": 0.325,
+    "used": 0.9759265859108073,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 2": {
+    "t": 0.3,
+    "used": 0.9823636002978078,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 1": {
+    "t": 0.095,
+    "used": 0.9648344079453302,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 1": {
+    "t": 0.1,
+    "used": 0.9794286887809106,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 1": {
+    "t": 0.12,
+    "used": 0.9537413635860527,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 2 0": {
+    "t": 0.22,
+    "used": 0.9730971421438885,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 0": {
+    "t": 0.265,
+    "used": 0.9736921560082593,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 2 1": {
+    "t": 0.35000000000000003,
+    "used": 0.9713730967355,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 1": {
+    "t": 0.26,
+    "used": 0.970531260952864,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 2 2": {
+    "t": 0.17500000000000002,
+    "used": 0.9639297804332264,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 2": {
+    "t": 0.2,
+    "used": 0.9532099959745864,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 2": {
+    "t": 0.09,
+    "used": 0.9701662236573652,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 2": {
+    "t": 0.08,
+    "used": 0.9345488557789928,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "rear spar 2": {
+    "t": 0.11,
+    "used": 0.9399834676277117,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 3 0": {
+    "t": 0.23,
+    "used": 0.9693948710437763,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 0": {
+    "t": 0.20500000000000002,
+    "used": 0.969917630788979,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 3 1": {
+    "t": 0.245,
+    "used": 0.9679987841528404,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 1": {
+    "t": 0.17,
+    "used": 0.962465786199593,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 2": {
+    "t": 0.21,
+    "used": 0.9768558081153119,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 2": {
+    "t": 0.16,
+    "used": 0.9736169908672409,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 3": {
+    "t": 0.08,
+    "used": 0.9586674775949073,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 3": {
+    "t": 0.07,
+    "used": 0.9473325248894476,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 3": {
+    "t": 0.1,
+    "used": 0.9591045604484726,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 4 0": {
+    "t": 0.15,
+    "used": 0.9572677341290725,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 4 0": {
+    "t": 0.12,
+    "used": 0.9527779521118179,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "upper skin 4 1": {
+    "t": 0.13,
+    "used": 0.9700620960520472,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 4 1": {
+    "t": 0.1,
+    "used": 0.9722594360847963,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 4 2": {
+    "t": 0.155,
+    "used": 0.9565472941026953,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin 4 2": {
+    "t": 0.115,
+    "used": 0.9607525836757095,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 4": {
+    "t": 0.06,
+    "used": 0.9453857587745873,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "inner spar 4": {
+    "t": 0.06,
+    "used": 0.8351365577467349,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 4": {
+    "t": 0.065,
+    "used": 0.9605398937332634,
+    "why": "yield",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "rib 0": {
+    "t": 0.12,
+    "used": 0.9571255623343095,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "rib 1": {
+    "t": 0.17500000000000002,
+    "used": 0.9583987265227163,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 2": {
+    "t": 0.125,
+    "used": 0.9612195752918278,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 3": {
+    "t": 0.125,
+    "used": 0.9600340103328464,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 4": {
+    "t": 0.085,
+    "used": 0.9278572986307801,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 5": {
+    "t": 0.06,
+    "used": 0.5541116137384757,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   }
+  },
+  "weight_history": [
+   899.0315636385603,
+   900.4864899750912,
+   910.6197489230441,
+   916.6888911370031,
+   919.905769973634,
+   921.4540894007458,
+   922.2152487482782,
+   922.7602742317582,
+   923.092401931442,
+   931.8175732066394
+  ],
+  "weight_lb": {
+   "skin": 810.8690046712759,
+   "spar": 97.42265216455414,
+   "rib": 23.525916370809334
+  },
+  "tip_in": [
+   13.118266979579243,
+   12.431694984436023,
+   15.3652777671814,
+   -1.2675482034683196,
+   -2.2100646495819087,
+   13.5380851149881,
+   14.430341243743907,
+   12.993675708770756,
+   12.248045921325682,
+   15.168396949768075,
+   13.434656143188485,
+   14.27200005191816
+  ],
+  "cases": [
+   "Pull-up M0.9 sea level, full fuel",
+   "Corner M0.9 10 deg, full fuel",
+   "Pull-up M1.4 800 kt, full fuel",
+   "Push-over M0.9 sea level, full fuel",
+   "Push-over M1.4 800 kt, full fuel",
+   "Roll, flaperon down M0.9, full fuel",
+   "Roll, flaperon down M1.4, full fuel",
+   "Pull-up M0.9 sea level, wing tanks empty",
+   "Corner M0.9 10 deg, wing tanks empty",
+   "Pull-up M1.4 800 kt, wing tanks empty",
+   "Roll, flaperon down M0.9, wing tanks empty",
+   "Roll, flaperon down M1.4, wing tanks empty"
+  ],
+  "layout": {
+   "aircraft": "larger",
+   "bays": 14,
+   "front": 0.16,
+   "rear": 0.78,
+   "root": 3.4583333333333335,
+   "ribs": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "half_from": 3,
+   "per_bay": 2,
+   "size": 5.0,
+   "deep": 2,
+   "chord_zones": 3,
+   "joints": [
+    5,
+    7,
+    9,
+    11
+   ],
+   "joint_width": 6.0,
+   "joint_zone": 7.0,
+   "root_zone": 0.1
+  },
+  "margin": 1.015
+ },
+ "l_10": {
+  "zones": {
+   "upper skin J 0": {
+    "t": 0.645,
+    "used": 0.9807126527185979,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin J 0": {
+    "t": 0.6900000000000001,
+    "used": 0.9788454758553201,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin J 1": {
+    "t": 1.1,
+    "used": 0.9777156553271515,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin J 1": {
+    "t": 0.98,
+    "used": 0.9779045352520428,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "upper skin J 2": {
+    "t": 1.035,
+    "used": 0.984261634801668,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin J 2": {
+    "t": 1.22,
+    "used": 0.9867915629965778,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar J": {
+    "t": 0.06,
+    "used": 0.9103126443190621,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "inner spar J": {
+    "t": 0.28,
+    "used": 0.9863210560405579,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "rear spar J": {
+    "t": 0.06,
+    "used": 0.8520152305908528,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "upper skin R 0": {
+    "t": 0.34,
+    "used": 0.978703376347957,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 0": {
+    "t": 0.395,
+    "used": 0.9777981796752295,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 1": {
+    "t": 0.7000000000000001,
+    "used": 0.976240199892999,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin R 1": {
+    "t": 0.625,
+    "used": 0.9780361737765859,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin R 2": {
+    "t": 0.725,
+    "used": 0.9831480084053573,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin R 2": {
+    "t": 0.75,
+    "used": 0.9836637963373199,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 0": {
+    "t": 0.105,
+    "used": 0.9490856164472525,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 0": {
+    "t": 0.165,
+    "used": 0.9842835798250954,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, wing tanks empty"
+   },
+   "rear spar 0": {
+    "t": 0.06,
+    "used": 0.8903426390278398,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 0 0": {
+    "t": 0.29,
+    "used": 0.980775905736007,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 0 0": {
+    "t": 0.23500000000000001,
+    "used": 0.9805712023322033,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 1": {
+    "t": 0.53,
+    "used": 0.9744165511241896,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 0 1": {
+    "t": 0.45,
+    "used": 0.9734903470746957,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 0 2": {
+    "t": 0.555,
+    "used": 0.9880897391683492,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 0 2": {
+    "t": 0.54,
+    "used": 0.9822781331823113,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 1 0": {
+    "t": 0.275,
+    "used": 0.9839331090275426,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "lower skin 1 0": {
+    "t": 0.245,
+    "used": 0.9790513462826299,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 1": {
+    "t": 0.42,
+    "used": 0.9729491554881948,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 1": {
+    "t": 0.365,
+    "used": 0.9778130318436197,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 1 2": {
+    "t": 0.31,
+    "used": 0.974263755164733,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 1 2": {
+    "t": 0.305,
+    "used": 0.9756875977991117,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 1": {
+    "t": 0.1,
+    "used": 0.9690959325492526,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 1": {
+    "t": 0.11,
+    "used": 0.9669271700489022,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, wing tanks empty"
+   },
+   "rear spar 1": {
+    "t": 0.135,
+    "used": 0.9770125686232966,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 2 0": {
+    "t": 0.225,
+    "used": 0.9838633838817893,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 0": {
+    "t": 0.25,
+    "used": 0.9806714068187138,
+    "why": "durability",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "upper skin 2 1": {
+    "t": 0.325,
+    "used": 0.9773147494587152,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 1": {
+    "t": 0.26,
+    "used": 0.9744836877982954,
+    "why": "durability",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 2 2": {
+    "t": 0.225,
+    "used": 0.9823175560612042,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 2 2": {
+    "t": 0.185,
+    "used": 0.9744887368162561,
+    "why": "durability",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 2": {
+    "t": 0.095,
+    "used": 0.96225063050038,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 2": {
+    "t": 0.085,
+    "used": 0.9657112753499935,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "rear spar 2": {
+    "t": 0.12,
+    "used": 0.9653784827876041,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 3 0": {
+    "t": 0.28500000000000003,
+    "used": 0.9721895892767061,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 0": {
+    "t": 0.21,
+    "used": 0.973292286734691,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 1": {
+    "t": 0.305,
+    "used": 0.9772749069464314,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 3 1": {
+    "t": 0.215,
+    "used": 0.980443592769479,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 3 2": {
+    "t": 0.255,
+    "used": 0.9784922241261264,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 3 2": {
+    "t": 0.21,
+    "used": 0.9752652533016887,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "front spar 3": {
+    "t": 0.085,
+    "used": 0.9335244526640873,
+    "why": "buckling",
+    "case": "Roll, flaperon down M0.9, full fuel"
+   },
+   "inner spar 3": {
+    "t": 0.07,
+    "used": 0.9755067469457692,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 3": {
+    "t": 0.105,
+    "used": 0.9556807145988692,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "upper skin 4 0": {
+    "t": 0.185,
+    "used": 0.9750528190967569,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "lower skin 4 0": {
+    "t": 0.15,
+    "used": 0.9571904146354223,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "upper skin 4 1": {
+    "t": 0.165,
+    "used": 0.9688243314888019,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "lower skin 4 1": {
+    "t": 0.125,
+    "used": 0.979743542950699,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "upper skin 4 2": {
+    "t": 0.195,
+    "used": 0.9567088238808393,
+    "why": "buckling",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "lower skin 4 2": {
+    "t": 0.145,
+    "used": 0.972692788047097,
+    "why": "buckling",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "front spar 4": {
+    "t": 0.06,
+    "used": 0.9734032103995509,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "inner spar 4": {
+    "t": 0.06,
+    "used": 0.8350925244049967,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   },
+   "rear spar 4": {
+    "t": 0.07,
+    "used": 0.9470371221317502,
+    "why": "yield",
+    "case": "Pull-up M1.4 800 kt, full fuel"
+   },
+   "rib 0": {
+    "t": 0.115,
+    "used": 0.9634699844529822,
+    "why": "buckling",
+    "case": "Push-over M0.9 sea level, full fuel"
+   },
+   "rib 1": {
+    "t": 0.19,
+    "used": 0.9641481093933226,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 2": {
+    "t": 0.125,
+    "used": 0.9690451259351595,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 3": {
+    "t": 0.13,
+    "used": 0.9579703071030847,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 4": {
+    "t": 0.09,
+    "used": 0.9168007222858429,
+    "why": "shear",
+    "case": "Roll, flaperon down M1.4, full fuel"
+   },
+   "rib 5": {
+    "t": 0.06,
+    "used": 0.5651149238215372,
+    "why": "buckling",
+    "case": "Pull-up M0.9 sea level, full fuel"
+   }
+  },
+  "weight_history": [
+   868.405618251845,
+   896.9491214917786,
+   905.3101805386896,
+   908.176615551337,
+   909.2204960085535,
+   909.7194559886457,
+   910.0190653767738,
+   910.298615158988,
+   910.5109575977741,
+   917.6187580407515
+  ],
+  "weight_lb": {
+   "skin": 822.1820116778799,
+   "spar": 71.22476710251829,
+   "rib": 24.211979260353285
+  },
+  "tip_in": [
+   12.764855061202645,
+   12.091828823089612,
+   14.887912750244142,
+   -1.2345431447029174,
+   -2.165540695190437,
+   13.24753857614694,
+   14.002299917351213,
+   12.638040542602548,
+   11.90711975097656,
+   14.691870212554932,
+   13.142333030700685,
+   13.843218803405763
+  ],
+  "cases": [
+   "Pull-up M0.9 sea level, full fuel",
+   "Corner M0.9 10 deg, full fuel",
+   "Pull-up M1.4 800 kt, full fuel",
+   "Push-over M0.9 sea level, full fuel",
+   "Push-over M1.4 800 kt, full fuel",
+   "Roll, flaperon down M0.9, full fuel",
+   "Roll, flaperon down M1.4, full fuel",
+   "Pull-up M0.9 sea level, wing tanks empty",
+   "Corner M0.9 10 deg, wing tanks empty",
+   "Pull-up M1.4 800 kt, wing tanks empty",
+   "Roll, flaperon down M0.9, wing tanks empty",
+   "Roll, flaperon down M1.4, wing tanks empty"
+  ],
+  "layout": {
+   "aircraft": "larger",
+   "bays": 10,
+   "front": 0.16,
+   "rear": 0.78,
+   "root": 3.4583333333333335,
+   "ribs": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "half_from": 3,
+   "per_bay": 2,
+   "size": 5.0,
+   "deep": 2,
+   "chord_zones": 3,
+   "joints": [
+    3,
+    5,
+    7,
+    8
+   ],
+   "joint_width": 6.0,
+   "joint_zone": 7.0,
+   "root_zone": 0.1
+  },
+  "margin": 1.015
+ }
+}

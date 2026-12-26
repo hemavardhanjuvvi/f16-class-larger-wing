@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.log
+~$*
+
+# Third-party files with their own terms, and large run folders. SOURCES.md says where to get them.
+refs/
+solvers/
+runs/
+
+# 64 MB; the same file is kept zipped as cad/full/aircraft_step.zip
+cad/full/aircraft.step
+
+# Native SolidWorks files hold the private folder path of the computer that saved them
+*.SLDPRT
+*.SLDASM
+*.SLDDRW

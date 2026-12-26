@@ -1,0 +1,166 @@
+# Stage 6 flight-control data: every requirement, limit and assumption, each with a source.
+# Entry layout: {value, status, source, page[, note]}. Read a number as d["actuators"]["tail"]["rate"]["value"].
+# status: verified = read in the source itself; secondary = read in a document that quotes the source; assumed = engineering choice, no source.
+# Pages are printed page numbers unless "pdf" is written. Units: deg, deg/s, s, ft, ft/s, g unless a key says otherwise.
+
+actuators:                    # first-order lag, then rate limit, then position limit; signs as in autopilot/__init__.py
+  tail:                       # symmetric part; trailing edge down +
+    pos:  {value: [-25.0, 25.0], status: verified, source: "NASA TP-1538, Appendix A and Table I", page: "34, 43"}
+    rate: {value: 60.0, status: verified, source: "NASA TP-1538, Appendix A and Fig. 62(a)", page: "34, 210"}
+    tau:  {value: 0.0495, status: verified, source: "NASA TP-1538, Appendix A; Fig. 62(a) prints 20.2/(s+20.2)", page: "34, 210"}
+  tail_differential:          # per surface; the basic F-16 law commands 0.25 x aileron. Each tail side shares one +-25 deg, 60 deg/s actuator
+    pos:  {value: [-5.375, 5.375], status: verified, source: "NASA TP-1538, Table I", page: 43}
+    rate: {value: 60.0, status: verified, source: "NASA TP-1538, Appendix A", page: 35}
+    tau:  {value: 0.0495, status: verified, source: "NASA TP-1538, Appendix A", page: 35}
+    per_aileron: {value: 0.25, status: verified, source: "NASA TP-1538, Appendix A (4 deg aileron per 1 deg) and Fig. 64(a)", page: "35, 214"}
+  aileron:                    # antisymmetric flaperon, + rolls left
+    pos:  {value: [-21.5, 21.5], status: verified, source: "NASA TP-1538, Appendix A and Table I", page: "35, 43"}
+    rate: {value: 80.0, status: verified, source: "NASA TP-1538, Appendix A and Fig. 64(a)", page: "35, 214"}
+    tau:  {value: 0.0495, status: verified, source: "NASA TP-1538, Appendix A", page: 35}
+  flap:                       # both flaperons together, trailing edge down +. TP-1538 gives one flaperon actuator only for roll
+    pos:  {value: [-21.5, 21.5], status: assumed, source: "same surface and actuator as the aileron, NASA TP-1538", page: "35, 43",
+           note: "Each side must satisfy |flap +- aileron| <= 21.5. Fast symmetric use for load relief is not an F-16 function in TP-1538."}
+    rate: {value: 80.0, status: assumed, source: "same actuator as the aileron, NASA TP-1538", page: 35,
+           note: "Each side must satisfy |flap rate +- aileron rate| <= 80."}
+    tau:  {value: 0.0495, status: assumed, source: "same actuator as the aileron, NASA TP-1538", page: 35}
+  rudder:                     # + trailing edge left
+    pos:  {value: [-30.0, 30.0], status: verified, source: "NASA TP-1538, Appendix A and Table I", page: "35, 43"}
+    rate: {value: 120.0, status: verified, source: "NASA TP-1538, Appendix A and Fig. 65(a)", page: "35, 216"}
+    tau:  {value: 0.0495, status: verified, source: "NASA TP-1538, Appendix A", page: 35}
+  lef:                        # leading-edge flap, down +
+    pos:  {value: [0.0, 25.0], status: verified, source: "NASA TP-1538, Appendix A and Table I (maximum 25; lower limit 0 as in f16sim)", page: "34, 43"}
+    rate: {value: 25.0, status: verified, source: "NASA TP-1538, Appendix A", page: 34}
+    tau:  {value: 0.136, status: verified, source: "NASA TP-1538, Appendix A", page: 34}
+    schedule: {value: "lef = 1.38*(2s+7.25)/(s+7.25)*alpha - 9.05*qbar/ps + 1.45", status: verified, source: "NASA TP-1538, Appendix A", page: 34}
+  larger_wing: {value: "same limits, rates and lags as the F-16", status: assumed, source: "no hinge moments calculated for the larger flaperons", page: null}
+
+engine:                       # P1 command, P2 target, P3 actual power, percent; 50 = military, 100 = maximum
+  lag: {value: "dP3/dt = (P2 - P3)/tau", status: verified, source: "NASA TP-1538, Fig. 66(a)", page: 218}
+  inv_tau_across_50: {value: 5.0, status: verified, source: "NASA TP-1538, Fig. 66(a)", page: 218,
+                      note: "1/s. Used when P3 >= 50. Then P2 = P1 if P1 >= 50, else P2 = 40. If P3 < 50: P2 = 60 if P1 >= 50, else P2 = P1, with the table below."}
+  inv_tau_table:              # 1/s against P2 - P3, percent
+    value: {dP: [-100, 25, 50, 100], inv_tau: [1.0, 1.0, 0.1, 0.1]}
+    status: verified
+    source: "NASA TP-1538, Fig. 66(c), read from the plot"
+    page: 220
+  throttle_gearing:           # P1 against throttle travel, percent. The plant contract takes power directly, so this is for information
+    value: {throttle: [0, 77, 100], power: [0, 50, 100]}
+    status: verified
+    source: "NASA TP-1538, Fig. 66(b), read from the plot"
+    page: 219
+  angular_momentum_slugft2_s: {value: 160.0, status: verified, source: "NASA TP-1538, Appendix B", page: 40}
+
+command_limits:               # F-16 control system A of TP-1538
+  nz_max: {value: 9.0, status: verified, source: "NASA TP-1538, Figs. 62(a) and 63: 8 g increment above 1 g", page: "210, 213"}
+  nz_min:                     # total g; the figure plots the increment, -1 at low speed to -4 at high speed
+    value: {qbar_psf: [0, 35, 184], nz: [0.0, 0.0, -3.0]}
+    status: verified
+    source: "NASA TP-1538, Fig. 62(b), breakpoints 1.7 and 8.8 kN/m2 read from the plot, plus 1 g"
+    page: 211
+  alpha_max: {value: 25.0, status: verified, source: "NASA TP-1538, Appendix A: limit in 1 g flight, approximately", page: 34}
+  nz_reduction_with_alpha:    # g taken off the nz limit for each degree of alpha
+    value: {alpha: [15.0, 20.4], slope: [0.322, 1.322]}
+    status: verified
+    source: "NASA TP-1538, Appendix A and Fig. 63"
+    page: "34, 213"
+  alpha_min: {value: -5.0, status: assumed, source: "lower limit of the alpha feedback signal in TP-1538 Fig. 62(a), not a command limit there", page: 210}
+  roll_rate_max: {value: 308.0, status: verified, source: "NASA TP-1538, Appendix A", page: 34}
+  roll_rate_reduction:        # TP-1538 control system B lowers the 308 limit; use as guidance for departure prevention
+    value: {floor: 80.0, per_deg_alpha_above_15: 4.0, per_deg_tail_above_5: 4.0}
+    status: verified
+    source: "NASA TP-1538, control system B, text and Fig. 26"
+    page: "19, 128"
+  rudder_pedal_fade: {value: {alpha: [20.0, 30.0], gain: [1.0, 0.0]}, status: verified, source: "NASA TP-1538, Appendix A", page: 35}
+
+sensors:
+  alpha_lag: {value: 0.1, status: verified, source: "NASA TP-1538, Fig. 62(a): 10/(s+10)", page: 210}
+  rate_gyro_lag: {value: 0.02, status: verified, source: "NASA TP-1538, Figs. 64(a) and 65(a): 50/(s+50) on p and r", page: "214, 216"}
+  nz_lag: {value: 0.02, status: verified, source: "NASA TP-1538, Fig. 62(a): 50/(s+50)", page: 210}
+
+gust:                         # discrete gusts. autopilot/gust.py uses these
+  shape: {value: "U = Uds/2 (1 - cos(pi s/H)), 0 <= s <= 2H", status: verified, source: "14 CFR 25.341(a)(2), https://www.law.cornell.edu/cfr/text/14/25.341", page: "25.341(a)(2)"}
+  H_ft: {value: [30.0, 350.0], status: verified, source: "14 CFR 25.341(a)(3)", page: "25.341(a)(3)"}
+  uds: {value: "Uref Fg (H/350)^(1/6)", status: verified, source: "14 CFR 25.341(a)(4)", page: "25.341(a)(4)"}
+  uref_eas:                   # ft/s EQUIVALENT airspeed, between VB and VC; half of this at VD
+    value: {alt: [0, 15000, 60000], ft_s: [56.0, 44.0, 20.86]}
+    status: verified
+    source: "14 CFR 25.341(a)(5), also read at https://www.ecfr.gov"
+    page: "25.341(a)(5)"
+  fg: {value: 1.0, status: assumed, source: "largest value the rule allows; the rule's own Fg depends on transport weights and ceiling", page: "25.341(a)(6)"}
+  applicability: {value: "14 CFR 25 is for transports and is used here as a public standard gust, not as a legal requirement", status: assumed, source: "project choice", page: null}
+  mil_shape:                  # half period: rises to vm at x = dm, then stays there
+    value: "v = vm/2 (1 - cos(pi x/dm)), 0 <= x <= dm; v = vm beyond"
+    status: secondary
+    source: "MIL-F-8785C 3.7.1.3 as reprinted in AFWAL-TR-81-3109, https://archive.org/stream/DTIC_ADA119421/DTIC_ADA119421_djvu.txt"
+    page: "163-164"
+  mil_severe_eas:             # ft/s equivalent, to 20,000 ft; the symbols for the second and third speeds are garbled in the scan
+    value: {gust_penetration_speed: 66.0, second_speed: 50.0, third_speed: 25.0}
+    status: secondary
+    source: "MIL-F-8785C 3.7.2.4 as reprinted in AFWAL-TR-81-3109, which takes them from MIL-A-008861A. MIL-A-8861 itself not read"
+    page: 167
+  structure_check_gust: {value: 30.0, status: assumed, source: "sharp 30 ft/s gust of stages 3 and 5 (structures/loads.py)", page: null}
+
+turbulence:                   # Dryden form
+  spectrum: {value: "u: 1/(1+Ts); v, w: (1+sqrt(3)Ts)/(1+Ts)^2; T = L/V; rms = sigma", status: secondary,
+             source: "MIL-F-8785C 3.7.1.2 as reprinted in AFWAL-TR-81-3109; filters also at https://www.mathworks.com/help/aeroblks/drydenwindturbulencemodelcontinuous.html", page: "163-164"}
+  L_high_ft: {value: 1750.0, status: secondary, source: "MIL-F-8785C 3.7.2.1 as reprinted in AFWAL-TR-81-3109: Lu = Lv = Lw above 2,000 ft", page: 167}
+  L_low: {value: "h <= 1,000 ft: Lw = h, Lu = Lv = h/(0.177+0.000823h)^1.2", status: secondary, source: "MIL-F-8785C Fig. 10, formula from the MathWorks page and JSBSim FGWinds.cpp", page: null}
+  sigma_low: {value: "h <= 1,000 ft: sigma_w = 0.1 W20, sigma_u = sigma_v = sigma_w/(0.177+0.000823h)^0.4", status: secondary,
+              source: "MIL-F-8785C 3.7.3.4 and Fig. 11; 0.1 W20 in AFWAL-TR-81-3109, formula from the MathWorks page and JSBSim", page: 185}
+  blend: {value: "straight line between 1,000 and 2,000 ft", status: secondary, source: "MathWorks page above", page: null}
+  wind_at_20ft_kt: {value: {light: 15.0, moderate: 30.0, severe: 45.0}, status: secondary, source: "MathWorks page above, typical MIL-F-8785C values", page: null}
+  sigma_high:                 # rms, ft/s, above 2,000 ft; chance of exceedance 1e-2, 1e-3, 1e-5
+    value:
+      alt:      [500, 1750, 3750, 7500, 15000, 25000, 35000, 45000, 55000, 65000, 75000, 80000]
+      light:    [6.6, 6.9, 7.4, 6.7, 4.6, 2.7, 0.4, 0.0, 0.0, 0.0, 0.0, 0.0]
+      moderate: [8.6, 9.6, 10.6, 10.1, 8.0, 6.6, 5.0, 4.2, 2.7, 0.0, 0.0, 0.0]
+      severe:   [15.6, 17.6, 23.0, 23.6, 22.1, 20.0, 16.0, 15.1, 12.1, 7.9, 6.2, 5.1]
+    status: secondary
+    source: "MIL-F-8785C Fig. 7 (its p. 49) as digitised in JSBSim, https://github.com/JSBSim-Team/jsbsim/blob/master/src/models/atmosphere/FGWinds.cpp; exceedance levels from the MathWorks page"
+    page: null
+    note: "AFWAL-TR-81-3109 pp. 168-171 discusses lower figures: light about 3, moderate about 6 ft/s. The moderate level here is therefore on the rough side."
+  gust_rates: {value: "gust rotation (p, q, r) is left out; the delay from wing to tail is in autopilot/plant.py, for vertical gusts", status: assumed, source: "simplification in autopilot/gust.py", page: null}
+
+flying_qualities:             # class IV (fighter), category A (rapid manoeuvring), level 1. MIL-F-8785C itself could not be opened
+  short_period_damping: {value: [0.35, 1.30], status: secondary, source: "MIL-F-8785C Table IV as reprinted in AFWAL-TR-81-3109", page: 51}
+  short_period_damping_level2: {value: [0.25, 2.00], status: secondary, source: "same table", page: 51}
+  CAP: {value: [0.28, 3.6], status: secondary, source: "omega_n^2/(n/alpha), rad^2/s^2 per g/rad. MIL-F-8785C Fig. 1 limits as tabulated in Table IX of DTIC ADA109488 (short-period experiment), https://archive.org/stream/DTIC_ADA109488/DTIC_ADA109488_djvu.txt", page: 24}
+  short_period_min_omega: {value: 1.0, status: secondary, source: "rad/s; matters only for n/alpha below 3.5 g/rad. Same table", page: 24}
+  roll_mode_tau_max: {value: 1.0, status: secondary, source: "s. Class IV, category A, level 1: Table VII in AFFDL-TR-69-72 (guide to the earlier MIL-F-8785B), https://archive.org/stream/DTIC_AD0860856/DTIC_AD0860856_djvu.txt. Revision C not read", page: 206}
+  dutch_roll:                 # combat (CO) and ground attack (GA) ask for 0.4 damping; the other category A phases for 0.19
+    value: {zeta_min: 0.19, zeta_omega_min: 0.35, omega_min: 1.0, zeta_min_combat: 0.4}
+    status: secondary
+    source: "MIL-F-8785C Table VI as reprinted in AFWAL-TR-81-3109 (scan partly garbled)"
+    page: 96
+  spiral_time_to_double_min: {value: 12.0, status: secondary, source: "s. MIL-F-8785C Table VIII as reprinted in AFWAL-TR-81-3109", page: 99}
+  response_delay_max: {value: 0.10, status: secondary, source: "s, pilot input to aircraft response. MIL-F-8785C Table XIV as reprinted in AFWAL-TR-81-3109", page: 147}
+
+margins:
+  gain_db: {value: 6.0, status: verified, source: "PLAN.md section 3 (project acceptance limit)", page: null}
+  phase_deg: {value: 45.0, status: verified, source: "PLAN.md section 3 (project acceptance limit)", page: null}
+  mil_table:                  # modes from 0.06 Hz to the first structural mode, then above it; normal operating speeds
+    value: {rigid: {gain_db: 6.0, phase_deg: 45.0}, structural: {gain_db: 8.0, phase_deg: 60.0}}
+    status: secondary
+    source: "MIL-F-9490D Table III as reprinted in AFFDL-TR-74-116, https://archive.org/stream/DTIC_ADA029074/DTIC_ADA029074_djvu.txt"
+    page: "43-44"
+    note: "The scan shows the numbers but not which cell each belongs to. The placing here is from general knowledge. AS94900 not read."
+  structural_gain_db: {value: 8.0, status: assumed, source: "loop gain at least this far below 1 at the wing bending frequency, whatever the phase; follows the 8 dB above", page: null}
+  uncertainty_floor: {value: {gain_db: 3.0, phase_deg: 22.5}, status: secondary, source: "MIL-F-9490D 3.1.3.6.2 as reprinted in AFFDL-TR-74-116: at least half the margins with parameters varied", page: "43-44"}
+
+computer:
+  rate_hz: {value: 80.0, status: assumed, source: "default of law.py. An AFIT thesis on the AFTI/F-16 digital system uses 64 samples/s (search extract only, https://apps.dtic.mil/sti/pdfs/ADA190614.pdf)", page: null}
+  delay_s: {value: 0.01875, status: assumed, source: "1.5 samples at 80 Hz: one to compute, half for the hold", page: null}
+
+structure:                    # wing bending mode for the margins
+  bending_hz:
+    value: {with_flaps: 11.5, full_wing_fuel: 9.4, calculated_range: [9.4, 14.0]}
+    status: verified
+    source: "docs/stage5_report.md section 3 for 11.5 and 9.4; 14 is the top of the stage 5 range given in the stage 6 brief"
+    page: null
+  stiffness_gap: {value: {project_f16_hz: 15.0, published_f16_hz: 10.5}, status: verified, source: "docs/stage5_report.md section 2: same F-16 wing, this project's model against the General Dynamics model", page: null}
+  bending_hz_check: {value: [6.5, 14.0], status: assumed, source: "9.4 Hz x 10.5/15.0 = 6.6 Hz at the low end, because the model is too stiff", page: null}
+  damping_ratio: {value: 0.01, status: assumed, source: "low structural damping, no air damping: conservative", page: null}
+
+load_relief:
+  min_reduction: {value: 0.15, status: verified, source: "PLAN.md section 3: at least 15% lower peak wing-root bending in a standard gust. A target, not a prediction", page: null}
+  standard_gust: {value: "one_minus_cosine over H = 30 to 350 ft, peak from design_gust", status: assumed, source: "PLAN.md does not define the standard gust; 14 CFR 25.341 is this project's reading", page: null}

@@ -1,0 +1,127 @@
+{
+ "baseline_coarse": {
+  "nodes": 66133,
+  "tets": 331355,
+  "min_quality": 0.014058584277883347,
+  "low_quality": 44,
+  "half_area_ft2": {
+   "airframe": 710.6596900424072,
+   "duct": 84.91883319281143,
+   "engine_face": 3.0835126461264264,
+   "nozzle_face": 2.928853157791373,
+   "base": 1.131187579010798,
+   "symmetry": 781950.3651092908,
+   "farfield": 1563238.2616560035
+  },
+  "triangles": {
+   "airframe": 39076,
+   "duct": 1613,
+   "engine_face": 52,
+   "nozzle_face": 48,
+   "base": 32,
+   "symmetry": 6495,
+   "farfield": 646
+  },
+  "seconds": 36
+ },
+ "baseline_medium": {
+  "nodes": 119132,
+  "tets": 590660,
+  "min_quality": 0.0348512973285477,
+  "low_quality": 25,
+  "half_area_ft2": {
+   "airframe": 710.9729258934229,
+   "duct": 85.032912409767,
+   "engine_face": 3.1099717129283246,
+   "nozzle_face": 2.954048572926268,
+   "base": 1.1291837941404148,
+   "symmetry": 781950.3519511274,
+   "farfield": 1563253.0979473924
+  },
+  "triangles": {
+   "airframe": 75270,
+   "duct": 4130,
+   "engine_face": 123,
+   "nozzle_face": 119,
+   "base": 58,
+   "symmetry": 9284,
+   "farfield": 648
+  },
+  "seconds": 54
+ },
+ "baseline_fine": {
+  "nodes": 198830,
+  "tets": 969130,
+  "min_quality": 0.03756094391739547,
+  "low_quality": 40,
+  "half_area_ft2": {
+   "airframe": 711.0869107038212,
+   "duct": 85.07293302306128,
+   "engine_face": 3.118799977225387,
+   "nozzle_face": 2.961877013177083,
+   "base": 1.1301427075804473,
+   "symmetry": 782251.3285166301,
+   "farfield": 1563232.6997713754
+  },
+  "triangles": {
+   "airframe": 135500,
+   "duct": 9081,
+   "engine_face": 270,
+   "nozzle_face": 263,
+   "base": 122,
+   "symmetry": 12702,
+   "farfield": 644
+  },
+  "seconds": 95
+ },
+ "larger_coarse": {
+  "nodes": 69979,
+  "tets": 349524,
+  "min_quality": 0.017238319386998376,
+  "low_quality": 35,
+  "half_area_ft2": {
+   "airframe": 770.1824276141374,
+   "duct": 84.91983559449527,
+   "engine_face": 3.0835126461264264,
+   "nozzle_face": 2.9288531577913712,
+   "base": 1.1311875790107961,
+   "symmetry": 781950.5046555276,
+   "farfield": 1563265.6446298612
+  },
+  "triangles": {
+   "airframe": 42348,
+   "duct": 1611,
+   "engine_face": 48,
+   "nozzle_face": 50,
+   "base": 32,
+   "symmetry": 6535,
+   "farfield": 648
+  },
+  "seconds": 64
+ },
+ "larger_medium": {
+  "nodes": 126070,
+  "tets": 622227,
+  "min_quality": 0.025617592009114887,
+  "low_quality": 38,
+  "half_area_ft2": {
+   "airframe": 770.4927519993382,
+   "duct": 85.03320797714768,
+   "engine_face": 3.1099717129283238,
+   "nozzle_face": 2.954048572926267,
+   "base": 1.1291837941404108,
+   "symmetry": 781950.491614942,
+   "farfield": 1563267.7128839868
+  },
+  "triangles": {
+   "airframe": 81972,
+   "duct": 4168,
+   "engine_face": 123,
+   "nozzle_face": 119,
+   "base": 58,
+   "symmetry": 9292,
+   "farfield": 648
+  },
+  "seconds": 130
+ }
+}
